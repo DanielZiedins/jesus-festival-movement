@@ -26,7 +26,7 @@ import { EVENTS, eventPhase, eventStageCopy } from "@/lib/events";
  * states on the journey card, map pin and Event schema) rolls over on its
  * own instead of waiting for the next deploy.
  */
-export const revalidate = 86400;
+export const revalidate = 3600;
 
 /** Event schema for festivals that are upcoming or live — valid, dated, deduped against /[slug]. */
 function eventNodes() {

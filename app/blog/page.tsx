@@ -9,9 +9,10 @@ import JoinForm from "@/components/JoinForm";
 import { SORTED_POSTS, readingMinutes } from "@/lib/blog/posts";
 import { SITE } from "@/lib/content";
 import { CHRISTMAS_SEASON, inChristmasSeason } from "@/lib/season";
+import AdventNow from "@/components/AdventNow";
 
 // Re-render daily so the seasonal panel appears and retires on its own.
-export const revalidate = 86400;
+export const revalidate = 3600;
 
 export const metadata: Metadata = {
   title: "The Journal — Evangelism, Unity & Reaching Your City",
@@ -126,6 +127,9 @@ export default function BlogIndex() {
                 <h2 id="season-heading" className="font-display text-2xl font-bold text-white sm:text-3xl">
                   This season: <span className="text-gradient-gold">Advent &amp; Christmas</span>
                 </h2>
+                <div className="mt-5">
+                  <AdventNow />
+                </div>
                 <ul className="mt-5 grid gap-3 sm:grid-cols-2">
                   {CHRISTMAS_SEASON.map((item) => (
                     <li key={item.href}>

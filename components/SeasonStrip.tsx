@@ -1,5 +1,6 @@
 import Icon from "./ui/Icon";
 import { CHRISTMAS_SEASON, inChristmasSeason } from "@/lib/season";
+import AdventNow from "./AdventNow";
 
 /** Homepage strip for the Advent/Christmas season; renders nothing otherwise. */
 export default function SeasonStrip() {
@@ -15,7 +16,10 @@ export default function SeasonStrip() {
           <p className="mt-2 max-w-2xl text-white/70">
             One of the few seasons when people who never think about church are open to it. Pray, then invite.
           </p>
-          <ul className="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-5">
+            <AdventNow />
+          </div>
+          <ul className="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
             {CHRISTMAS_SEASON.map((item) => (
               <li key={item.href}>
                 <a

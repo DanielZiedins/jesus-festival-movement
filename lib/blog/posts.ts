@@ -4851,7 +4851,7 @@ export const POSTS: Post[] = [
         items: [
           "Offer to pick them up, or meet them outside so they don't walk in alone",
           "Sit with them, and introduce them to a couple of friendly people",
-          "Tell them what to expect: how long it is, what people wear, whether there are kids' activities",
+          "Tell them what to expect: how long it is, what people wear, whether there are kids' activities — or send them our <a href=\"/blog/going-to-church-on-christmas-eve-for-the-first-time\">first-timer's guide to Christmas services</a>",
           "Mention anything afterwards — a hot drink, a meal at your place",
           "Choose a service that's welcoming to first-time guests",
         ],
@@ -6582,6 +6582,255 @@ export const POSTS: Post[] = [
         text: "Your first 30 days as a Christian: simple, practical next steps for the start of your new life — including prayer, the Bible and finding a church.",
         href: "/blog/i-just-became-a-christian-what-now",
         cta: "Read the guide",
+      },
+    ],
+  },
+  {
+    slug: "how-to-celebrate-advent-as-a-family",
+    title: "How to Celebrate Advent as a Family (Simple Ideas That Last)",
+    description:
+      "Simple, meaningful ways to celebrate Advent at home with children or teens: an Advent wreath, reading the Christmas story, a daily rhythm that takes ten minutes, serving together, and keeping Jesus at the centre of a busy December.",
+    tldr: "Keep it simple and consistent: light an Advent wreath each Sunday (Hope, Peace, Joy, Love), read a short Bible passage together most evenings, pray for a few people by name, and do one act of kindness each week as a family. Ten minutes a night is plenty. The goal isn't a perfect routine but helping your family wait for Jesus with joy.",
+    date: "2026-11-28",
+    category: "Discipleship",
+    eyebrow: "Advent at home",
+    keywords: [
+      "how to celebrate advent as a family",
+      "advent ideas for families",
+      "advent activities for kids",
+      "family advent devotional",
+      "advent wreath for families",
+      "christian advent traditions at home",
+    ],
+    related: ["kd", "reborn", "lotw"],
+    faq: [
+      {
+        q: "When does Advent start?",
+        a: "Advent begins on the fourth Sunday before Christmas Day, so the date moves each year — between November 27 and December 3. In 2026 it begins on Sunday, November 29, and runs until Christmas Eve.",
+      },
+      {
+        q: "What do the Advent candles mean?",
+        a: "Many families and churches light one candle each Sunday of Advent. A common pattern is Hope, Peace, Joy and Love, with a fifth, white candle in the centre lit on Christmas Day for Jesus, the Light of the world. Traditions vary, and that's fine.",
+      },
+      {
+        q: "How long should a family Advent time take?",
+        a: "Ten minutes is plenty — light a candle, read a few verses, ask one question, pray briefly. Consistency matters more than length. If you miss a night, just pick it up again the next.",
+      },
+      {
+        q: "How can we make Advent meaningful for teenagers?",
+        a: "Give them real responsibility: let them choose the reading, lead the prayer, or plan the family's act of service. Ask honest questions and let them disagree. Serving someone together often speaks louder than a devotional.",
+      },
+    ],
+    body: [
+      {
+        t: "p",
+        text: "December fills up fast: concerts, parties, shopping, travel. It's easy to arrive at Christmas exhausted and wonder where the wonder went. Advent is an old, simple gift for families — four weeks of slowing down to wait for Jesus together.",
+      },
+
+      { t: "h2", text: "What Advent is, in one sentence" },
+      {
+        t: "p",
+        text: "<strong>Advent is the season of preparing for Christmas</strong> — remembering how God's people waited for the promised Saviour, celebrating that He came, and looking forward to His return. Read more in <a href=\"/blog/what-is-advent\">what is Advent?</a>",
+      },
+
+      { t: "h2", text: "Start with an Advent wreath" },
+      {
+        t: "p",
+        text: "An Advent wreath is simply a ring of greenery with four candles, plus an optional fifth in the middle. It needn't be fancy — four candles on a plate works. Each Sunday, light one more:",
+      },
+      {
+        t: "steps",
+        items: [
+          { title: "Week 1 · Hope", text: "Read Isaiah 9:2. God promised light to people walking in darkness." },
+          { title: "Week 2 · Peace", text: "Read Isaiah 9:6. The coming King is the Prince of Peace." },
+          { title: "Week 3 · Joy", text: "Read Luke 2:10–11. The angels' good news of great joy for all people." },
+          { title: "Week 4 · Love", text: "Read John 3:16. God so loved the world that He gave His Son." },
+          { title: "Christmas Day", text: "Light the centre candle and read John 1:14. The Word became flesh." },
+        ],
+      },
+      {
+        t: "p",
+        text: "Those are the same themes as our free <a href=\"/resources/advent-prayer-guide\">Advent prayer guide</a>, so you can use the two together.",
+      },
+
+      { t: "h2", text: "A ten-minute evening rhythm" },
+      {
+        t: "list",
+        ordered: true,
+        items: [
+          "<strong>Light</strong> the candles for this week",
+          "<strong>Read</strong> a few verses — work through Luke 1–2 slowly across the month",
+          "<strong>Ask</strong> one question: \"What do you notice?\" or \"How would you have felt?\"",
+          "<strong>Pray</strong> for one person by name — a neighbour, a friend, someone lonely",
+          "<strong>Blow out</strong> the candles (the children's favourite part)",
+        ],
+      },
+
+      { t: "h2", text: "Ideas for different ages" },
+      { t: "h3", text: "Little ones" },
+      {
+        t: "list",
+        items: [
+          "Set out a nativity scene and move the wise men a little closer each day",
+          "Act out the story with dressing-up clothes",
+          "Sing one carol each night and talk about a line in it",
+        ],
+      },
+      { t: "h3", text: "Children" },
+      {
+        t: "list",
+        items: [
+          "Make a \"kindness calendar\": one small act of kindness behind each day",
+          "Draw a picture of the day's reading",
+          "Let them light (supervised) and blow out the candles",
+        ],
+      },
+      { t: "h3", text: "Teens" },
+      {
+        t: "list",
+        items: [
+          "Let them choose the reading or lead the prayer",
+          "Ask bigger questions: \"Why would God come as a baby?\"",
+          "Plan and lead the family's act of service",
+        ],
+      },
+
+      { t: "h2", text: "Serve together" },
+      {
+        t: "p",
+        text: "Advent is about God coming to us, so it's a natural season to go to others. Choose one thing each week as a family: bake for a neighbour, deliver a meal, visit someone in a care home, or volunteer together. Ask: who will be alone this Christmas? Then make room at your table.",
+      },
+
+      { t: "h2", text: "Invite someone" },
+      {
+        t: "p",
+        text: "Families who never think about church are often open to an invitation at Christmas. Make invitations together with our free <a href=\"/resources/christmas-invitation\">Christmas invitation card maker</a>, and pray for the people you'll give them to.",
+      },
+
+      { t: "h2", text: "Keep it simple" },
+      {
+        t: "p",
+        text: "You'll miss nights. Someone will argue about who blows out the candle. That's fine. The point isn't a perfect routine; it's a family turning its attention, again and again, to Jesus. Years from now, your children won't remember every reading — but they'll remember that Christmas in your home was about Him.",
+      },
+      {
+        t: "callout",
+        title: "Pray through Advent together",
+        text: "Four printable weeks of Hope, Peace, Joy and Love, with Scripture, prayers for your city and one simple action each week.",
+        href: "/resources/advent-prayer-guide",
+        cta: "Get the Advent guide",
+      },
+    ],
+  },
+  {
+    slug: "going-to-church-on-christmas-eve-for-the-first-time",
+    title: "Going to Church on Christmas Eve for the First Time? What to Expect",
+    description:
+      "Thinking of going to a Christmas Eve or Christmas service but haven't been to church in years — or ever? What actually happens, what to wear, whether you have to sing or give money, bringing children, and what the message is about.",
+    tldr: "Christmas services are one of the easiest times to visit a church: many people there will be first-timers too. Expect carols, Bible readings of the Christmas story, a short talk about why Jesus came, prayer and often candles. Wear whatever's comfortable, arrive 15 minutes early, and know that you won't be asked to do anything you don't want to — including singing or giving.",
+    date: "2026-11-28",
+    category: "Outreach",
+    eyebrow: "For first-time visitors",
+    keywords: [
+      "christmas eve service what to expect",
+      "going to church for the first time at christmas",
+      "what to wear to christmas eve service",
+      "christmas church service first time",
+      "candlelight service what happens",
+      "do i have to be religious to go to church at christmas",
+    ],
+    related: ["jf-ca", "lotw", "reborn"],
+    faq: [
+      {
+        q: "Do I have to be a Christian to go to a Christmas service?",
+        a: "No. Christmas services are open to everyone, and churches especially hope people who are curious, sceptical or returning after years away will come. You're a welcome guest — nobody expects you to know the words or the routine.",
+      },
+      {
+        q: "What should I wear to a Christmas Eve service?",
+        a: "Whatever you're comfortable in. Some people dress up a little for Christmas; many come in jeans and a sweater. Churches would much rather see you there than worry about what you're wearing.",
+      },
+      {
+        q: "Will I be asked for money?",
+        a: "There may be a collection, but guests are never expected to give. It's completely fine to let the plate pass. Many churches say so out loud for exactly this reason.",
+      },
+      {
+        q: "Can I bring my children?",
+        a: "Yes — Christmas services are often the most family-friendly of the year, and many include something for children. A little noise is normal. If you'd like, ask a welcome team member where families usually sit.",
+      },
+    ],
+    body: [
+      {
+        t: "p",
+        text: "Maybe a friend invited you. Maybe you went as a child and something's pulling you back. Maybe you're just curious. Whatever the reason, if you're thinking about going to church this Christmas, here's what to expect — honestly.",
+      },
+
+      { t: "h2", text: "You won't be the only one" },
+      {
+        t: "p",
+        text: "Christmas is one of the times of year when churches see the most visitors. Many people around you will be there for the first time in a long time, or for the first time ever. Churches know this and plan for it. You won't stand out.",
+      },
+
+      { t: "h2", text: "What usually happens" },
+      {
+        t: "p",
+        text: "Every church is a little different, but most Christmas services include some of these:",
+      },
+      {
+        t: "list",
+        items: [
+          "<strong>Carols</strong> — familiar songs like \"Silent Night\" and \"O Come, All Ye Faithful.\" Words are usually on a screen or in a printed sheet. Sing, hum or just listen",
+          "<strong>Bible readings</strong> of the Christmas story from Luke and Matthew",
+          "<strong>A short talk</strong> about why Jesus' birth matters — often 15 to 25 minutes",
+          "<strong>Prayer</strong> — someone prays aloud; you can simply listen",
+          "<strong>Candles</strong> — at many Christmas Eve services, everyone holds a small candle during the last carol. It's beautiful",
+          "<strong>Children's moments</strong> — a nativity, a song, or a part of the service just for kids",
+        ],
+      },
+      {
+        t: "p",
+        text: "Most services last about an hour.",
+      },
+
+      { t: "h2", text: "Practical tips" },
+      {
+        t: "steps",
+        items: [
+          { title: "Check the time online", text: "Many churches run several Christmas services. Earlier ones are often more family-focused; later ones quieter and candlelit." },
+          { title: "Arrive 15 minutes early", text: "Christmas services fill up. Coming early means a seat, less stress and time to look around." },
+          { title: "Go with someone", text: "If a friend invited you, ask to sit with them. It makes walking in much easier." },
+          { title: "Wear what's comfortable", text: "Dressed up or jeans and a sweater — both are completely normal." },
+          { title: "Ask the welcome team", text: "People at the door are there to help: where to sit, where the washrooms are, what's on for children." },
+        ],
+      },
+
+      { t: "h2", text: "What you don't have to do" },
+      {
+        t: "list",
+        items: [
+          "You don't have to sing",
+          "You don't have to give money — let the plate pass",
+          "You don't have to fill in a card or give your details",
+          "You don't have to take communion if it's offered — it's fine to stay seated",
+          "You don't have to believe anything to be welcome",
+        ],
+      },
+
+      { t: "h2", text: "What the message is about" },
+      {
+        t: "p",
+        text: "At its heart, the Christmas message is this: God didn't stay distant. Jesus, the Son of God, was born into our world to bring us back to God — to forgive, to heal, and to give a hope that lasts. The angels called it \"good news of great joy that will be for all the people\" (Luke 2:10). That includes you. Read more in <a href=\"/blog/the-true-meaning-of-christmas\">the true meaning of Christmas</a>.",
+      },
+
+      { t: "h2", text: "If something stirs in you" },
+      {
+        t: "p",
+        text: "Sometimes people find something moving in them during a carol or a reading. If that happens, don't brush it off. Talk to the friend who invited you, or to someone at the church — or explore it in your own time. <a href=\"/know-jesus\">Know Jesus</a> explains the good news simply, and our <a href=\"/resources/gospel-of-john-reading-plan\">21-day Gospel of John plan</a> is a great next step.",
+      },
+      {
+        t: "callout",
+        title: "Questions about faith?",
+        text: "Honest answers to honest questions — about God, Jesus, the Bible and what it means to follow Him.",
+        href: "/know-jesus",
+        cta: "Know Jesus",
       },
     ],
   },

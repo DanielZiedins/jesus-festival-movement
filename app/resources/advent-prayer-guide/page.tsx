@@ -6,20 +6,10 @@ import Icon from "@/components/ui/Icon";
 import JsonLd from "@/components/JsonLd";
 import PrintButton from "@/components/PrintButton";
 import { SITE } from "@/lib/content";
+import { adventSunday } from "@/lib/season";
 
 // Re-render daily so the week dates roll over to next year after Christmas.
-export const revalidate = 86400;
-
-/** Advent Sunday: the fourth Sunday before Christmas Day. */
-function adventSunday(year: number): Date {
-  const christmas = new Date(Date.UTC(year, 11, 25));
-  const dow = christmas.getUTCDay();
-  const lastSunday = new Date(christmas);
-  lastSunday.setUTCDate(25 - (dow === 0 ? 7 : dow));
-  const first = new Date(lastSunday);
-  first.setUTCDate(lastSunday.getUTCDate() - 21);
-  return first;
-}
+export const revalidate = 3600;
 
 /** This season's Advent — next year's once Christmas has passed. */
 function currentAdvent(now = new Date()) {
@@ -170,7 +160,7 @@ export default function AdventGuidePage() {
               </div>
 
               {WEEKS.map((w, i) => (
-                <article key={w.theme} className="print-block rounded-[1.8rem] border border-white/10 bg-white/[.035] p-7 sm:p-8">
+                <article key={w.theme} id={`week-${i + 1}`} className="scroll-mt-28 print-block rounded-[1.8rem] border border-white/10 bg-white/[.035] p-7 sm:p-8">
                   <p className="text-xs font-bold uppercase tracking-[.22em] text-gold-400">
                     Week {i + 1} · from Sunday {fmt(weeks[i])}
                   </p>
@@ -200,7 +190,7 @@ export default function AdventGuidePage() {
                 </article>
               ))}
 
-              <article className="print-block rounded-[1.8rem] border border-gold/25 bg-gradient-to-br from-gold/[.08] to-ember/[.05] p-7 sm:p-8">
+              <article id="christmas-day" className="scroll-mt-28 print-block rounded-[1.8rem] border border-gold/25 bg-gradient-to-br from-gold/[.08] to-ember/[.05] p-7 sm:p-8">
                 <p className="text-xs font-bold uppercase tracking-[.22em] text-gold-400">December 25</p>
                 <h2 className="mt-2 font-display text-3xl font-bold uppercase tracking-[-.03em] text-white">Christmas Day</h2>
                 <blockquote className="mt-5 border-l-2 border-gold/60 pl-4 text-lg italic leading-relaxed text-white/85">
