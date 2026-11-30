@@ -779,6 +779,37 @@ export const ANSWERS: Answer[] = [
       { label: "Who is the Holy Spirit? A simple guide", href: "/blog/who-is-the-holy-spirit" },
     ],
   },
+  {
+    id: "when-does-advent-start",
+    q: "When does Advent start?",
+    topic: "faith",
+    short:
+      "Advent begins on the fourth Sunday before Christmas Day, so its date moves each year — always between November 27 and December 3. In 2026 Advent begins on Sunday, November 29; in 2027 on Sunday, November 28. It runs until Christmas Eve, and many churches mark its four Sundays with hope, peace, joy and love.",
+    detail: [
+      "Advent comes from the Latin adventus, meaning coming or arrival: it looks back to Jesus' birth and forward to His return.",
+      "Our free Advent prayer guide gives one week for each theme, with Scripture, prayers for your city and a simple action.",
+    ],
+    links: [
+      { label: "What is Advent?", href: "/blog/what-is-advent" },
+      { label: "How to celebrate Advent as a family", href: "/blog/how-to-celebrate-advent-as-a-family" },
+      { label: "Advent prayer guide for your city", href: "/resources/advent-prayer-guide" },
+    ],
+  },
+  {
+    id: "christmas-service-first-time",
+    q: "What happens at a Christmas Eve church service?",
+    topic: "faith",
+    short:
+      "Most Christmas Eve services last about an hour and include familiar carols, Bible readings of the Christmas story, a short talk about why Jesus came, prayer, and often candles during the final carol. Visitors are especially welcome: wear whatever is comfortable, and you won't be expected to sing, give money or share your details.",
+    detail: [
+      "Arrive about 15 minutes early — Christmas services fill up — and ask the welcome team anything.",
+      "Earlier services are often more family-focused; later ones are usually quieter and candlelit.",
+    ],
+    links: [
+      { label: "Going to church on Christmas Eve for the first time", href: "/blog/going-to-church-on-christmas-eve-for-the-first-time" },
+      { label: "The true meaning of Christmas", href: "/blog/the-true-meaning-of-christmas" },
+    ],
+  },
 ];
 
 export const ANSWER_BY_ID = new Map(ANSWERS.map((a) => [a.id, a]));

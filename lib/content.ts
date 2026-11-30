@@ -277,7 +277,7 @@ export const PAGE_UPDATED: Record<string, string> = {
   "/resources/gospel-of-john-reading-plan": "2026-11-17",
   "/shop": "2026-09-23",
   "/stories/kingdom-shop": "2026-09-24",
-  "/answers": "2026-11-17",
+  "/answers": "2026-11-30",
   "/glossary": "2026-11-17",
   "/know-jesus": "2026-11-16",
   "/network": "2026-10-07",
