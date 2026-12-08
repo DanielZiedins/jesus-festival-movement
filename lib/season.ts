@@ -11,6 +11,10 @@ export const CHRISTMAS_SEASON = [
   { label: "Free tool", title: "Christmas invitation card maker", href: "/resources/christmas-invitation" },
   { label: "Invite", title: "How to invite someone to church at Christmas", href: "/blog/how-to-invite-someone-to-church-at-christmas" },
   { label: "First time?", title: "Going to church on Christmas Eve: what to expect", href: "/blog/going-to-church-on-christmas-eve-for-the-first-time" },
+  { label: "Reading plan", title: "The Christmas story in 12 days", href: "/resources/christmas-story-reading-plan" },
+  { label: "The Bible", title: "Where is the Christmas story in the Bible?", href: "/blog/where-is-the-christmas-story-in-the-bible" },
+  { label: "At the table", title: "How to talk about Jesus at Christmas dinner", href: "/blog/how-to-talk-about-jesus-at-christmas-dinner" },
+  { label: "Hard season", title: "Lonely at Christmas? You're not alone", href: "/blog/lonely-at-christmas" },
 ] as const;
 
 /** November 1 to December 25. */

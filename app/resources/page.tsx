@@ -39,6 +39,7 @@ const RESOURCES: { group: string; items: Resource[] }[] = [
   {
     group: "For someone exploring faith",
     items: [
+      { title: "The Christmas story in 12 days", text: "An Advent reading plan from Isaiah to the manger, finishing on Christmas Eve. Tick it off or print it.", href: "/resources/christmas-story-reading-plan" },
       { title: "21 days in the Gospel of John", text: "One chapter a day, a key verse and one question. Tick off your progress or print it.", href: "/resources/gospel-of-john-reading-plan" },
       { title: "Know Jesus", text: "The good news explained simply, honest answers to common doubts, and a prayer anyone can pray.", href: "/know-jesus" },
       { title: "Your first 30 days as a Christian", text: "A warm, simple guide for new believers.", href: "/blog/i-just-became-a-christian-what-now" },

@@ -12,6 +12,7 @@ const EXPLORE = [
   ["Advent prayer guide", "/resources/advent-prayer-guide"],
   ["Christmas invitation maker", "/resources/christmas-invitation"],
   ["21 days in John", "/resources/gospel-of-john-reading-plan"],
+  ["Christmas story plan", "/resources/christmas-story-reading-plan"],
   ["All Jesus Festivals", "/festivals"],
   ["Jesus Festival Akuse, Ghana", "/akuse"],
   ["Answers", "/answers"],

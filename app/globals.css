@@ -1008,3 +1008,46 @@ input[type="search"]::-webkit-search-cancel-button {
     display: none;
   }
 }
+
+/* Starlight on the live Advent panel: two dot layers fading out of phase,
+   so the stars twinkle without anything moving. Opacity only (compositor). */
+.twinkle {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  pointer-events: none;
+  opacity: 0.55;
+  background-image:
+    radial-gradient(2.5px 2.5px at 12% 22%, rgba(255, 236, 190, 0.9), transparent 70%),
+    radial-gradient(1.7px 1.7px at 31% 78%, rgba(255, 255, 255, 0.8), transparent 70%),
+    radial-gradient(3.4px 3.4px at 54% 14%, rgba(255, 224, 150, 0.85), transparent 70%),
+    radial-gradient(1.7px 1.7px at 72% 64%, rgba(255, 255, 255, 0.75), transparent 70%),
+    radial-gradient(2.5px 2.5px at 91% 30%, rgba(255, 236, 190, 0.9), transparent 70%);
+}
+.twinkle-b {
+  background-image:
+    radial-gradient(1.7px 1.7px at 6% 70%, rgba(255, 255, 255, 0.8), transparent 70%),
+    radial-gradient(2.5px 2.5px at 24% 40%, rgba(255, 224, 150, 0.85), transparent 70%),
+    radial-gradient(1.7px 1.7px at 46% 88%, rgba(255, 255, 255, 0.7), transparent 70%),
+    radial-gradient(3.4px 3.4px at 66% 26%, rgba(255, 236, 190, 0.9), transparent 70%),
+    radial-gradient(1.7px 1.7px at 84% 82%, rgba(255, 255, 255, 0.75), transparent 70%);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .twinkle {
+    animation: twinkle 4.5s ease-in-out infinite alternate;
+  }
+  .twinkle-b {
+    animation-duration: 3.7s;
+    animation-delay: -2s;
+  }
+}
+@keyframes twinkle {
+  from { opacity: 0.25; }
+  to { opacity: 1; }
+}
+@media print {
+  .twinkle {
+    display: none;
+  }
+}

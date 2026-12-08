@@ -2,7 +2,7 @@
  * The 21-day Gospel of John plan: one chapter a day. Shared by the page, its
  * HowTo schema, and llms.txt so a day is only ever described once.
  */
-export type PlanDay = { day: number; title: string; key: string; ask: string };
+export type PlanDay = { day: number; title: string; key: string; ask: string; /** Passage to read; defaults to "John {day}". */ ref?: string };
 
 export const JOHN_PLAN: PlanDay[] = [
   { day: 1, title: "The Word became flesh", key: "John 1:14", ask: "What does it mean that God \"dwelt among us\"?" },

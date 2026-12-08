@@ -1,16 +1,28 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { JOHN_PLAN } from "@/lib/john-plan";
+import { JOHN_PLAN, type PlanDay } from "@/lib/john-plan";
 
 /**
  * Tick-off list for the 21-day John plan. Progress lives in localStorage on
  * this device only. Server HTML renders every day unticked, and saved
  * progress is applied after mount, so hydration always matches.
  */
-const KEY = "jfm-john-plan";
+type Props = {
+  plan?: PlanDay[];
+  storageKey?: string;
+  /** Shown when every day is ticked. */
+  doneText?: string;
+};
 
-export default function ReadingPlan() {
+/** "John 3" by default; plans whose readings aren't one chapter set `ref`. */
+const refOf = (d: PlanDay) => d.ref ?? `John ${d.day}`;
+
+export default function ReadingPlan({
+  plan = JOHN_PLAN,
+  storageKey: KEY = "jfm-john-plan",
+  doneText = "You've read the whole Gospel of John. Well done!",
+}: Props) {
   const [done, setDone] = useState<number[]>([]);
 
   useEffect(() => {
@@ -34,17 +46,17 @@ export default function ReadingPlan() {
     });
   };
 
-  const pct = Math.round((done.length / JOHN_PLAN.length) * 100);
-  const nextDay = JOHN_PLAN.find((d) => !done.includes(d.day));
+  const pct = Math.round((done.length / plan.length) * 100);
+  const nextDay = plan.find((d) => !done.includes(d.day));
 
   return (
     <div>
       <div className="no-print sticky top-20 z-20 mb-6 rounded-2xl border border-white/10 bg-[#070b18]/90 p-4 backdrop-blur-xl sm:p-5">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <p className="font-semibold text-white" aria-live="polite">
-            {done.length === JOHN_PLAN.length
-              ? "You've read the whole Gospel of John. Well done!"
-              : `${done.length} of ${JOHN_PLAN.length} days read${nextDay ? ` · next: Day ${nextDay.day}, John ${nextDay.day}` : ""}`}
+            {done.length === plan.length
+              ? doneText
+              : `${done.length} of ${plan.length} days read${nextDay ? ` · next: Day ${nextDay.day}, ${refOf(nextDay)}` : ""}`}
           </p>
           {done.length > 0 && (
             <button
@@ -72,7 +84,7 @@ export default function ReadingPlan() {
       </div>
 
       <ol className="grid gap-3 md:grid-cols-2 print:block">
-        {JOHN_PLAN.map((d) => {
+        {plan.map((d) => {
           const isDone = done.includes(d.day);
           return (
             <li key={d.day} className="print-block">
@@ -89,7 +101,7 @@ export default function ReadingPlan() {
                 />
                 <span>
                   <span className="block text-xs font-bold uppercase tracking-[.2em] text-gold-400">
-                    Day {d.day} · John {d.day}
+                    Day {d.day} · {refOf(d)}
                   </span>
                   <span className={`mt-1 block font-display text-lg font-bold leading-snug ${isDone ? "text-white/80" : "text-white"}`}>
                     {d.title}

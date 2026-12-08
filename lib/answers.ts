@@ -810,6 +810,48 @@ export const ANSWERS: Answer[] = [
       { label: "The true meaning of Christmas", href: "/blog/the-true-meaning-of-christmas" },
     ],
   },
+  {
+    id: "christmas-story-bible",
+    q: "Where is the Christmas story in the Bible?",
+    topic: "faith",
+    short:
+      "The birth of Jesus is told in Matthew 1–2 and Luke 1–2. Luke tells of the angel's visit to Mary, the birth in Bethlehem and the shepherds (Luke 2:1–20); Matthew tells of Joseph's dream and the wise men (Matthew 1:18–2:12). John 1:1–14 explains its meaning, and Isaiah 9:6 and Micah 5:2 foretold it centuries earlier.",
+    detail: [
+      "Read it in twelve short passages with the free Christmas story reading plan, finishing on Christmas Eve.",
+    ],
+    links: [
+      { label: "Where is the Christmas story in the Bible?", href: "/blog/where-is-the-christmas-story-in-the-bible" },
+      { label: "The Christmas story in 12 days", href: "/resources/christmas-story-reading-plan" },
+    ],
+  },
+  {
+    id: "faith-at-christmas-dinner",
+    q: "How do I talk about Jesus with family at Christmas?",
+    topic: "faith",
+    short:
+      "Pray for each person beforehand, then let Christmas raise the subject: ask what the season means to them and really listen. Share in a sentence or two what Jesus means to you personally. If someone pushes back, stay warm and curious rather than trying to win, and know when to change the subject. Kindness at the table often speaks loudest.",
+    detail: [
+      "Simple openers work best: \"What's your favourite Christmas memory?\" or \"What do you think Christmas is really about?\" An invitation to a Christmas Eve service is often the easiest next step.",
+    ],
+    links: [
+      { label: "How to talk about Jesus at Christmas dinner", href: "/blog/how-to-talk-about-jesus-at-christmas-dinner" },
+      { label: "How to answer hard questions about faith", href: "/blog/how-to-answer-hard-questions-about-faith" },
+    ],
+  },
+  {
+    id: "lonely-at-christmas",
+    q: "What can I do if I'm lonely at Christmas?",
+    topic: "faith",
+    short:
+      "You're far from alone in feeling this way. Plan Christmas Day ahead so it has shape, tell one person you'll be on your own, and look for a Christmas service or community meal — churches welcome everyone. Serving others helps too. If you're in crisis in Canada or the US, call or text 988 any time; in an emergency call 911.",
+    detail: [
+      "The first Christmas happened among outsiders: a family with no room and shepherds on the night shift. Jesus is called Immanuel, \"God with us\" — near to the lonely and the grieving.",
+    ],
+    links: [
+      { label: "Lonely at Christmas? You're not alone", href: "/blog/lonely-at-christmas" },
+      { label: "Going to church on Christmas Eve for the first time", href: "/blog/going-to-church-on-christmas-eve-for-the-first-time" },
+    ],
+  },
 ];
 
 export const ANSWER_BY_ID = new Map(ANSWERS.map((a) => [a.id, a]));

@@ -5808,6 +5808,7 @@ export const POSTS: Post[] = [
       "Beneath the lights and the shopping, Christmas is about one astonishing claim: God came near. The real meaning of Christmas, where its traditions point, and how to share it this year.",
     tldr: "The true meaning of Christmas is that God came near. Christians celebrate the birth of Jesus — God the Son becoming a human being — who came to rescue the world from sin and bring people back to God. The Bible calls Him Immanuel, \"God with us.\" Gifts, lights and gatherings point to that greater gift: a Saviour, given in love.",
     date: "2026-11-11",
+    updated: "2026-12-08",
     category: "Outreach",
     eyebrow: "Christmas",
     keywords: [
@@ -5891,7 +5892,7 @@ export const POSTS: Post[] = [
       },
       {
         t: "p",
-        text: "<em>For all the people.</em> Christmas isn't for the religious, the put-together or the cheerful only. It is for the lonely, the grieving, the sceptical and the far away too.",
+        text: "<em>For all the people.</em> Christmas isn't for the religious, the put-together or the cheerful only. It is for the lonely, the grieving, the sceptical and the far away too. (If this Christmas is a hard one for you, read <a href=\"/blog/lonely-at-christmas\">lonely at Christmas</a>.)",
       },
 
       { t: "h2", text: "Where the traditions point" },
@@ -5920,7 +5921,7 @@ export const POSTS: Post[] = [
         items: [
           {
             title: "Read the story",
-            text: "Read Luke 1–2 and Matthew 1–2 before the big day — alone, or aloud with family. It takes less than half an hour.",
+            text: "Read Luke 1–2 and Matthew 1–2 before the big day — alone, or aloud with family. It takes less than half an hour. Or follow <a href=\"/resources/christmas-story-reading-plan\">the Christmas story in 12 days</a> (<a href=\"/blog/where-is-the-christmas-story-in-the-bible\">every passage explained</a>).",
           },
           {
             title: "Pray through Advent",
@@ -6829,6 +6830,361 @@ export const POSTS: Post[] = [
         t: "callout",
         title: "Questions about faith?",
         text: "Honest answers to honest questions — about God, Jesus, the Bible and what it means to follow Him.",
+        href: "/know-jesus",
+        cta: "Know Jesus",
+      },
+    ],
+  },
+  {
+    slug: "how-to-talk-about-jesus-at-christmas-dinner",
+    title: "How to Talk About Jesus at Christmas Dinner (Without Making It Awkward)",
+    description:
+      "Christmas is the one day of the year Jesus is already on the table — on the cards, in the carols, in the name of the holiday. How to bring Him into family conversations naturally, handle pushback with grace, and let love do the talking.",
+    tldr: "You don't need a speech. Christmas already raises the subject — so pray beforehand, ask good questions, listen more than you talk, and share in a sentence or two what Jesus means to you personally. If someone pushes back, stay warm and curious rather than winning the argument. Love shown at the table often opens doors that words can't.",
+    date: "2026-12-08",
+    category: "Evangelism",
+    eyebrow: "Christmas conversations",
+    keywords: [
+      "how to talk about jesus at christmas",
+      "sharing faith with family at christmas",
+      "how to share the gospel with family",
+      "talking about faith at christmas dinner",
+      "christmas conversations about god",
+      "how to witness to family members",
+    ],
+    related: ["lotw", "reborn", "kingdom-base"],
+    faq: [
+      {
+        q: "How do I bring up Jesus at Christmas without being awkward?",
+        a: "Let Christmas do the opening for you. Ask a simple question like \"What does Christmas mean to you?\" or mention why you went to a carol service. Then listen. A natural, honest sentence about what Jesus means to you lands far better than a planned presentation.",
+      },
+      {
+        q: "What if my family doesn't want to talk about faith?",
+        a: "Respect it. Don't force the topic or bring it up again and again. Keep loving them well — helping with dishes, asking about their lives, being patient. Pray for them by name. Many people later remember who was kind to them long before they remember any argument.",
+      },
+      {
+        q: "What should I do if someone gets angry or argues?",
+        a: "Stay calm and kind. Thank them for being honest, ask what has shaped their view, and be willing to say \"I don't know, but I'd like to find out.\" You don't need to win. Gentleness and respect, as 1 Peter 3:15 says, are part of the answer.",
+      },
+    ],
+    body: [
+      {
+        t: "p",
+        text: "For a lot of Christians, Christmas dinner is when it hurts most. The people we love most are all in one room, and many of them don't know Jesus. We want to say something — but we don't want to ruin the turkey, start a fight or be \"that relative.\" Here's some good news: you don't have to choose between faithfulness and kindness.",
+      },
+
+      { t: "h2", text: "Christmas has already brought it up" },
+      {
+        t: "p",
+        text: "Think about it: the holiday is named after Christ. Carols on the radio sing about a Saviour. Cards show a manger. Christmas is the one day of the year when talking about Jesus isn't changing the subject — it <em>is</em> the subject. You aren't dragging faith into the conversation; you're simply noticing it's already there.",
+      },
+
+      { t: "h2", text: "Pray before you pass the potatoes" },
+      {
+        t: "p",
+        text: "Before the day, write down the names of the family members you'll see and pray for each one. Ask God for openings, for the right words, and for a gentle spirit. Ask Him to help you love them well whether or not faith ever comes up. Prayer changes the conversation before it starts — and it changes you.",
+      },
+      {
+        t: "scripture",
+        text: "Always be prepared to give an answer to everyone who asks you to give the reason for the hope that you have. But do this with gentleness and respect.",
+        ref: "1 Peter 3:15",
+      },
+
+      { t: "h2", text: "Questions that open doors" },
+      {
+        t: "p",
+        text: "Good questions do more than good arguments. They show you care about the person, and they let people think out loud. Try one of these and then genuinely listen:",
+      },
+      {
+        t: "list",
+        items: [
+          "\"What's your favourite Christmas memory from growing up?\"",
+          "\"Did you ever go to church at Christmas as a kid? What was it like?\"",
+          "\"What do you think Christmas is really about, underneath everything?\"",
+          "\"This year's been a lot. What's given you hope?\"",
+          "\"Is there anything you're praying or hoping for in the new year?\"",
+        ],
+      },
+
+      { t: "h2", text: "Share your story in a sentence" },
+      {
+        t: "p",
+        text: "If a door opens, you don't need a sermon. Share one honest sentence about what Jesus means to you. For example: \"Honestly, Christmas means more to me since I started following Jesus — knowing God came close gives me hope when things are hard.\" Then stop and let them respond. Short and personal beats long and theological every time. For help putting your story into words, read <a href=\"/blog/how-to-share-your-testimony\">how to share your testimony</a>.",
+      },
+
+      { t: "h2", text: "When someone pushes back" },
+      {
+        t: "steps",
+        items: [
+          { title: "Stay warm", text: "Your tone matters more than your argument. Smile, relax and keep your voice gentle." },
+          { title: "Get curious", text: "Ask: \"What makes you see it that way?\" Many objections come from real hurts — a bad church experience, a loss, an unanswered prayer." },
+          { title: "Admit what you don't know", text: "\"That's a good question. I don't know, but I'd love to look into it\" is honest and disarming." },
+          { title: "Know when to stop", text: "If the mood is turning, change the subject kindly. You can always pick it up another day, one on one." },
+        ],
+      },
+      {
+        t: "p",
+        text: "Common questions come up again and again. Our guide to <a href=\"/blog/how-to-answer-hard-questions-about-faith\">answering hard questions about faith</a> will help you prepare.",
+      },
+
+      { t: "h2", text: "Let love do the talking" },
+      {
+        t: "p",
+        text: "Sometimes the most powerful witness at Christmas has no words at all. Be first to help in the kitchen. Put your phone away. Ask the relative nobody talks to about their life. Forgive the comment that would usually set you off. Pray a short, sincere grace before the meal if your family is open to it. People notice when someone is different in a good way — and that's often what makes them ask.",
+      },
+
+      { t: "h2", text: "Invite, don't push" },
+      {
+        t: "p",
+        text: "One of the easiest next steps is an invitation. Ask a family member to come to a Christmas Eve service with you, or to read the <a href=\"/resources/christmas-story-reading-plan\">Christmas story in 12 days</a> together. If they've never been to church, send them <a href=\"/blog/going-to-church-on-christmas-eve-for-the-first-time\">what to expect at a Christmas Eve service</a> so they know what they're walking into.",
+      },
+      {
+        t: "callout",
+        title: "Pray first",
+        text: "Our free Advent prayer guide walks you through four weeks of praying for the people in your life and your city.",
+        href: "/resources/advent-prayer-guide",
+        cta: "Get the Advent guide",
+      },
+    ],
+  },
+  {
+    slug: "where-is-the-christmas-story-in-the-bible",
+    title: "Where Is the Christmas Story in the Bible? Every Passage, Explained",
+    description:
+      "The Christmas story is told in Matthew 1–2 and Luke 1–2, with John 1 and Isaiah's prophecies filling in the big picture. Where to find each part — the angel, Mary and Joseph, Bethlehem, the shepherds, the wise men — and what each Gospel emphasises.",
+    tldr: "The Christmas story is found in two Gospels: Matthew 1–2 (Joseph, the wise men, the escape to Egypt) and Luke 1–2 (Zechariah, Mary, the birth in Bethlehem, the shepherds, Simeon and Anna). John 1:1–14 explains its meaning — \"the Word became flesh\" — and prophets like Isaiah (7:14, 9:6–7) and Micah (5:2) foretold it centuries earlier.",
+    date: "2026-12-08",
+    category: "Discipleship",
+    eyebrow: "Bible basics",
+    keywords: [
+      "where is the christmas story in the bible",
+      "christmas story bible verses",
+      "nativity story in the bible",
+      "luke 2 christmas story",
+      "matthew christmas story",
+      "christmas bible readings",
+    ],
+    related: ["reborn", "lotw", "kd"],
+    faq: [
+      {
+        q: "Which books of the Bible tell the Christmas story?",
+        a: "Matthew and Luke tell the story of Jesus' birth, in Matthew chapters 1–2 and Luke chapters 1–2. John 1:1–14 explains its meaning, and Old Testament prophets such as Isaiah and Micah foretold it hundreds of years before.",
+      },
+      {
+        q: "Where is the shepherds' story in the Bible?",
+        a: "Luke 2:8–20. Angels appear to shepherds near Bethlehem, announce \"good news of great joy that will be for all the people,\" and the shepherds hurry to find Mary, Joseph and the baby lying in a manger, then tell everyone what they'd seen.",
+      },
+      {
+        q: "Were the wise men at the manger?",
+        a: "Probably not. Matthew 2:11 says the wise men came to \"the house\" and found \"the child\" with Mary. Most scholars think they arrived some time after the birth — possibly months later — even though nativity scenes usually show everyone together.",
+      },
+      {
+        q: "Why don't Mark and John tell the birth of Jesus?",
+        a: "Each Gospel writer chose a starting point for his purpose. Mark begins with Jesus' adult ministry. John begins before creation — \"In the beginning was the Word\" — showing that the baby of Bethlehem is the eternal Son of God who \"became flesh and made his dwelling among us\" (John 1:14).",
+      },
+    ],
+    body: [
+      {
+        t: "p",
+        text: "Most of us know the Christmas story from nativity plays and carols — but where is it actually written? Here is every part of the story, where to find it in the Bible, and why it matters. Keep it open beside you, or follow it day by day with our <a href=\"/resources/christmas-story-reading-plan\">12-day Christmas story reading plan</a>.",
+      },
+
+      { t: "h2", text: "The short answer" },
+      {
+        t: "p",
+        text: "The birth of Jesus is told in two of the four Gospels: <strong>Matthew 1–2</strong> and <strong>Luke 1–2</strong>. They tell the story from different angles and fit together. <strong>John 1:1–14</strong> gives the meaning behind it, and the Old Testament prophets promised it long before it happened.",
+      },
+
+      { t: "h2", text: "The promise: the prophets" },
+      {
+        t: "list",
+        items: [
+          "<strong>Isaiah 7:14</strong> — a virgin will give birth to a son called Immanuel, \"God with us\"",
+          "<strong>Isaiah 9:2–7</strong> — \"For to us a child is born\" — Wonderful Counsellor, Mighty God, Everlasting Father, Prince of Peace",
+          "<strong>Micah 5:2</strong> — a ruler will come from little Bethlehem",
+        ],
+      },
+      {
+        t: "p",
+        text: "These were written centuries before Jesus was born. Christmas isn't God's plan B; it's a promise kept.",
+      },
+
+      { t: "h2", text: "Luke's account: Mary, Bethlehem and the shepherds" },
+      {
+        t: "list",
+        items: [
+          "<strong>Luke 1:5–25</strong> — the angel Gabriel promises old Zechariah and Elizabeth a son: John the Baptist",
+          "<strong>Luke 1:26–38</strong> — Gabriel visits Mary: \"You will conceive and give birth to a son, and you are to call him Jesus\"",
+          "<strong>Luke 1:39–56</strong> — Mary visits Elizabeth and sings her song of praise (the Magnificat)",
+          "<strong>Luke 1:57–80</strong> — John the Baptist is born; Zechariah prophesies",
+          "<strong>Luke 2:1–7</strong> — the census, the journey to Bethlehem, and the baby laid in a manger",
+          "<strong>Luke 2:8–20</strong> — angels appear to shepherds; the shepherds find the baby and spread the news",
+          "<strong>Luke 2:21–40</strong> — Jesus is presented at the temple; Simeon and Anna recognise Him",
+        ],
+      },
+      {
+        t: "p",
+        text: "Luke, a careful historian (Luke 1:1–4), tells much of the story from Mary's side. He shows that the good news is for ordinary, overlooked people — like shepherds working the night shift.",
+      },
+      {
+        t: "scripture",
+        text: "Do not be afraid. I bring you good news that will cause great joy for all the people. Today in the town of David a Saviour has been born to you; he is the Messiah, the Lord.",
+        ref: "Luke 2:10–11",
+      },
+
+      { t: "h2", text: "Matthew's account: Joseph and the wise men" },
+      {
+        t: "list",
+        items: [
+          "<strong>Matthew 1:1–17</strong> — Jesus' family tree, from Abraham through King David",
+          "<strong>Matthew 1:18–25</strong> — an angel speaks to Joseph in a dream; Jesus is called Immanuel",
+          "<strong>Matthew 2:1–12</strong> — wise men (Magi) from the east follow a star and bring gold, frankincense and myrrh",
+          "<strong>Matthew 2:13–23</strong> — the family escapes to Egypt from King Herod, then settles in Nazareth",
+        ],
+      },
+      {
+        t: "p",
+        text: "Matthew tells much of the story from Joseph's side and shows again and again how Jesus fulfils the Old Testament. The wise men — foreigners from far away — show that Jesus came for every nation.",
+      },
+
+      { t: "h2", text: "John's account: what it all means" },
+      {
+        t: "p",
+        text: "John has no manger, shepherds or star. Instead he starts \"in the beginning\" and tells us who the baby really is: the eternal Word of God, through whom everything was made, who became a human being.",
+      },
+      {
+        t: "scripture",
+        text: "The Word became flesh and made his dwelling among us. We have seen his glory, the glory of the one and only Son, who came from the Father, full of grace and truth.",
+        ref: "John 1:14",
+      },
+
+      { t: "h2", text: "A few things nativity scenes get wrong" },
+      {
+        t: "list",
+        items: [
+          "<strong>The wise men</strong> probably arrived later — Matthew says they came to a house and found a child (Matthew 2:11)",
+          "<strong>The Bible never says there were three</strong> wise men — three gifts are listed, so tradition settled on three",
+          "<strong>The innkeeper</strong> isn't actually mentioned — only that \"there was no guest room available\" (Luke 2:7)",
+          "<strong>The date</strong> — the Bible doesn't give one. Christians chose December 25 to celebrate the birth, not to record it",
+        ],
+      },
+      {
+        t: "p",
+        text: "None of this changes the heart of the story. It just makes it more real: a real family, in a real town, under a real king, with God doing something astonishing in the middle of it.",
+      },
+
+      { t: "h2", text: "Why the story matters" },
+      {
+        t: "p",
+        text: "The angel told Joseph to call the baby Jesus, \"because he will save his people from their sins\" (Matthew 1:21). The manger points to the cross and the empty tomb. Christmas is the beginning of the rescue. Read <a href=\"/blog/the-true-meaning-of-christmas\">the true meaning of Christmas</a> and <a href=\"/blog/why-did-jesus-die\">why Jesus died</a> to follow the story all the way through.",
+      },
+      {
+        t: "callout",
+        title: "Read it in 12 days",
+        text: "Twelve short readings from Isaiah to John, with a key verse and one question each day — finishing on Christmas Eve.",
+        href: "/resources/christmas-story-reading-plan",
+        cta: "Start the plan",
+      },
+    ],
+  },
+  {
+    slug: "lonely-at-christmas",
+    title: "Lonely at Christmas? You're Not Alone — and You're Not Forgotten",
+    description:
+      "Christmas can be the loneliest time of year — after a loss, a breakup, a move or a long season on your own. Honest encouragement, practical steps for getting through the day, and what the Christmas story says to people who feel left out.",
+    tldr: "If you're lonely this Christmas, you are far from the only one, and it doesn't mean something is wrong with you. Plan your day ahead, reach out to one person, find a church service or community meal, and be gentle with yourself. The first Christmas happened among outsiders — God came near to the lonely. If you're in crisis in Canada or the US, call or text 988.",
+    date: "2026-12-08",
+    category: "Outreach",
+    eyebrow: "When Christmas is hard",
+    keywords: [
+      "lonely at christmas",
+      "alone at christmas",
+      "christmas loneliness",
+      "grief at christmas",
+      "how to cope with being alone at christmas",
+      "christmas when you're sad",
+    ],
+    related: ["lotw", "reborn", "kingdom-base"],
+    faq: [
+      {
+        q: "Is it normal to feel lonely at Christmas?",
+        a: "Yes, very. Christmas highlights who is missing — a loved one who has died, family who are far away or estranged, a relationship that ended. Seeing everyone else's celebrations can make it sharper. Feeling lonely doesn't mean something is wrong with you; it means you're human and you were made for connection.",
+      },
+      {
+        q: "What can I do if I'm alone on Christmas Day?",
+        a: "Plan the day in advance so it doesn't stretch out empty: go to a Christmas service, volunteer at or attend a community meal, arrange a video call, take a walk, and line up something you enjoy. Reach out to one person ahead of time — many people would be glad to include you if they knew.",
+      },
+      {
+        q: "Where can I get help if I'm struggling to cope?",
+        a: "If you're thinking about suicide or are in crisis, in Canada or the United States you can call or text 988, any time, day or night. In an emergency call 911. You can also talk to a doctor, a pastor or someone you trust. Reaching out is a strong thing to do, not a weak one.",
+      },
+    ],
+    body: [
+      {
+        t: "p",
+        text: "Everyone says it's the most wonderful time of the year. But for many people, Christmas is the hardest: the first one after a funeral, the first one after a divorce, the first one in a new city, or just another one on your own. If that's you, this is for you.",
+      },
+      {
+        t: "callout",
+        title: "If you're in crisis",
+        text: "In Canada or the United States, call or text 988 any time to reach the suicide crisis helpline. In an emergency, call 911. You matter, and help is there tonight.",
+      },
+
+      { t: "h2", text: "You're not the only one" },
+      {
+        t: "p",
+        text: "Loneliness at Christmas is very common, even if social media makes it look like everyone else is surrounded by family and laughter. Many people around you — neighbours, co-workers, people at the grocery store — are carrying grief or loneliness quietly this season. Being lonely doesn't mean you're unlovable. It means you were made for connection, and right now you're missing it.",
+      },
+
+      { t: "h2", text: "Christmas started with outsiders" },
+      {
+        t: "p",
+        text: "The first Christmas wasn't cozy. A young couple far from home, no room for them, a baby laid in a feeding trough. The first people to hear the news were shepherds — workers on the night shift, out on the edge of town. God chose to come near to people on the outside first.",
+      },
+      {
+        t: "scripture",
+        text: "The Lord is close to the brokenhearted and saves those who are crushed in spirit.",
+        ref: "Psalm 34:18",
+      },
+      {
+        t: "p",
+        text: "Jesus is called Immanuel, which means \"God with us\" (Matthew 1:23). Not God watching from far away, but God with you — in your empty apartment, in the hospital, at the graveside, in the quiet after everyone else has gone home.",
+      },
+
+      { t: "h2", text: "Practical ways to get through the day" },
+      {
+        t: "steps",
+        items: [
+          { title: "Plan it ahead", text: "An unplanned day feels endless. Write out a simple plan: morning, afternoon, evening. Even small things — a walk, a film, a favourite meal — give the day shape." },
+          { title: "Reach out to one person", text: "Text a friend, a neighbour or a relative before Christmas and say honestly that you'll be on your own. Many people would gladly include you or call — they just don't know." },
+          { title: "Go to a Christmas service", text: "Churches welcome everyone at Christmas, and many hold services on Christmas Eve and Christmas morning. You can sit at the back and simply listen. Read <a href=\"/blog/going-to-church-on-christmas-eve-for-the-first-time\">what to expect</a>." },
+          { title: "Look for a community meal", text: "Many churches and charities serve free Christmas meals. Call local churches or your community centre and ask. You can go as a guest — or as a volunteer." },
+          { title: "Serve someone else", text: "Helping others is one of the best cures for loneliness. Drop a card through a neighbour's door, call an older relative, or volunteer." },
+          { title: "Be gentle with yourself", text: "Limit time scrolling other people's celebrations. Rest. Let yourself feel sad without judging it. It's okay if this year isn't merry." },
+        ],
+      },
+
+      { t: "h2", text: "If you're grieving" },
+      {
+        t: "p",
+        text: "The first Christmas after losing someone is especially hard. It's okay to keep traditions or change them; to light a candle, set out a photo, or say their name aloud. Tell people what would help. Grief isn't a problem to fix — it's love with nowhere to go. And Christians hold onto a real hope: Jesus, who wept at His friend's grave (John 11:35), also said, \"I am the resurrection and the life\" (John 11:25).",
+      },
+
+      { t: "h2", text: "For churches and Christians: look around" },
+      {
+        t: "p",
+        text: "If you're not lonely this Christmas, someone near you probably is. Invite them to your table. Offer a ride to a service. Visit the widow on your street. Pray during Advent for people who will be alone — our <a href=\"/resources/advent-prayer-guide\">Advent prayer guide</a> includes exactly that. For more ideas, see <a href=\"/blog/christmas-outreach-ideas-for-churches\">Christmas outreach ideas for churches</a>.",
+      },
+
+      { t: "h2", text: "You are not forgotten" },
+      {
+        t: "p",
+        text: "Whatever this Christmas looks like for you, God has not forgotten you. Jesus came for the lonely, the grieving and the left-out — and He still does. If you'd like to know Him, <a href=\"/know-jesus\">start here</a>. You can talk to Him tonight, just as you are.",
+      },
+      {
+        t: "callout",
+        title: "Know Jesus",
+        text: "The God of Christmas came near — to you. Find out what that means and how to respond.",
         href: "/know-jesus",
         cta: "Know Jesus",
       },
