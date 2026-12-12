@@ -4,7 +4,7 @@ export default function manifest(): MetadataRoute.Manifest {
   return {
     name: "Jesus Festival Movement",
     short_name: "Jesus Festival",
-    description: "From Hamilton, Ontario to the nations — Gospel festivals that spark lasting movements.",
+    description: "From Hamilton, Ontario to the nations: Gospel festivals that spark lasting movements.",
     start_url: "/",
     display: "standalone",
     background_color: "#050812",

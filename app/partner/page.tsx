@@ -15,7 +15,7 @@ const HOME_URL = "https://www.kd-ziedins.com";
 export const metadata: Metadata = {
   title: "Partner With Daniel & Katie Ziedins",
   description:
-    "Daniel and Katie Ziedins serve with e3 Canada and I Am Second — equipping believers to share Jesus, gathering cities, and sending outreach teams. An invitation to pray, give and go with them.",
+    "Daniel and Katie Ziedins serve with e3 Canada and I Am Second, equipping believers to share Jesus, gathering cities, and sending outreach teams. An invitation to pray, give and go with them.",
   alternates: { canonical: `${SITE.url}/partner` },
   // Quiet on purpose: this is for people who are sent here, not a page the
   // movement site should be soliciting search traffic with. kd-ziedins.com is
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     url: `${SITE.url}/partner`,
     title: "Partner With Daniel & Katie Ziedins",
     description:
-      "Pray, give and go with Daniel and Katie — serving with e3 Canada and I Am Second since 2014.",
+      "Pray, give and go with Daniel and Katie, serving with e3 Canada and I Am Second since 2014.",
   },
 };
 
@@ -35,19 +35,19 @@ const WAYS = [
     icon: "pray" as const,
     kicker: "First, and most",
     title: "Pray",
-    body: "This is the part we ask for before anything else, and it is not a formality. The fruit we have seen — chains broken, people healed, hard men weeping in a park — has never once come from strategy. Pray for boldness, for our family, for the people we will meet this week whose names we do not know yet.",
+    body: "This is the part we ask for before anything else, and it is not a formality. The fruit we have seen (chains broken, people healed, hard men weeping in a park) has never once come from strategy. Pray for boldness, for our family, for the people we will meet this week whose names we do not know yet.",
   },
   {
     icon: "hands" as const,
     kicker: "If the Lord prompts you",
     title: "Give",
-    body: "Daniel and Katie are supported through e3 Canada, which means a monthly or one-time gift goes through e3's own secure giving page and funds the ministry directly — outreach, training, equipping churches, and the freedom to say yes when God opens a door.",
+    body: "Daniel and Katie are supported through e3 Canada, which means a monthly or one-time gift goes through e3's own secure giving page and funds the ministry directly: outreach, training, equipping churches, and the freedom to say yes when God opens a door.",
   },
   {
     icon: "globe" as const,
     kicker: "The invitation that costs most",
     title: "Go",
-    body: "Come out on a Thursday. Bring your church into a training. Start a group in your own neighbourhood, or a festival in your own city. The best partnership has never been a transaction — it is more people doing the same thing where they live.",
+    body: "Come out on a Thursday. Bring your church into a training. Start a group in your own neighbourhood, or a festival in your own city. The best partnership has never been a transaction; it is more people doing the same thing where they live.",
   },
 ];
 
@@ -55,7 +55,7 @@ const JOURNEY = [
   {
     year: "2014",
     title: "Love on Hamilton begins",
-    body: "Weekly street evangelism and practical care for Hamilton's homeless community — sharing the Gospel with everyone they meet.",
+    body: "Weekly street evangelism and practical care for Hamilton's homeless community, sharing the Gospel with everyone they meet.",
   },
   {
     year: "Growth",
@@ -75,7 +75,7 @@ const JOURNEY = [
   {
     year: "Today",
     title: "All for God's glory",
-    body: "Equipping churches, raising up bold believers, gathering cities around Jesus — believing Canada's greatest revival is at hand.",
+    body: "Equipping churches, raising up bold believers, gathering cities around Jesus, believing Canada's greatest revival is at hand.",
   },
 ];
 
@@ -107,7 +107,7 @@ export default function PartnerPage() {
                   <strong className="text-white">
                     that people would meet Jesus
                   </strong>{" "}
-                  — on the streets of Hamilton, in churches being equipped, and
+                  on the streets of Hamilton, in churches being equipped, and
                   in cities learning to gather around His name. This page is an
                   invitation to walk that road with us.
                 </p>
@@ -150,7 +150,7 @@ export default function PartnerPage() {
                   >
                     e3 Canada&apos;s
                   </a>{" "}
-                  own secure page — nothing is collected here.
+                  own secure page. Nothing is collected here.
                 </p>
               </Reveal>
             </div>
@@ -175,7 +175,7 @@ export default function PartnerPage() {
               <Reveal delay={0.06}>
                 <div className="mt-8 space-y-6 text-lg leading-relaxed text-white/70">
                   <p>
-                    In 2014 we began Love on Hamilton — walking our own city
+                    In 2014 we began Love on Hamilton, walking our own city
                     every week, sharing the Gospel with anyone who would listen
                     and bringing practical care to people living on the street.
                     We had no plan beyond obedience.
@@ -186,7 +186,7 @@ export default function PartnerPage() {
                     Baptisms and salvations often enough that they stopped being
                     remarkable and started being{" "}
                     <em className="text-white/85">Tuesday</em>. To God be all the
-                    glory — none of it was ours to engineer.
+                    glory; none of it was ours to engineer.
                   </p>
                   <p>
                     That small outreach grew into 50+ people gathering weekly to
@@ -199,7 +199,7 @@ export default function PartnerPage() {
                     <strong className="text-white">e3 Canada</strong> and{" "}
                     <strong className="text-white">I Am Second</strong>,
                     equipping believers to evangelize and helping establish
-                    multiplying churches — here, and around the world.
+                    multiplying churches, here, and around the world.
                   </p>
                 </div>
               </Reveal>
@@ -309,7 +309,7 @@ export default function PartnerPage() {
                 {[
                   [
                     "Weekly outreach",
-                    "Teams on the streets of Hamilton and beyond — every week, not just when it is convenient.",
+                    "Teams on the streets of Hamilton and beyond, every week, not just when it is convenient.",
                   ],
                   [
                     "Equipping the Church",
@@ -317,7 +317,7 @@ export default function PartnerPage() {
                   ],
                   [
                     "Gathering cities",
-                    "Jesus Festivals — free, family-friendly, and built so that something keeps running after the stage comes down.",
+                    "Jesus Festivals: free, family-friendly, and built so that something keeps running after the stage comes down.",
                   ],
                   [
                     "Sending and multiplying",
@@ -382,7 +382,7 @@ export default function PartnerPage() {
                   </a>
                 </div>
                 <p className="mx-auto mt-8 max-w-xl text-sm leading-relaxed text-white/50">
-                  And if giving is not where you are right now — please still
+                  And if giving is not where you are right now, please still
                   pray. That has never been the lesser option.
                 </p>
               </Reveal>
@@ -409,7 +409,7 @@ export default function PartnerPage() {
                   All for God&apos;s glory
                 </p>
                 <p className="mt-6 text-white/60">
-                  Thank you — genuinely. For reading this far, and for whatever
+                  Thank you, genuinely. For reading this far, and for whatever
                   the Lord leads you to do with it.
                 </p>
                 <p className="mt-2 font-display text-lg font-bold text-white">

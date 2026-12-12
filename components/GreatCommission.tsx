@@ -41,7 +41,7 @@ export default function GreatCommission() {
         <Reveal delay={0.12}>
           <p className="mt-6 text-xs font-bold uppercase tracking-[.32em] text-gold-400">Matthew 28:19</p>
           <p className="mx-auto mt-10 max-w-3xl text-balance text-lg leading-relaxed text-white/68 sm:text-xl">
-            The harvest is still before us. We believe our generation can play a part — through prayer, bold witness, united churches, and ordinary believers choosing to live on mission.
+            The harvest is still before us. We believe our generation can play a part: through prayer, bold witness, united churches, and ordinary believers choosing to live on mission.
           </p>
           <p className="mx-auto mt-5 max-w-3xl text-balance text-lg leading-relaxed text-white/68 sm:text-xl">
             In partnership with Love on The World, this movement exists to help believers reach cities and carry the love of Jesus to the nations.

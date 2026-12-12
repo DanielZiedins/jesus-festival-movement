@@ -108,7 +108,7 @@ tick();var t=setInterval(tick,1000);
             Happening now
           </p>
           <p className="mt-2 font-display text-2xl font-bold text-white">
-            The festival is on — join us!
+            The festival is on: join us!
           </p>
           <a
             href={watchHref}

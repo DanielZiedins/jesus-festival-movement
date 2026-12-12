@@ -7,7 +7,7 @@ function page(title: string, body: string, ok = true) {
   return new Response(
     `<!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>${title} — Jesus Festival Movement</title></head>
+<title>${title} | Jesus Festival Movement</title></head>
 <body style="margin:0;background:#05060f;color:#e8ebf7;font-family:system-ui,-apple-system,Segoe UI,sans-serif;">
 <div style="max-width:560px;margin:0 auto;padding:16vh 24px;text-align:center;">
   <div style="display:inline-block;width:44px;height:44px;line-height:44px;background:${ok ? "#f5c451" : "#ff6b35"};color:#05060f;font-size:24px;font-weight:700;border-radius:12px;">&#10013;</div>
@@ -38,7 +38,7 @@ async function unsubscribe(token: string) {
 
     return page(
       "You're unsubscribed",
-      "You won't receive any more emails from the Jesus Festival Movement. No hard feelings at all — we're still praying for you and your city.",
+      "You won't receive any more emails from the Jesus Festival Movement. No hard feelings at all. We're still praying for you and your city.",
     );
   } catch (err) {
     console.error("[unsubscribe] failed:", err);

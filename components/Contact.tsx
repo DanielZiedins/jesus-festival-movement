@@ -67,7 +67,7 @@ export default function Contact() {
               <span className="block text-gradient-gold">the stirring.</span>
             </h2>
             <p className="mt-7 max-w-xl text-lg leading-relaxed text-white/65">
-              It will take prayer, sacrifice, unity, and faith. But when lives are changed, people are baptized, the Gospel is preached, and a city is impacted — it is so worth it.
+              It will take prayer, sacrifice, unity, and faith. But when lives are changed, people are baptized, the Gospel is preached, and a city is impacted, it is so worth it.
             </p>
             <p className="mt-5 max-w-xl text-lg font-semibold leading-relaxed text-white">
               Reach out. We will help you take the next step.

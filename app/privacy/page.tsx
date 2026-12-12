@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   description:
     "What Jesus Festival Movement collects when you join the email list or contact us, why, who processes it, and how to see, correct or delete it. No ad tracking, no cookies, nothing sold.",
   alternates: { canonical: "/privacy" },
-  openGraph: { type: "article", url: PAGE, title: "Privacy Policy — Jesus Festival Movement" },
+  openGraph: { type: "article", url: PAGE, title: "Privacy Policy | Jesus Festival Movement" },
 };
 
 const SECTIONS: { id: string; title: string; body: ReactNode }[] = [
@@ -67,7 +67,7 @@ const SECTIONS: { id: string; title: string; body: ReactNode }[] = [
     body: (
       <>
         <p>
-          We store what you enter — your <strong>name</strong>, <strong>email</strong>, <strong>city or region</strong> and <strong>message</strong>, and your <strong>phone number</strong> and <strong>church or organization</strong> if you add them — so that our team can read it and reply.
+          We store what you enter (your <strong>name</strong>, <strong>email</strong>, <strong>city or region</strong> and <strong>message</strong>, and your <strong>phone number</strong> and <strong>church or organization</strong> if you add them) so that our team can read it and reply.
         </p>
         <p>
           To stop spam and repeated submissions, we also record your browser&apos;s user-agent string and a <strong>one-way, salted hash</strong> of your IP address and browser. That hash lets us notice the same sender submitting again within a minute; it cannot be turned back into your IP address, and <strong>we do not store your IP address itself</strong>.
@@ -100,9 +100,9 @@ const SECTIONS: { id: string; title: string; body: ReactNode }[] = [
       <>
         <p>We do not sell or share your information with anyone for their own purposes. A small number of service providers process it on our behalf, only to provide their service to us:</p>
         <ul>
-          <li><strong>Vercel</strong> — hosts the website and provides the measurement described above.</li>
-          <li><strong>Supabase</strong> — stores email-list and contact-form records in a database.</li>
-          <li><strong>Resend</strong> — delivers our emails.</li>
+          <li><strong>Vercel</strong>: hosts the website and provides the measurement described above.</li>
+          <li><strong>Supabase</strong>: stores email-list and contact-form records in a database.</li>
+          <li><strong>Resend</strong>: delivers our emails.</li>
         </ul>
         <p>Images on this site are fetched and served from our own domain, so viewing them does not connect your browser to the photo provider.</p>
       </>
@@ -113,7 +113,7 @@ const SECTIONS: { id: string; title: string; body: ReactNode }[] = [
     title: "Links to other sites, and giving",
     body: (
       <p>
-        This site links to our shop, partner ministries and the wider network. Once you leave this site, the other site&apos;s own privacy policy applies. In particular, any gift made through our partnership page is processed entirely on e3 Canada&apos;s own secure giving page — we never see or store payment details here.
+        This site links to our shop, partner ministries and the wider network. Once you leave this site, the other site&apos;s own privacy policy applies. In particular, any gift made through our partnership page is processed entirely on e3 Canada&apos;s own secure giving page. We never see or store payment details here.
       </p>
     ),
   },
@@ -188,7 +188,7 @@ export default function PrivacyPage() {
                 Your information, <span className="text-gradient-gold">handled with care.</span>
               </h1>
               <p className="mt-6 text-lg leading-relaxed text-white/70">
-                What we collect, why we collect it, and how to see, correct or delete it — in plain words.
+                What we collect, why we collect it, and how to see, correct or delete it, in plain words.
               </p>
               <p className="mt-6 text-sm text-white/55">
                 Last updated <time dateTime={UPDATED}>{UPDATED_LABEL}</time>
@@ -200,7 +200,7 @@ export default function PrivacyPage() {
         <section className="pb-24">
           <div className="container-x">
             <div className="mx-auto grid max-w-5xl gap-12 lg:grid-cols-[14rem_1fr]">
-              {/* On this page — long policies need a map, and this one will grow. */}
+              {/* On this page: long policies need a map, and this one will grow. */}
               <nav aria-label="On this page" className="hidden lg:block">
                 <div className="sticky top-28">
                   <p className="text-xs font-bold uppercase tracking-[.22em] text-white/55">On this page</p>

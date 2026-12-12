@@ -4,7 +4,7 @@ export const SITE = {
   url: "https://www.jesusfestivalmovement.com",
   email: "Hello@JesusFestival.ca",
   tagline:
-    "From Hamilton, Ontario to the nations — helping cities lift up Jesus, preach the Gospel, and spark movements that last.",
+    "From Hamilton, Ontario to the nations, helping cities lift up Jesus, preach the Gospel, and spark movements that last.",
   description:
     "Jesus Festival Movement helps cities gather the Church, lift up Jesus, proclaim the Gospel, celebrate baptisms, and build lasting local outreach.",
 } as const;
@@ -18,7 +18,7 @@ export const FAQS = [
   {
     question: "How can I bring Jesus Festival to my city?",
     answer:
-      "Begin with prayer, gather a small group of trusted local leaders, and send us a message. You do not need a finished plan—we will help you discern the next faithful step.",
+      "Begin with prayer, gather a small group of trusted local leaders, and send us a message. You do not need a finished plan. We will help you discern the next faithful step.",
   },
   {
     question: "Do I need to be a pastor or ministry leader?",
@@ -100,7 +100,7 @@ export const MOVEMENT_STAGES = [
     region: "Ontario, Canada",
     label: "The vision expands",
     description:
-      "Worship in the Wild carried the same heart into Niagara Falls — two free days of worship, the Gospel and church unity at the Fallsview Event Grounds, June 19–20, 2026.",
+      "Worship in the Wild carried the same heart into Niagara Falls: two free days of worship, the Gospel and church unity at the Fallsview Event Grounds, June 19–20, 2026.",
     link: "https://JesusFestivalNiagara.com",
     linkLabel: "JesusFestivalNiagara.com",
     imageAlt: "Aerial view of Horseshoe Falls in Niagara Falls, Ontario",
@@ -117,7 +117,7 @@ export const MOVEMENT_STAGES = [
     eventSlug: "akuse",
     label: "Happening next · 3–4 Sept 2026",
     description:
-      "The movement reaches West Africa. Two days of worship, the Word and prayer at Akuse Taxi Station with Rev. Ezekiel Ashiley — free, open to all, and streaming live to the world.",
+      "The movement reaches West Africa. Two days of worship, the Word and prayer at Akuse Taxi Station with Rev. Ezekiel Ashiley: free, open to all, and streaming live to the world.",
     link: "/akuse",
     linkLabel: "Festival details & live stream",
     imageAlt: "An open-air festival crowd bathed in warm golden stage light",
@@ -132,7 +132,7 @@ export const MOVEMENT_STAGES = [
     region: "Your city could be next",
     label: "The invitation",
     description:
-      "We are believing for local expressions in cities and nations — each rooted in prayer, local unity, clear Gospel proclamation, and lasting fruit.",
+      "We are believing for local expressions in cities and nations, each rooted in prayer, local unity, clear Gospel proclamation, and lasting fruit.",
     link: "#contact",
     linkLabel: "Start the conversation",
     imageAlt: "Earth at night with city lights viewed from space",
@@ -199,7 +199,7 @@ export const SIMPLE_STEPS = [
   {
     number: "03",
     title: "Reach out",
-    description: "Tell us what God is putting on your heart — no polished plan required.",
+    description: "Tell us what God is putting on your heart. No polished plan required.",
   },
   {
     number: "04",
@@ -216,7 +216,7 @@ export const SIMPLE_STEPS = [
  */
 export const TESTIMONIES = [
   {
-    quote: "I was lost — who would have thought Jesus led me here!",
+    quote: "I was lost. Who would have thought Jesus led me here!",
     name: "Shared at the baptism tank",
     place: "Jesus Festival Hamilton 2026",
   },
@@ -278,7 +278,7 @@ export const PAGE_UPDATED: Record<string, string> = {
   "/resources/christmas-story-reading-plan": "2026-12-08",
   "/shop": "2026-09-23",
   "/stories/kingdom-shop": "2026-09-24",
-  "/answers": "2026-12-08",
+  "/answers": "2026-12-12",
   "/glossary": "2026-11-17",
   "/know-jesus": "2026-11-16",
   "/network": "2026-10-07",
@@ -290,7 +290,7 @@ export const FOUNDERS = [
     id: "daniel-ziedins",
     name: "Daniel Ziedins",
     role: "Kingdom builder & evangelist",
-    bio: "A husband, dad and evangelist from Hamilton who has been building things since he was twelve. Alongside the Jesus Festival he started Love on The World, Thy Kingdom Network and Seek First — all aimed at helping people encounter Jesus and live a life that counts.",
+    bio: "A husband, dad and evangelist from Hamilton who has been building things since he was twelve. Alongside the Jesus Festival he started Love on The World, Thy Kingdom Network and Seek First, all aimed at helping people encounter Jesus and live a life that counts.",
     url: "https://www.danielziedins.com",
     sameAs: ["https://www.danielziedins.com", "https://www.kd-ziedins.com"],
   },

@@ -74,7 +74,7 @@ export default function JoinForm({
           You&apos;re in.
         </p>
         <p className="mx-auto mt-3 max-w-md leading-relaxed text-white/75">
-          Your first letter is on its way — check your inbox in the next minute
+          Your first letter is on its way. Check your inbox in the next minute
           or two. Welcome to the movement.
         </p>
         <p className="mt-4 text-sm text-gold-400">
@@ -90,7 +90,7 @@ export default function JoinForm({
 
   return (
     <form onSubmit={onSubmit} className="w-full">
-      {/* honeypot — hidden from humans, catnip for bots */}
+      {/* honeypot: hidden from humans, catnip for bots */}
       <div aria-hidden="true" className="absolute left-[-9999px] top-auto h-px w-px overflow-hidden">
         <label>
           Website

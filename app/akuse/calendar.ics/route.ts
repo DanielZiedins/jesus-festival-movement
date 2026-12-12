@@ -40,10 +40,10 @@ export function GET() {
         // Ghana runs on GMT year-round, so Z times are also local times.
         `DTSTART:${day}T090000Z`,
         `DTEND:${day}T200000Z`,
-        fold(`SUMMARY:${esc(`${ev.name} — ${d.label}`)}`),
+        fold(`SUMMARY:${esc(`${ev.name}: ${d.label}`)}`),
         fold(
           `DESCRIPTION:${esc(
-            `"${ev.theme}" (${ev.scripture.ref}) with ${ev.speaker.name}. Morning 9:00 AM, evening 6:00 PM. Free — all are welcome. Streaming live as ${ev.streaming.label} on ${ev.streaming.platforms.join(" and ")}. Details: ${url}`,
+            `"${ev.theme}" (${ev.scripture.ref}) with ${ev.speaker.name}. Morning 9:00 AM, evening 6:00 PM. Free, all are welcome. Streaming live as ${ev.streaming.label} on ${ev.streaming.platforms.join(" and ")}. Details: ${url}`,
           )}`,
         ),
         fold(`LOCATION:${esc(`${ev.venue}, ${ev.city}, ${ev.country}`)}`),

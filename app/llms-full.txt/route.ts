@@ -39,7 +39,7 @@ function block(b: Block): string {
     case "h3":
       return `#### ${md(b.text)}`;
     case "quote":
-      return `> ${md(b.text)}${b.cite ? ` — ${b.cite}` : ""}`;
+      return `> ${md(b.text)}${b.cite ? ` (${b.cite})` : ""}`;
     case "scripture":
       return `> ${md(b.text)} (${b.ref})`;
     case "list":
@@ -47,7 +47,7 @@ function block(b: Block): string {
     case "callout":
       return `**${md(b.title)}** ${md(b.text)}${b.href ? ` [${b.cta ?? "More"}](${b.href.startsWith("/") ? SITE.url + b.href : b.href})` : ""}`;
     case "steps":
-      return b.items.map((it, i) => `${i + 1}. **${md(it.title)}** — ${md(it.text)}`).join("\n");
+      return b.items.map((it, i) => `${i + 1}. **${md(it.title)}**: ${md(it.text)}`).join("\n");
   }
 }
 
@@ -56,7 +56,7 @@ export function GET() {
   const out: string[] = [];
 
   out.push(
-    `# ${SITE.name} — full text`,
+    `# ${SITE.name}: full text`,
     "",
     `> ${SITE.description}`,
     "",
@@ -104,13 +104,13 @@ export function GET() {
 
   // ── Playbook ────────────────────────────────────────────────────────────
   out.push(
-    "## How to start a Jesus Festival — the 13-step playbook",
+    "## How to start a Jesus Festival: the 13-step playbook",
     "",
     `Canonical: ${u}/start-a-jesus-festival/playbook`,
     "",
   );
   for (const phase of PLAYBOOK_PHASES) {
-    out.push(`### ${phase.phase} — ${phase.subtitle}`, "");
+    out.push(`### ${phase.phase}: ${phase.subtitle}`, "");
     for (const n of phase.steps) {
       const step = STEPS.find((s) => s.n === n)!;
       const d = PLAYBOOK_DETAIL[n];
@@ -124,7 +124,7 @@ export function GET() {
   // ── Glossary ────────────────────────────────────────────────────────────
   out.push("## Glossary", "", `Canonical: ${u}/glossary`, "");
   for (const t of [...GLOSSARY].sort((x, y) => x.term.localeCompare(y.term))) {
-    out.push(`**${t.term}** — ${t.definition}${t.ref ? ` (${t.ref})` : ""} Canonical: ${u}/glossary#${t.id}`, "");
+    out.push(`**${t.term}**: ${t.definition}${t.ref ? ` (${t.ref})` : ""} Canonical: ${u}/glossary#${t.id}`, "");
   }
 
   // ── Journal ─────────────────────────────────────────────────────────────

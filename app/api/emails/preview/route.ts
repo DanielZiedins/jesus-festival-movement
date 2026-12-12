@@ -20,7 +20,7 @@ function index() {
     (f) => `
       <li style="margin:0 0 10px;">
         <a href="?flow=${f.key}" style="color:#f5c451;font-size:16px;">
-          Day ${f.dayOffset} — ${f.label}
+          Day ${f.dayOffset}: ${f.label}
         </a>
         <div style="color:#8b93b8;font-size:13px;">${f.key}</div>
       </li>`,
@@ -31,7 +31,7 @@ function index() {
 <body style="margin:0;background:#05060f;color:#e8ebf7;font-family:system-ui,sans-serif;padding:48px 24px;">
 <div style="max-width:620px;margin:0 auto;">
   <h1 style="font-size:26px;">The Movement Letters</h1>
-  <p style="color:#a2abd0;">Preview only — nothing is sent from this page.</p>
+  <p style="color:#a2abd0;">Preview only: nothing is sent from this page.</p>
   <ul style="list-style:none;padding:0;margin-top:28px;">${rows}</ul>
 </div></body>`,
     { headers: { "content-type": "text/html; charset=utf-8" } },

@@ -148,7 +148,7 @@ export default function InviteCardBuilder() {
           </button>
         </div>
         <p className="text-sm leading-relaxed text-white/60">
-          Your details stay on this device — nothing is sent or saved anywhere else.
+          Your details stay on this device. Nothing is sent or saved anywhere else.
         </p>
       </form>
 

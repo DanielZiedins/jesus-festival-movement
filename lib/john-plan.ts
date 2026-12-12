@@ -10,7 +10,7 @@ export const JOHN_PLAN: PlanDay[] = [
   { day: 3, title: "Born again", key: "John 3:16", ask: "What does Jesus say you need, and how is it received?" },
   { day: 4, title: "The woman at the well", key: "John 4:14", ask: "What \"thirst\" in your life is Jesus offering to meet?" },
   { day: 5, title: "Healing at the pool", key: "John 5:24", ask: "What does Jesus promise to the one who hears and believes?" },
-  { day: 6, title: "The bread of life", key: "John 6:35", ask: "Why did some people walk away — and why did Peter stay?" },
+  { day: 6, title: "The bread of life", key: "John 6:35", ask: "Why did some people walk away, and why did Peter stay?" },
   { day: 7, title: "Rivers of living water", key: "John 7:37–38", ask: "Who does Jesus invite to come to Him?" },
   { day: 8, title: "The light of the world", key: "John 8:12", ask: "What does it look like to follow the light today?" },
   { day: 9, title: "The man born blind", key: "John 9:25", ask: "What could you say, like him, about what Jesus has done?" },
@@ -24,6 +24,6 @@ export const JOHN_PLAN: PlanDay[] = [
   { day: 17, title: "Jesus prays for us", key: "John 17:20–21", ask: "Jesus prayed for you here. What did He ask for?" },
   { day: 18, title: "Arrested and denied", key: "John 18:37", ask: "Where do you see Peter's fear in yourself?" },
   { day: 19, title: "\"It is finished\"", key: "John 19:30", ask: "What was finished on the cross?" },
-  { day: 20, title: "He is risen", key: "John 20:31", ask: "Why did John write this book — and has it done that for you?" },
+  { day: 20, title: "He is risen", key: "John 20:31", ask: "Why did John write this book, and has it done that for you?" },
   { day: 21, title: "Breakfast on the shore", key: "John 21:17", ask: "Peter failed and was restored. What does Jesus ask you?" },
 ];

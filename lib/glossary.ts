@@ -29,7 +29,7 @@ export const GLOSSARY: Term[] = [
     id: "altar-call",
     term: "Altar call",
     definition:
-      "An invitation, usually at the end of a Gospel message, for people to respond publicly to Jesus — to give their life to Him, come back to Him, or ask for prayer. At an outdoor event it usually means walking to the front or to a prayer tent, where a trained team member meets them.",
+      "An invitation, usually at the end of a Gospel message, for people to respond publicly to Jesus: to give their life to Him, come back to Him, or ask for prayer. At an outdoor event it usually means walking to the front or to a prayer tent, where a trained team member meets them.",
     href: "/blog/how-to-give-an-altar-call-at-an-outdoor-event",
     linkLabel: "How to give an altar call",
   },
@@ -37,7 +37,7 @@ export const GLOSSARY: Term[] = [
     id: "apologetics",
     term: "Apologetics",
     definition:
-      "Giving reasons for the Christian faith — explaining why it is true and makes sense, and answering honest questions and objections. From the Greek apologia, a reasoned defence; it has nothing to do with apologising. Done well, it is gentle, respectful and points people to Jesus.",
+      "Giving reasons for the Christian faith: explaining why it is true and makes sense, and answering honest questions and objections. From the Greek apologia, a reasoned defence; it has nothing to do with apologising. Done well, it is gentle, respectful and points people to Jesus.",
     ref: "1 Peter 3:15",
     href: "/blog/how-to-answer-hard-questions-about-faith",
     linkLabel: "Answering hard questions",
@@ -46,7 +46,7 @@ export const GLOSSARY: Term[] = [
     id: "baptism",
     term: "Baptism",
     definition:
-      "Being immersed in water as a public declaration that you have died to your old life and been raised to new life in Jesus. It doesn't save you — faith in Christ does — but Jesus commanded it of His followers as the normal first step of obedience.",
+      "Being immersed in water as a public declaration that you have died to your old life and been raised to new life in Jesus. It doesn't save you (faith in Christ does), but Jesus commanded it of His followers as the normal first step of obedience.",
     ref: "Romans 6:4",
     href: "/blog/what-is-baptism",
     linkLabel: "What is baptism?",
@@ -73,7 +73,7 @@ export const GLOSSARY: Term[] = [
     id: "evangelism",
     term: "Evangelism",
     definition:
-      "Sharing the good news of Jesus — that God loves us, that Jesus died for our sins and rose again, and that anyone who turns from sin and trusts Him as Lord is forgiven and made new — and inviting people to respond. From the Greek euangelion, meaning good news.",
+      "Sharing the good news of Jesus (that God loves us, that Jesus died for our sins and rose again, and that anyone who turns from sin and trusts Him as Lord is forgiven and made new) and inviting people to respond. From the Greek euangelion, meaning good news.",
     ref: "Romans 1:16",
     href: "/blog/what-is-evangelism",
     linkLabel: "What is evangelism?",
@@ -107,7 +107,7 @@ export const GLOSSARY: Term[] = [
     id: "grace",
     term: "Grace",
     definition:
-      "God's undeserved kindness — His favour, forgiveness and help given freely to people who could never earn them. Christians are saved by grace through faith in Jesus, not by good works, and grace then changes how they live.",
+      "God's undeserved kindness: His favour, forgiveness and help given freely to people who could never earn them. Christians are saved by grace through faith in Jesus, not by good works, and grace then changes how they live.",
     ref: "Ephesians 2:8–9",
     href: "/blog/what-is-grace",
     linkLabel: "What is grace?",
@@ -125,7 +125,7 @@ export const GLOSSARY: Term[] = [
     id: "holy-spirit",
     term: "Holy Spirit",
     definition:
-      "God Himself — the third person of the Trinity with the Father and the Son. Not an impersonal force but a person who gives new birth, lives in every Christian, helps them pray and understand the Bible, makes them more like Jesus and gives courage to share the Gospel.",
+      "God Himself: the third person of the Trinity with the Father and the Son. Not an impersonal force but a person who gives new birth, lives in every Christian, helps them pray and understand the Bible, makes them more like Jesus and gives courage to share the Gospel.",
     ref: "Acts 1:8",
     href: "/blog/who-is-the-holy-spirit",
     linkLabel: "Who is the Holy Spirit?",
@@ -134,7 +134,7 @@ export const GLOSSARY: Term[] = [
     id: "incarnation",
     term: "Incarnation",
     definition:
-      "The Christian belief that God the Son became a real human being in Jesus — fully God and fully human — without ceasing to be God. From the Latin for in flesh. It is what Christmas celebrates: God came near, as Immanuel, God with us.",
+      "The Christian belief that God the Son became a real human being in Jesus, fully God and fully human, without ceasing to be God. From the Latin for in flesh. It is what Christmas celebrates: God came near, as Immanuel, God with us.",
     ref: "John 1:14",
     href: "/blog/the-true-meaning-of-christmas",
     linkLabel: "The true meaning of Christmas",
@@ -143,7 +143,7 @@ export const GLOSSARY: Term[] = [
     id: "jesus-festival",
     term: "Jesus Festival",
     definition:
-      "A free, public, outdoor Gospel celebration where churches across a city come together for worship, testimonies, clear preaching of the Gospel, prayer, and often baptisms — open to everyone, with no ticket and no collection.",
+      "A free, public, outdoor Gospel celebration where churches across a city come together for worship, testimonies, clear preaching of the Gospel, prayer, and often baptisms, open to everyone, with no ticket and no collection.",
     href: "/blog/what-actually-happens-at-a-jesus-festival",
     linkLabel: "What happens at a Jesus Festival",
   },
@@ -151,7 +151,7 @@ export const GLOSSARY: Term[] = [
     id: "kingdom-of-god",
     term: "Kingdom of God",
     definition:
-      "God's reign — His rule as King, and the righteousness, peace and joy that come wherever He reigns. It was the centre of Jesus' preaching: already present in Him, and coming in fullness when He returns. You enter it by being born again through faith in Jesus.",
+      "God's reign: His rule as King, and the righteousness, peace and joy that come wherever He reigns. It was the centre of Jesus' preaching: already present in Him, and coming in fullness when He returns. You enter it by being born again through faith in Jesus.",
     ref: "Mark 1:15",
     href: "/blog/what-is-the-kingdom-of-god",
     linkLabel: "What is the Kingdom of God?",
@@ -160,7 +160,7 @@ export const GLOSSARY: Term[] = [
     id: "oikos",
     term: "Oikos",
     definition:
-      "The New Testament word usually translated household. It means your whole relational world — family, friends, workmates and neighbours — the people God has already placed around you, and the people most likely to hear the Gospel from you.",
+      "The New Testament word usually translated household. It means your whole relational world (family, friends, workmates and neighbours), the people God has already placed around you, and the people most likely to hear the Gospel from you.",
     href: "/blog/share-the-gospel-with-someone-you-already-know",
     linkLabel: "Sharing the Gospel with people you know",
   },
@@ -168,7 +168,7 @@ export const GLOSSARY: Term[] = [
     id: "open-air-preaching",
     term: "Open-air preaching",
     definition:
-      "Proclaiming the Gospel in a public outdoor space — a park, a square, a street or a festival stage — to whoever is passing or gathered. Jesus taught crowds outdoors, and the apostles preached in streets and marketplaces.",
+      "Proclaiming the Gospel in a public outdoor space (a park, a square, a street or a festival stage) to whoever is passing or gathered. Jesus taught crowds outdoors, and the apostles preached in streets and marketplaces.",
     ref: "Acts 17:17",
     href: "/blog/how-to-preach-the-gospel-outdoors",
     linkLabel: "How to preach outdoors",
@@ -185,7 +185,7 @@ export const GLOSSARY: Term[] = [
     id: "repentance",
     term: "Repentance",
     definition:
-      "Turning away from sin and toward God — a change of mind and direction, not just regret. In the Bible, repentance and faith in Jesus go together as the response to the Gospel.",
+      "Turning away from sin and toward God: a change of mind and direction, not just regret. In the Bible, repentance and faith in Jesus go together as the response to the Gospel.",
     ref: "Acts 3:19",
     href: "/know-jesus",
     linkLabel: "How to respond to Jesus",
@@ -194,7 +194,7 @@ export const GLOSSARY: Term[] = [
     id: "response-team",
     term: "Response team",
     definition:
-      "Trained believers, usually from partner churches, who care for people who respond to the Gospel at an event: welcoming them, listening, explaining the Gospel, praying together and offering a next step — always in pairs and with safeguarding in place.",
+      "Trained believers, usually from partner churches, who care for people who respond to the Gospel at an event: welcoming them, listening, explaining the Gospel, praying together and offering a next step, always in pairs and with safeguarding in place.",
     href: "/resources/response-team",
     linkLabel: "The response team card",
   },
@@ -202,7 +202,7 @@ export const GLOSSARY: Term[] = [
     id: "resurrection",
     term: "Resurrection",
     definition:
-      "Jesus rising bodily from the dead on the third day after His crucifixion — the event Christianity stands or falls on. It shows His death paid for sin and that death is defeated, and it is the promise that everyone who belongs to Him will be raised too.",
+      "Jesus rising bodily from the dead on the third day after His crucifixion, the event Christianity stands or falls on. It shows His death paid for sin and that death is defeated, and it is the promise that everyone who belongs to Him will be raised too.",
     ref: "1 Corinthians 15:3–4",
     href: "/blog/why-did-jesus-die",
     linkLabel: "Why did Jesus die?",
@@ -211,7 +211,7 @@ export const GLOSSARY: Term[] = [
     id: "revival",
     term: "Revival",
     definition:
-      "A season when God renews the spiritual life of His people by His Spirit — deep repentance, fresh love for Jesus and Scripture, earnest prayer and holy living — which often overflows into many unbelievers coming to faith.",
+      "A season when God renews the spiritual life of His people by His Spirit (deep repentance, fresh love for Jesus and Scripture, earnest prayer and holy living), which often overflows into many unbelievers coming to faith.",
     ref: "Psalm 85:6",
     href: "/blog/what-is-revival",
     linkLabel: "What is revival?",
@@ -220,7 +220,7 @@ export const GLOSSARY: Term[] = [
     id: "salvation",
     term: "Salvation",
     definition:
-      "Being rescued by God from sin and its consequences, and brought into new, eternal life with Him. Christians believe salvation is a gift received by grace through faith in Jesus, who died and rose again — not something earned by good works.",
+      "Being rescued by God from sin and its consequences, and brought into new, eternal life with Him. Christians believe salvation is a gift received by grace through faith in Jesus, who died and rose again, not something earned by good works.",
     ref: "Ephesians 2:8–9",
     href: "/blog/what-is-the-gospel",
     linkLabel: "What is the Gospel?",
@@ -229,7 +229,7 @@ export const GLOSSARY: Term[] = [
     id: "street-evangelism",
     term: "Street evangelism",
     definition:
-      "Starting conversations about Jesus with people in public places — parks, streets, markets — usually as a small team: offering prayer, listening, sharing a personal story and the Gospel, and inviting people to respond without pressure.",
+      "Starting conversations about Jesus with people in public places (parks, streets, markets), usually as a small team: offering prayer, listening, sharing a personal story and the Gospel, and inviting people to respond without pressure.",
     ref: "Luke 14:21",
     href: "/blog/street-evangelism-beginners-guide",
     linkLabel: "Street evangelism for beginners",
@@ -238,7 +238,7 @@ export const GLOSSARY: Term[] = [
     id: "testimony",
     term: "Testimony",
     definition:
-      "Your own story of what Jesus has done in your life — usually what life was like before, how He became real to you, and what is different now. Nobody can argue with what happened to you.",
+      "Your own story of what Jesus has done in your life: usually what life was like before, how He became real to you, and what is different now. Nobody can argue with what happened to you.",
     ref: "Revelation 12:11",
     href: "/blog/how-to-share-your-testimony",
     linkLabel: "How to share your testimony",

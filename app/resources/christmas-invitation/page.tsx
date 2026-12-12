@@ -13,7 +13,7 @@ const TIPS = [
   ["Hand it over in person", "A card from a friend lands very differently from one in a mailbox. Say why you'd love them to come."],
   ["Offer to go together", "\"I'll pick you up\" or \"Sit with us\" removes the hardest part: walking in alone."],
   ["Invite early", "Two to three weeks ahead gives people time to plan around family and work."],
-  ["Follow up kindly", "A quick message the day before helps — and if they can't come, keep the friendship anyway."],
+  ["Follow up kindly", "A quick message the day before helps, and if they can't come, keep the friendship anyway."],
 ] as const;
 
 export const metadata: Metadata = {
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: URL,
-    title: "Christmas Invitation Card Maker — Jesus Festival Movement",
+    title: "Christmas Invitation Card Maker | Jesus Festival Movement",
     description: "Add your details, preview, print four invitation cards per page. Free, no sign-up.",
   },
 };
@@ -60,7 +60,7 @@ const ld = {
       step: [
         { "@type": "HowToStep", position: 1, name: "Add your details", text: "Enter your church name, the event, the day and time, and where it is." },
         { "@type": "HowToStep", position: 2, name: "Check the preview", text: "The card updates as you type. Keep the welcome short and warm." },
-        { "@type": "HowToStep", position: 3, name: "Print and cut", text: "Print on card stock — four invitations per page — and cut along the dashed lines." },
+        { "@type": "HowToStep", position: 3, name: "Print and cut", text: "Print on card stock (four invitations per page) and cut along the dashed lines." },
         { "@type": "HowToStep", position: 4, name: "Hand them out personally", text: "Give each card to someone by name, and offer to go with them." },
       ],
     },
@@ -94,7 +94,7 @@ export default function ChristmasInvitationPage() {
               <p className="mt-7 max-w-3xl text-xl leading-relaxed text-white/75">
                 Christmas is one of the easiest times of year to invite a friend
                 to church. Add your details, check the preview, and print four
-                cards per page — free, with no sign-up.
+                cards per page, free, with no sign-up.
               </p>
             </div>
           </div>
@@ -125,7 +125,7 @@ export default function ChristmasInvitationPage() {
               <Icon name="spark" className="mx-auto h-9 w-9 text-gold" />
               <h2 className="mt-5 font-display text-3xl font-bold uppercase tracking-[-.04em] text-white sm:text-5xl">Pray, then invite.</h2>
               <p className="mx-auto mt-5 max-w-2xl text-lg leading-relaxed text-white/70">
-                Pair your invitations with the Advent prayer guide — pray for the
+                Pair your invitations with the Advent prayer guide: pray for the
                 people you&apos;ll invite by name, every day, through December.
               </p>
               <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">

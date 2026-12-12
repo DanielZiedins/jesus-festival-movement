@@ -9,7 +9,7 @@ import { GLOSSARY } from "@/lib/glossary";
 import { SITE } from "@/lib/content";
 
 export const metadata: Metadata = {
-  title: "Glossary — Evangelism & Gospel Festival Terms, Defined Plainly",
+  title: "Glossary: Evangelism & Gospel Festival Terms, Defined Plainly",
   description:
     "Plain-language definitions of the words Christians use about sharing their faith: the Gospel, evangelism, discipleship, the Great Commission, revival, oikos, altar call, baptism, testimony and more.",
   keywords: [
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: `${SITE.url}/glossary`,
-    title: "Glossary — Jesus Festival Movement",
+    title: "Glossary | Jesus Festival Movement",
     description: "The words of evangelism and Gospel festivals, defined plainly.",
   },
 };
@@ -84,7 +84,7 @@ export default function GlossaryPage() {
               <Reveal immediate delay={0.1}>
                 <p className="mx-auto mt-7 max-w-2xl text-lg leading-relaxed text-white/75">
                   Church language can sound like a code. Here is what the words
-                  mean — in plain English, with the Bible behind them and a guide
+                  mean, in plain English, with the Bible behind them and a guide
                   to go deeper.
                 </p>
               </Reveal>

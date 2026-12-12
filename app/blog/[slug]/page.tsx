@@ -220,7 +220,7 @@ export default async function BlogPost({ params }: Params) {
           {/* Body */}
           <div className="container-x pb-8">
             <div className="mx-auto max-w-3xl">
-              {/* Answer-first summary — for skimmers, and for answer engines */}
+              {/* Answer-first summary: for skimmers, and for answer engines */}
               {post.tldr && (
                 <Reveal>
                   <aside className="mb-12 rounded-2xl border border-gold/25 bg-gold/[0.06] p-6 sm:p-7">
@@ -303,7 +303,7 @@ export default async function BlogPost({ params }: Params) {
           </div>
         </div>
 
-        {/* Explore next — network rail */}
+        {/* Explore next: network rail */}
         {related.length > 0 && (
           <section className="section-pad">
             <div className="container-x">

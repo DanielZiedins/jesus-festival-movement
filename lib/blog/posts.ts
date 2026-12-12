@@ -14,9 +14,9 @@ export const POSTS: Post[] = [
     slug: "share-the-gospel-with-someone-you-already-know",
     title: "How To Share The Gospel With Someone You Already Know",
     description:
-      "Most people don't meet Jesus through a stranger. They meet Him through someone who already loves them. Here's how to start — without being weird about it.",
+      "Most people don't meet Jesus through a stranger. They meet Him through someone who already loves them. Here's how to start, without being weird about it.",
     tldr:
-      "Most people come to faith through someone they already know. Start by writing out your relational world — family, friends, workmates, neighbours — then pray for three of them by name daily. Be genuinely interested, answer the questions actually asked, tell your own short story, and make small warm invitations rather than large cold ones.",
+      "Most people come to faith through someone they already know. Start by writing out your relational world (family, friends, workmates, neighbours), then pray for three of them by name daily. Be genuinely interested, answer the questions actually asked, tell your own short story, and make small warm invitations rather than large cold ones.",
     date: "2026-06-02",
     updated: "2026-10-18",
     category: "Evangelism",
@@ -32,11 +32,11 @@ export const POSTS: Post[] = [
     faq: [
       {
         q: "What is an oikos?",
-        a: "Oikos is the New Testament word usually translated household. It means your whole relational world — family, friends, workmates and neighbours — the people God has already placed around you, and the people most likely to hear the Gospel from you.",
+        a: "Oikos is the New Testament word usually translated household. It means your whole relational world: family, friends, workmates and neighbours, the people God has already placed around you, and the people most likely to hear the Gospel from you.",
       },
       {
         q: "How do you start a conversation about Jesus with a friend?",
-        a: "Pray for them first, be genuinely interested in their life, and answer the questions they actually ask. Your own short story of what Jesus has done often opens the door, and small, warm invitations — come with me, or can I pray for that? — work better than big asks.",
+        a: "Pray for them first, be genuinely interested in their life, and answer the questions they actually ask. Your own short story of what Jesus has done often opens the door, and small, warm invitations (come with me, or can I pray for that?) work better than big asks.",
       },
       {
         q: "What if my friend says no?",
@@ -50,7 +50,7 @@ export const POSTS: Post[] = [
       },
       {
         t: "p",
-        text: "That's not an accident. It's the pattern all through Scripture — the Gospel travelling along the lines of existing relationship. Andrew finds Peter. The woman at the well runs back to her town. Cornelius gathers his household before Peter even arrives.",
+        text: "That's not an accident. It's the pattern all through Scripture: the Gospel travelling along the lines of existing relationship. Andrew finds Peter. The woman at the well runs back to her town. Cornelius gathers his household before Peter even arrives.",
       },
       {
         t: "scripture",
@@ -59,12 +59,12 @@ export const POSTS: Post[] = [
       },
       {
         t: "p",
-        text: "The New Testament has a word for that circle of people: <em>oikos</em>. It's usually translated 'household,' but it means more than the people under your roof. It's your whole relational world — family, friends, workmates, the barista who knows your order.",
+        text: "The New Testament has a word for that circle of people: <em>oikos</em>. It's usually translated 'household,' but it means more than the people under your roof. It's your whole relational world: family, friends, workmates, the barista who knows your order.",
       },
       { t: "h2", text: "Start by seeing who's actually there" },
       {
         t: "p",
-        text: "Most of us have never actually counted. We have a vague sense that we 'should evangelise' and no idea who we mean. So the first step isn't courage — it's clarity.",
+        text: "Most of us have never actually counted. We have a vague sense that we 'should evangelise' and no idea who we mean. So the first step isn't courage. It's clarity.",
       },
       {
         t: "p",
@@ -96,7 +96,7 @@ export const POSTS: Post[] = [
           },
           {
             title: "Answer the question they asked",
-            text: "When someone asks something real — about suffering, or meaning, or whether you actually believe this — answer that. Don't redirect to the presentation you'd rather give.",
+            text: "When someone asks something real (about suffering, or meaning, or whether you actually believe this), answer that. Don't redirect to the presentation you'd rather give.",
           },
           {
             title: "Tell your own story",
@@ -115,7 +115,7 @@ export const POSTS: Post[] = [
       },
       {
         t: "p",
-        text: "You can do that badly — pushy, argumentative, treating someone like a scalp. Don't. But you can also do it with obvious love, and love is very hard to be offended by.",
+        text: "You can do that badly: pushy, argumentative, treating someone like a scalp. Don't. But you can also do it with obvious love, and love is very hard to be offended by.",
       },
       {
         t: "scripture",
@@ -125,7 +125,7 @@ export const POSTS: Post[] = [
       { t: "h2", text: "Give them somewhere to go next" },
       {
         t: "p",
-        text: "Sometimes a person isn't ready to talk but is ready to read. Having something simple to send takes the pressure off both of you — <a href=\"https://IAmReborn.net\">IAmReborn.net</a> explains the new birth plainly, and <a href=\"/know-jesus\">our own Gospel page</a> ends with a prayer anyone can pray.",
+        text: "Sometimes a person isn't ready to talk but is ready to read. Having something simple to send takes the pressure off both of you. <a href=\"https://IAmReborn.net\">IAmReborn.net</a> explains the new birth plainly, and <a href=\"/know-jesus\">our own Gospel page</a> ends with a prayer anyone can pray.",
       },
       {
         t: "p",
@@ -138,7 +138,7 @@ export const POSTS: Post[] = [
       },
       {
         t: "p",
-        text: "So be the one who stays. Keep praying the names. Keep being useful and kind. And when the door opens — and it will — walk through it gently.",
+        text: "So be the one who stays. Keep praying the names. Keep being useful and kind. And when the door opens (and it will), walk through it gently.",
       },
       {
         t: "callout",
@@ -177,7 +177,7 @@ export const POSTS: Post[] = [
       },
       {
         q: "How soon should you follow up with people who responded?",
-        a: "Within three days. A short, human message from someone who was actually there — who you are, that you were glad to meet them, one open question and one concrete next step — matters far more than a newsletter or a PDF.",
+        a: "Within three days. A short, human message from someone who was actually there (who you are, that you were glad to meet them, one open question and one concrete next step) matters far more than a newsletter or a PDF.",
       },
       {
         q: "Why do evangelistic events fail to make disciples?",
@@ -191,7 +191,7 @@ export const POSTS: Post[] = [
       },
       {
         t: "p",
-        text: "Not easy to organise — it's months of work. But easy compared to what comes after. The crowd, the music, the momentum, the response at the end. All of that carries you. Then Monday arrives, everyone's tired, the equipment has to go back, and a list of names sits in someone's inbox.",
+        text: "Not easy to organise: it's months of work. But easy compared to what comes after. The crowd, the music, the momentum, the response at the end. All of that carries you. Then Monday arrives, everyone's tired, the equipment has to go back, and a list of names sits in someone's inbox.",
       },
       {
         t: "p",
@@ -205,7 +205,7 @@ export const POSTS: Post[] = [
       { t: "h2", text: "Decide who owns follow-up before the event" },
       {
         t: "p",
-        text: "The single biggest predictor of whether follow-up happens is whether one specific person was given it as their only job — before the festival, not after.",
+        text: "The single biggest predictor of whether follow-up happens is whether one specific person was given it as their only job, before the festival, not after.",
       },
       {
         t: "p",
@@ -227,19 +227,19 @@ export const POSTS: Post[] = [
       },
       {
         t: "p",
-        text: "Whatever you use, make sure it captures the same fields every time — name, contact, what they responded to, who prayed with them, and anything that person noticed. That last field matters more than people expect. 'Just lost her mum' turns a generic follow-up message into an act of care.",
+        text: "Whatever you use, make sure it captures the same fields every time: name, contact, what they responded to, who prayed with them, and anything that person noticed. That last field matters more than people expect. 'Just lost her mum' turns a generic follow-up message into an act of care.",
       },
       {
         t: "callout",
         title: "The tool we built for this",
-        text: "Kingdom Base is an evangelism CRM — it keeps every conversation, decision and follow-up in one place so nobody slips through the cracks. It exists because we kept losing people we genuinely loved.",
+        text: "Kingdom Base is an evangelism CRM. It keeps every conversation, decision and follow-up in one place so nobody slips through the cracks. It exists because we kept losing people we genuinely loved.",
         href: "https://KingdomBase.App",
         cta: "See Kingdom Base",
       },
       { t: "h2", text: "The 72-hour window" },
       {
         t: "p",
-        text: "Contact everyone who responded within three days. Not a newsletter — a real message from a real person who was actually there.",
+        text: "Contact everyone who responded within three days. Not a newsletter. A real message from a real person who was actually there.",
       },
       {
         t: "p",
@@ -249,7 +249,7 @@ export const POSTS: Post[] = [
         t: "quote",
         text: "The goal of follow-up isn't to process a lead. It's to make sure a new brother or sister isn't left standing alone in a room they've just walked into.",
       },
-      { t: "h2", text: "Hand people to a local church — properly" },
+      { t: "h2", text: "Hand people to a local church, properly" },
       {
         t: "p",
         text: "A warm handoff means a named person at a named church who is expecting them, ideally who offers to meet them at the door on Sunday. A cold handoff is a list of church websites.",
@@ -261,11 +261,11 @@ export const POSTS: Post[] = [
       { t: "h2", text: "Then launch the thing that keeps going" },
       {
         t: "p",
-        text: "An event that produces no ongoing rhythm is a spike, not a movement. Within about six weeks you want something regular running — a weekly outreach, a monthly gathering, a discipleship group for the people who just came to faith.",
+        text: "An event that produces no ongoing rhythm is a spike, not a movement. Within about six weeks you want something regular running: a weekly outreach, a monthly gathering, a discipleship group for the people who just came to faith.",
       },
       {
         t: "p",
-        text: "It doesn't have to be big. It has to be <em>sustainable</em>, and it has to be on the calendar. <a href=\"https://LoveOnHamilton.com\">Love on Hamilton</a> is what this looks like in our own city — unglamorous, weekly, and still going long after the stage came down. Much of the training behind it comes from <a href=\"https://LoveOnTheWorld.com\">Love on The World</a>.",
+        text: "It doesn't have to be big. It has to be <em>sustainable</em>, and it has to be on the calendar. <a href=\"https://LoveOnHamilton.com\">Love on Hamilton</a> is what this looks like in our own city: unglamorous, weekly, and still going long after the stage came down. Much of the training behind it comes from <a href=\"https://LoveOnTheWorld.com\">Love on The World</a>.",
       },
       { t: "h2", text: "Debrief honestly, then write it down" },
       {
@@ -274,7 +274,7 @@ export const POSTS: Post[] = [
       },
       {
         t: "p",
-        text: "Write the answers down while they sting. Next year's team — or the team in the next city — will need them.",
+        text: "Write the answers down while they sting. Next year's team, or the team in the next city, will need them.",
       },
       {
         t: "callout",
@@ -291,7 +291,7 @@ export const POSTS: Post[] = [
     slug: "why-city-wide-church-unity-is-worth-it",
     title: "Why City-Wide Church Unity Is Worth The Effort",
     description:
-      "Getting churches to work together is slow, awkward and occasionally discouraging. It is also the thing Jesus prayed for — and the thing a watching city notices most.",
+      "Getting churches to work together is slow, awkward and occasionally discouraging. It is also the thing Jesus prayed for, and the thing a watching city notices most.",
     tldr:
       "Work in three tiers: agree on the essentials, respect differing convictions without making them the price of admission, and let go of preferences on purpose. Visit pastors in person, ask how you can serve what they're already doing, and give partners real ownership rather than a logo on a poster.",
     date: "2026-07-01",
@@ -313,7 +313,7 @@ export const POSTS: Post[] = [
       },
       {
         q: "How can churches with different beliefs work together?",
-        a: "Agree on the essentials — Jesus crucified and risen, salvation by grace through faith, the authority of Scripture, the Great Commission. Respect convictions where you differ, such as baptism practice or church governance. And let go of preferences like whose logo is bigger.",
+        a: "Agree on the essentials: Jesus crucified and risen, salvation by grace through faith, the authority of Scripture, the Great Commission. Respect convictions where you differ, such as baptism practice or church governance. And let go of preferences like whose logo is bigger.",
       },
       {
         q: "How do you start working with other churches in your city?",
@@ -336,7 +336,7 @@ export const POSTS: Post[] = [
       },
       {
         t: "p",
-        text: "Notice the logic in what Jesus prays. Unity isn't presented as a nice internal virtue. It's presented as <strong>evidence</strong> — the thing that makes a watching world take the claim seriously.",
+        text: "Notice the logic in what Jesus prays. Unity isn't presented as a nice internal virtue. It's presented as <strong>evidence</strong>: the thing that makes a watching world take the claim seriously.",
       },
       { t: "h2", text: "What a city actually sees" },
       {
@@ -360,15 +360,15 @@ export const POSTS: Post[] = [
         t: "steps",
         items: [
           {
-            title: "The essentials — we agree",
+            title: "The essentials: we agree",
             text: "Jesus Christ crucified and risen, salvation by grace through faith, the authority of Scripture, the call of the Great Commission. If we're together here, we can work together.",
           },
           {
-            title: "The convictions — we differ, and that's fine",
+            title: "The convictions: we differ, and that's fine",
             text: "Baptism practice, church governance, spiritual gifts, worship style. We don't paper over these. We just don't make them the price of admission to a Gospel festival.",
           },
           {
-            title: "The preferences — we let go",
+            title: "The preferences: we let go",
             text: "Whose sound system, whose logo is bigger, who prays first. Most unity dies here rather than over doctrine. Decide early that you'll lose these arguments on purpose.",
           },
         ],
@@ -380,7 +380,7 @@ export const POSTS: Post[] = [
           "Go in person. A mass email to twenty churches gets twenty deletions.",
           "Ask what their church is already doing, and mean it. Then ask how you can serve <em>that</em>.",
           "Be explicit that you're not recruiting their people or planting anything.",
-          "Give real ownership — a slot, a team to lead, a decision that's genuinely theirs. A logo on a poster is not partnership.",
+          "Give real ownership: a slot, a team to lead, a decision that's genuinely theirs. A logo on a poster is not partnership.",
           "Expect it to take longer than logistics. Start these conversations first, not last.",
         ],
       },
@@ -404,12 +404,12 @@ export const POSTS: Post[] = [
       },
       {
         t: "p",
-        text: "That's the quiet compounding return on all the awkward coffees — and it's a big part of what <a href=\"https://ThyKingdom.net\">Thy Kingdom Network</a> exists to nurture. The same instinct runs through <a href=\"https://www.seekfirst.world\">Seek First</a>, and among business owners through <a href=\"https://LionsDenAlliance.com\">Lions Den Alliance</a>.",
+        text: "That's the quiet compounding return on all the awkward coffees, and it's a big part of what <a href=\"https://ThyKingdom.net\">Thy Kingdom Network</a> exists to nurture. The same instinct runs through <a href=\"https://www.seekfirst.world\">Seek First</a>, and among business owners through <a href=\"https://LionsDenAlliance.com\">Lions Den Alliance</a>.",
       },
       {
         t: "callout",
         title: "Unity is step 4 of 13",
-        text: "In the playbook we put church partnership early on purpose — because it takes the longest and everything else leans on it.",
+        text: "In the playbook we put church partnership early on purpose, because it takes the longest and everything else leans on it.",
         href: "/start-a-jesus-festival/playbook",
         cta: "Open the playbook",
       },
@@ -419,11 +419,11 @@ export const POSTS: Post[] = [
   /* ────────────────────────────────────────────────────────── */
   {
     slug: "great-commission-in-numbers",
-    title: "2.3 Billion: The Great Commission In Numbers — And On Your Street",
+    title: "2.3 Billion: The Great Commission In Numbers, And On Your Street",
     description:
       "The scale of the unreached world can either paralyse you or aim you. Here's how to hold the global number and your own neighbourhood in the same hand.",
     tldr:
-      "About 2.3 billion people have essentially no access to the Gospel, while around 2.6 billion identify as Christians — so the labour force is not small, just largely dormant. Hold both scales at once: pray for one nation weekly on a rhythm, and act consistently in your own neighbourhood.",
+      "About 2.3 billion people have essentially no access to the Gospel, while around 2.6 billion identify as Christians, so the labour force is not small, just largely dormant. Hold both scales at once: pray for one nation weekly on a rhythm, and act consistently in your own neighbourhood.",
     date: "2026-07-14",
     updated: "2026-10-18",
     category: "Mission",
@@ -447,13 +447,13 @@ export const POSTS: Post[] = [
       },
       {
         q: "How can one person help fulfil the Great Commission?",
-        a: "Pray for the nations on a regular rhythm, support people who are sent, and share the Gospel where you already are — starting with the people God has already put around you. Most of us can't move overseas this year, but all of us can learn the name of a neighbour.",
+        a: "Pray for the nations on a regular rhythm, support people who are sent, and share the Gospel where you already are, starting with the people God has already put around you. Most of us can't move overseas this year, but all of us can learn the name of a neighbour.",
       },
     ],
     body: [
       {
         t: "p",
-        text: "Roughly 8.3 billion people are alive right now. Around 2.6 billion identify as Christians. And about 2.3 billion have essentially no access to the Gospel — not 'have heard and declined', but have no realistic way of hearing at all.",
+        text: "Roughly 8.3 billion people are alive right now. Around 2.6 billion identify as Christians. And about 2.3 billion have essentially no access to the Gospel. Not 'have heard and declined', but have no realistic way of hearing at all.",
       },
       {
         t: "p",
@@ -467,7 +467,7 @@ export const POSTS: Post[] = [
       { t: "h2", text: "Why big numbers paralyse us" },
       {
         t: "p",
-        text: "Psychologists have a name for it — compassion fade. Our capacity to care doesn't scale with the size of a statistic. Tell someone about one child in need and they act; tell them about a million and something in us shuts down.",
+        text: "Psychologists have a name for it: compassion fade. Our capacity to care doesn't scale with the size of a statistic. Tell someone about one child in need and they act; tell them about a million and something in us shuts down.",
       },
       {
         t: "p",
@@ -481,7 +481,7 @@ export const POSTS: Post[] = [
       {
         t: "callout",
         title: "Look at it",
-        text: "Love on Mission maps the Great Commission visually — where the Church is strong, where it's thin, and where there's essentially nothing. Ten minutes with it will do more for your prayer life than another article.",
+        text: "Love on Mission maps the Great Commission visually: where the Church is strong, where it's thin, and where there's essentially nothing. Ten minutes with it will do more for your prayer life than another article.",
         href: "https://LoveOnMission.world",
         cta: "Open the mission map",
       },
@@ -509,7 +509,7 @@ export const POSTS: Post[] = [
         items: [
           {
             title: "Pray globally on a rhythm",
-            text: "One nation a week is enough. Put it in your calendar or it won't happen. Pray for labourers specifically — that's the prayer Jesus told us to pray.",
+            text: "One nation a week is enough. Put it in your calendar or it won't happen. Pray for labourers specifically. That's the prayer Jesus told us to pray.",
           },
           {
             title: "Act locally on a rhythm",
@@ -528,7 +528,7 @@ export const POSTS: Post[] = [
       },
       {
         t: "p",
-        text: "And frontiers aren't crossed by a handful of famous preachers. They're crossed by an awakened Church full of ordinary people who decided their city was worth it — which is exactly what a Jesus Festival is designed to wake up.",
+        text: "And frontiers aren't crossed by a handful of famous preachers. They're crossed by an awakened Church full of ordinary people who decided their city was worth it, which is exactly what a Jesus Festival is designed to wake up.",
       },
       {
         t: "callout",
@@ -577,7 +577,7 @@ export const POSTS: Post[] = [
       },
       {
         t: "p",
-        text: "If that were true, then the plumber, the nurse, the teacher and the software developer are all second-tier Christians — useful, but not really in the game. Which would be strange, given that most of Jesus' own life was spent in a workshop.",
+        text: "If that were true, then the plumber, the nurse, the teacher and the software developer are all second-tier Christians: useful, but not really in the game. Which would be strange, given that most of Jesus' own life was spent in a workshop.",
       },
       {
         t: "scripture",
@@ -622,20 +622,20 @@ export const POSTS: Post[] = [
       { t: "h2", text: "Business as a Kingdom engine" },
       {
         t: "p",
-        text: "There's a practical dimension too. Public Gospel festivals cost real money — stages, sound, permits, insurance, printing. They are very often possible because business owners in the city decided their profits had a purpose beyond themselves.",
+        text: "There's a practical dimension too. Public Gospel festivals cost real money: stages, sound, permits, insurance, printing. They are very often possible because business owners in the city decided their profits had a purpose beyond themselves.",
       },
       {
         t: "p",
-        text: "That's the conviction behind <a href=\"https://LionsDenAlliance.com\">Lions Den Alliance</a>, an alliance of Kingdom businesses. It's also why some of the tools we use day to day were built in-house rather than bought — <a href=\"https://TaskSimply.com\">TaskSimply</a> came out of needing to run festival logistics without losing our minds.",
+        text: "That's the conviction behind <a href=\"https://LionsDenAlliance.com\">Lions Den Alliance</a>, an alliance of Kingdom businesses. It's also why some of the tools we use day to day were built in-house rather than bought. <a href=\"https://TaskSimply.com\">TaskSimply</a> came out of needing to run festival logistics without losing our minds.",
       },
       {
         t: "p",
-        text: "Creativity counts too. Stories reach people arguments can't, which is the thinking behind <a href=\"https://SIX33Legends.com\">SIX33 Legends</a>, and even what you wear can open a door — <a href=\"https://SIX33Outpost.com\">SIX33 Outpost</a> exists partly because a t-shirt has started more conversations than a tract.",
+        text: "Creativity counts too. Stories reach people arguments can't, which is the thinking behind <a href=\"https://SIX33Legends.com\">SIX33 Legends</a>, and even what you wear can open a door. <a href=\"https://SIX33Outpost.com\">SIX33 Outpost</a> exists partly because a t-shirt has started more conversations than a tract.",
       },
       { t: "h2", text: "And it starts at home" },
       {
         t: "p",
-        text: "Before any of the public work, there's the private version nobody applauds — a marriage served well, children discipled patiently, a home that's genuinely open.",
+        text: "Before any of the public work, there's the private version nobody applauds: a marriage served well, children discipled patiently, a home that's genuinely open.",
       },
       {
         t: "p",
@@ -649,7 +649,7 @@ export const POSTS: Post[] = [
       {
         t: "callout",
         title: "Bring it to your city",
-        text: "If you've been sensing that your work, your network or your resources are meant for something bigger — a festival in your city might be exactly the shape of it.",
+        text: "If you've been sensing that your work, your network or your resources are meant for something bigger, a festival in your city might be exactly the shape of it.",
         href: "/start-a-jesus-festival",
         cta: "Open the playbook",
       },
@@ -661,9 +661,9 @@ export const POSTS: Post[] = [
     slug: "serving-your-city-when-crisis-hits",
     title: "Serving Your City When Crisis Hits",
     description:
-      "The Church should be the first through the door when a community is hurting — not the last to organise. Here's how to be ready before you need to be.",
+      "The Church should be the first through the door when a community is hurting, not the last to organise. Here's how to be ready before you need to be.",
     tldr:
-      "Prepare before the crisis: introduce yourself to your municipality's emergency contact, agree in advance which church coordinates a joint response, write down what your building can genuinely offer, and keep a current volunteer list with skills noted. Then serve without strings — no evangelistic invoice attached.",
+      "Prepare before the crisis: introduce yourself to your municipality's emergency contact, agree in advance which church coordinates a joint response, write down what your building can genuinely offer, and keep a current volunteer list with skills noted. Then serve without strings, with no evangelistic invoice attached.",
     date: "2026-07-28",
     updated: "2026-10-18",
     category: "Outreach",
@@ -693,7 +693,7 @@ export const POSTS: Post[] = [
       },
       {
         t: "p",
-        text: "In those weeks people ask questions they don't normally ask, and they notice who shows up. The Church has an extraordinary opportunity — and it is almost entirely determined by decisions made <em>before</em> the crisis, not during it.",
+        text: "In those weeks people ask questions they don't normally ask, and they notice who shows up. The Church has an extraordinary opportunity, and it is almost entirely determined by decisions made <em>before</em> the crisis, not during it.",
       },
       {
         t: "scripture",
@@ -713,7 +713,7 @@ export const POSTS: Post[] = [
       },
       {
         t: "p",
-        text: "What's usually missing isn't willingness. It's coordination — twenty churches all independently making sandwiches while nobody has blankets.",
+        text: "What's usually missing isn't willingness. It's coordination: twenty churches all independently making sandwiches while nobody has blankets.",
       },
       { t: "h2", text: "Get the boring things sorted now" },
       {
@@ -729,7 +729,7 @@ export const POSTS: Post[] = [
           },
           {
             title: "Know your actual capacity",
-            text: "Write down what your building can genuinely offer — how many people, what facilities, accessibility, whether you can run without power.",
+            text: "Write down what your building can genuinely offer: how many people, what facilities, accessibility, whether you can run without power.",
           },
           {
             title: "Keep a callable list",
@@ -740,14 +740,14 @@ export const POSTS: Post[] = [
       {
         t: "callout",
         title: "A framework that already exists",
-        text: "Kingdom Response is built for exactly this — helping churches mobilise quickly and sensibly when their community is hit, without duplicating effort or getting in the way of official responders.",
+        text: "Kingdom Response is built for exactly this: helping churches mobilise quickly and sensibly when their community is hit, without duplicating effort or getting in the way of official responders.",
         href: "https://KingdomResponse.com",
         cta: "See Kingdom Response",
       },
       { t: "h2", text: "Serve without strings" },
       {
         t: "p",
-        text: "This matters enormously. Help people because they're made in God's image and they're hurting — not as a transaction with an evangelistic invoice attached.",
+        text: "This matters enormously. Help people because they're made in God's image and they're hurting, not as a transaction with an evangelistic invoice attached.",
       },
       {
         t: "p",
@@ -755,7 +755,7 @@ export const POSTS: Post[] = [
       },
       {
         t: "quote",
-        text: "Compassion with conditions isn't compassion. Serve as though nobody will ever know it was you — and let God handle the rest.",
+        text: "Compassion with conditions isn't compassion. Serve as though nobody will ever know it was you, and let God handle the rest.",
       },
       { t: "h2", text: "The connection to festivals" },
       {
@@ -780,9 +780,9 @@ export const POSTS: Post[] = [
     slug: "what-actually-happens-at-a-jesus-festival",
     title: "What Actually Happens At A Jesus Festival",
     description:
-      "Never been to one? Here's honestly what a day looks like — what to expect, what's expected of you, and why people who came sceptical stayed all afternoon.",
+      "Never been to one? Here's honestly what a day looks like: what to expect, what's expected of you, and why people who came sceptical stayed all afternoon.",
     tldr:
-      "A Jesus Festival is a free outdoor event with live worship, real testimonies, a clear unhurried Gospel message, and trained volunteers ready to pray with anyone who responds. Nothing is expected of you — no belief, no singing, no collection. Family-friendly elements run alongside so parents can stay.",
+      "A Jesus Festival is a free outdoor event with live worship, real testimonies, a clear unhurried Gospel message, and trained volunteers ready to pray with anyone who responds. Nothing is expected of you: no belief, no singing, no collection. Family-friendly elements run alongside so parents can stay.",
     date: "2026-08-04",
     updated: "2026-10-18",
     category: "The Festivals",
@@ -816,7 +816,7 @@ export const POSTS: Post[] = [
       },
       {
         t: "p",
-        text: "Here's what actually happens — described plainly, so you can decide whether to come, bring someone, or serve.",
+        text: "Here's what actually happens, described plainly, so you can decide whether to come, bring someone, or serve.",
       },
       { t: "h2", text: "The shape of the day" },
       {
@@ -828,7 +828,7 @@ export const POSTS: Post[] = [
           },
           {
             title: "Worship, in the open air",
-            text: "Live music, usually led by musicians from several different churches in the city. Loud enough to be heard from the street, which is deliberate — the invitation is meant to reach people who didn't plan to come.",
+            text: "Live music, usually led by musicians from several different churches in the city. Loud enough to be heard from the street, which is deliberate. The invitation is meant to reach people who didn't plan to come.",
           },
           {
             title: "Real people telling the truth",
@@ -840,7 +840,7 @@ export const POSTS: Post[] = [
           },
           {
             title: "A chance to respond",
-            text: "If you want to follow Jesus, pray, or just talk to someone, there are trained people ready to sit with you. If you don't, that's genuinely fine — nobody will chase you.",
+            text: "If you want to follow Jesus, pray, or just talk to someone, there are trained people ready to sit with you. If you don't, that's genuinely fine. Nobody will chase you.",
           },
           {
             title: "Baptisms, when we can",
@@ -851,7 +851,7 @@ export const POSTS: Post[] = [
       { t: "h2", text: "What's expected of you: nothing" },
       {
         t: "p",
-        text: "You don't need to believe anything to attend. You don't need to sing, raise a hand, sign a card, or give money — there's no collection.",
+        text: "You don't need to believe anything to attend. You don't need to sing, raise a hand, sign a card, or give money. There's no collection.",
       },
       {
         t: "p",
@@ -864,7 +864,7 @@ export const POSTS: Post[] = [
       { t: "h2", text: "Is it alright to bring kids?" },
       {
         t: "p",
-        text: "Yes — and we plan for it. Family-friendly elements run alongside the main programme specifically so parents can actually stay and listen rather than spending the afternoon managing a bored six-year-old.",
+        text: "Yes, and we plan for it. Family-friendly elements run alongside the main programme specifically so parents can actually stay and listen rather than spending the afternoon managing a bored six-year-old.",
       },
       {
         t: "p",
@@ -880,7 +880,7 @@ export const POSTS: Post[] = [
       { t: "h2", text: "On the day itself, use the app" },
       {
         t: "p",
-        text: "Schedules move, stages change, and standing in a field wondering where to go is nobody's idea of a good time. <a href=\"https://JesusFestival.app\">JesusFestival.app</a> carries the schedule, the site map and the next steps in your pocket — and it's how you stay connected afterwards if you want to.",
+        text: "Schedules move, stages change, and standing in a field wondering where to go is nobody's idea of a good time. <a href=\"https://JesusFestival.app\">JesusFestival.app</a> carries the schedule, the site map and the next steps in your pocket, and it's how you stay connected afterwards if you want to.",
       },
       { t: "h2", text: "If you'd rather serve than spectate" },
       {
@@ -890,7 +890,7 @@ export const POSTS: Post[] = [
       {
         t: "list",
         items: [
-          "You don't need experience — most of our evangelism volunteers had never shared their faith out loud before their first festival",
+          "You don't need experience: most of our evangelism volunteers had never shared their faith out loud before their first festival",
           "You don't need to be an extrovert. Setup, sound, first aid, kids' activities, parking and clean-up all matter enormously",
           "Training is provided, and you'll never be sent into a conversation alone",
           "The team you serve with tends to become the people you keep serving with",
@@ -913,7 +913,7 @@ export const POSTS: Post[] = [
       {
         t: "callout",
         title: "Want one in your city?",
-        text: "Everything we've learned about running these — 13 steps, four phases, checklists and warnings — is free and printable.",
+        text: "Everything we've learned about running these (13 steps, four phases, checklists and warnings) is free and printable.",
         href: "/start-a-jesus-festival/playbook",
         cta: "Open the playbook",
       },
@@ -925,9 +925,9 @@ export const POSTS: Post[] = [
     slug: "how-to-pray-for-your-city",
     title: "How To Pray For Your City (Without Running Out Of Words)",
     description:
-      "Every festival we've ever held started with someone praying for their city by name. Here's a simple, sustainable way to do it — including what to pray when you don't know what to say.",
+      "Every festival we've ever held started with someone praying for their city by name. Here's a simple, sustainable way to do it, including what to pray when you don't know what to say.",
     tldr:
-      "Pray for your city by name, on a rhythm you can sustain — five minutes daily beats an hour once. Use a simple frame: thank God for the city, pray for its people by category (leaders, churches, the hurting, the lost), pray Scripture over it, and ask God what your part is. Walking or driving a route while you pray helps it stay concrete.",
+      "Pray for your city by name, on a rhythm you can sustain: five minutes daily beats an hour once. Use a simple frame: thank God for the city, pray for its people by category (leaders, churches, the hurting, the lost), pray Scripture over it, and ask God what your part is. Walking or driving a route while you pray helps it stay concrete.",
     date: "2026-08-25",
     updated: "2026-10-18",
     category: "Prayer",
@@ -944,7 +944,7 @@ export const POSTS: Post[] = [
     faq: [
       {
         q: "How do you pray for your city?",
-        a: "Name it, then thank God for specific things, pray for its people by category — leaders, pastors and churches, the hurting, and the lost — pray Scripture such as Jeremiah 29:7 over it, and ask God what your part is. A few minutes every day matters more than occasional long prayers.",
+        a: "Name it, then thank God for specific things, pray for its people by category (leaders, pastors and churches, the hurting, and the lost), pray Scripture such as Jeremiah 29:7 over it, and ask God what your part is. A few minutes every day matters more than occasional long prayers.",
       },
       {
         q: "What Bible verses can you pray over a city?",
@@ -962,7 +962,7 @@ export const POSTS: Post[] = [
       },
       {
         t: "p",
-        text: "That's not a sentimental origin story — it's the actual first step of the playbook, and the one everything else depends on. But 'pray for your city' is one of those instructions that sounds simple until you sit down to do it, say two sentences, and run out of words.",
+        text: "That's not a sentimental origin story. It's the actual first step of the playbook, and the one everything else depends on. But 'pray for your city' is one of those instructions that sounds simple until you sit down to do it, say two sentences, and run out of words.",
       },
       {
         t: "p",
@@ -971,7 +971,7 @@ export const POSTS: Post[] = [
       { t: "h2", text: "Say the name" },
       {
         t: "p",
-        text: "Start by actually naming the place. Not 'our community' or 'this region' — <em>Hamilton</em>. <em>Akuse</em>. <em>Your city</em>. Something changes when a place stops being an abstraction and becomes a name you say to God.",
+        text: "Start by actually naming the place. Not 'our community' or 'this region'. <em>Hamilton</em>. <em>Akuse</em>. <em>Your city</em>. Something changes when a place stops being an abstraction and becomes a name you say to God.",
       },
       {
         t: "scripture",
@@ -980,7 +980,7 @@ export const POSTS: Post[] = [
       },
       {
         t: "p",
-        text: "Notice the assignment in that verse. The exiles didn't choose Babylon and mostly didn't like it. They were still told to seek its good and pray for it — because God had placed them there on purpose. The same is true of where you live.",
+        text: "Notice the assignment in that verse. The exiles didn't choose Babylon and mostly didn't like it. They were still told to seek its good and pray for it, because God had placed them there on purpose. The same is true of where you live.",
       },
       { t: "h2", text: "A frame for when you run out of words" },
       {
@@ -988,11 +988,11 @@ export const POSTS: Post[] = [
         items: [
           {
             title: "Thank God for the city",
-            text: "Start with gratitude, not grievance. Thank Him for specific things — the people, the parks, the churches already labouring there, the mercy the city has already received. Gratitude re-orders how you see the place before you ask for anything.",
+            text: "Start with gratitude, not grievance. Thank Him for specific things: the people, the parks, the churches already labouring there, the mercy the city has already received. Gratitude re-orders how you see the place before you ask for anything.",
           },
           {
             title: "Pray for its people, by category",
-            text: "Leaders and officials by name where you know them (1 Timothy 2:1–2 makes this explicit). Pastors and churches — including the ones you'd never attend. The hurting: the sick, the addicted, the lonely, the grieving. And the lost — that they would encounter Jesus.",
+            text: "Leaders and officials by name where you know them (1 Timothy 2:1–2 makes this explicit). Pastors and churches, including the ones you'd never attend. The hurting: the sick, the addicted, the lonely, the grieving. And the lost: that they would encounter Jesus.",
           },
           {
             title: "Pray Scripture over it",
@@ -1000,29 +1000,29 @@ export const POSTS: Post[] = [
           },
           {
             title: "Ask what your part is",
-            text: "End with the dangerous question: 'God, what do You want to do here — and what's my part in it?' Every movement we've seen began with someone praying that and meaning it.",
+            text: "End with the dangerous question: 'God, what do You want to do here, and what's my part in it?' Every movement we've seen began with someone praying that and meaning it.",
           },
         ],
       },
       { t: "h2", text: "Make it a rhythm, not a heroic effort" },
       {
         t: "p",
-        text: "Five minutes every day will change you more than an hour once a month. Attach it to something you already do — the commute, the school run, the kettle boiling. The goal is a habit that survives a busy week, not a mountain-top experience.",
+        text: "Five minutes every day will change you more than an hour once a month. Attach it to something you already do: the commute, the school run, the kettle boiling. The goal is a habit that survives a busy week, not a mountain-top experience.",
       },
       {
         t: "p",
-        text: "If you want company in it, invite two or three others to pray the same frame for the same city. You don't need a meeting — a shared commitment and an occasional message is enough to keep each other going.",
+        text: "If you want company in it, invite two or three others to pray the same frame for the same city. You don't need a meeting. A shared commitment and an occasional message is enough to keep each other going.",
       },
       { t: "h2", text: "Walk while you pray" },
       {
         t: "p",
-        text: "Prayer walking is nothing mystical — it's simply praying with your eyes open while you move through the place you're praying for. Walk a street and pray for the homes on it. Pass the school and pray for its teachers and students. Stand outside the town hall and pray for whoever makes decisions inside.",
+        text: "Prayer walking is nothing mystical. It's simply praying with your eyes open while you move through the place you're praying for. Walk a street and pray for the homes on it. Pass the school and pray for its teachers and students. Stand outside the town hall and pray for whoever makes decisions inside.",
       },
       {
         t: "list",
         items: [
           "Pick one route and repeat it weekly rather than covering the whole city once",
-          "Pray quietly and normally — this is not a demonstration",
+          "Pray quietly and normally. This is not a demonstration",
           "Let what you see set the agenda: the shuttered shop, the busy clinic, the full playground",
           "Take note of what stirs you. Repeated burdens are often assignments in disguise",
         ],
@@ -1030,7 +1030,7 @@ export const POSTS: Post[] = [
       { t: "h2", text: "Pray for people, not just place" },
       {
         t: "p",
-        text: "A city is people. As the habit grows, narrow some of your praying to actual names — the neighbours, workmates and friends God has already put around you. <a href=\"https://OikosMap.com\">OikosMap</a> is a free tool for writing that circle down so you can pray through it deliberately; most people are surprised how many names appear.",
+        text: "A city is people. As the habit grows, narrow some of your praying to actual names: the neighbours, workmates and friends God has already put around you. <a href=\"https://OikosMap.com\">OikosMap</a> is a free tool for writing that circle down so you can pray through it deliberately; most people are surprised how many names appear.",
       },
       {
         t: "p",
@@ -1044,16 +1044,16 @@ export const POSTS: Post[] = [
       { t: "h2", text: "What praying like this tends to produce" },
       {
         t: "p",
-        text: "We can't promise what God will do with your prayers — but we can tell you the pattern we've watched. People who pray for their city by name start noticing it differently. Noticing turns into small acts of love. Small acts of love turn into relationships, teams, and sometimes — a park, a stage, and the Gospel preached in the open air.",
+        text: "We can't promise what God will do with your prayers, but we can tell you the pattern we've watched. People who pray for their city by name start noticing it differently. Noticing turns into small acts of love. Small acts of love turn into relationships, teams, and sometimes, a park, a stage, and the Gospel preached in the open air.",
       },
       {
         t: "p",
-        text: "That's not a formula. It's just what seeking first the Kingdom looks like when it's aimed at an actual postcode — the heart <a href=\"https://www.seekfirst.world\">Seek First</a> exists to keep in front of us.",
+        text: "That's not a formula. It's just what seeking first the Kingdom looks like when it's aimed at an actual postcode, the heart <a href=\"https://www.seekfirst.world\">Seek First</a> exists to keep in front of us.",
       },
       {
         t: "callout",
         title: "When prayer turns into a stirring",
-        text: "If you pray for your city long enough, don't be surprised if God asks you to be part of the answer. Step 1 of the playbook is exactly this — and steps 2 to 13 are what to do next.",
+        text: "If you pray for your city long enough, don't be surprised if God asks you to be part of the answer. Step 1 of the playbook is exactly this, and steps 2 to 13 are what to do next.",
         href: "/start-a-jesus-festival/playbook",
         cta: "Open the playbook",
       },
@@ -1110,7 +1110,7 @@ export const POSTS: Post[] = [
       { t: "h2", text: "Why 48 hours" },
       {
         t: "p",
-        text: "Nothing magical happens at hour 49. The window matters because of what silence communicates. Someone made the most significant decision of their life in front of strangers, went home, and then heard nothing. Within a few days the most natural conclusion available to them is that it was an event moment — emotional, sincere, and not really connected to anything ongoing.",
+        text: "Nothing magical happens at hour 49. The window matters because of what silence communicates. Someone made the most significant decision of their life in front of strangers, went home, and then heard nothing. Within a few days the most natural conclusion available to them is that it was an event moment: emotional, sincere, and not really connected to anything ongoing.",
       },
       {
         t: "p",
@@ -1120,7 +1120,7 @@ export const POSTS: Post[] = [
         t: "list",
         items: [
           "<strong>Day 1:</strong> a personal message from the person who actually prayed with them, if at all possible.",
-          "<strong>Day 2–3:</strong> a real conversation — phone, coffee, walk. Not a group text, not a newsletter.",
+          "<strong>Day 2–3:</strong> a real conversation: phone, coffee, walk. Not a group text, not a newsletter.",
           "<strong>Week 1:</strong> a specific invitation to something with a time, a place, and a person meeting them at the door.",
           "<strong>Month 1:</strong> they know at least three people by name, and one of them is not you.",
         ],
@@ -1133,7 +1133,7 @@ export const POSTS: Post[] = [
       },
       {
         t: "p",
-        text: "Nobody has ever been discipled by that sentence. Write the way you spoke. \"Hey — it was really good to meet you Saturday. I've been thinking about you. How are you doing today?\" is better follow-up than anything a template will produce, because it is true.",
+        text: "Nobody has ever been discipled by that sentence. Write the way you spoke. \"Hey, it was really good to meet you Saturday. I've been thinking about you. How are you doing today?\" is better follow-up than anything a template will produce, because it is true.",
       },
       {
         t: "quote",
@@ -1161,13 +1161,13 @@ export const POSTS: Post[] = [
       },
       {
         t: "p",
-        text: "For the questions that are better read than answered on the spot, hand them something plain and unembarrassing — <a href=\"/know-jesus\">the Gospel explained simply</a>, or <a href=\"https://IAmReborn.net\">I Am Reborn</a>, which exists for exactly this moment: someone new, at home, wanting to understand what just happened to them without being handed a reading list.",
+        text: "For the questions that are better read than answered on the spot, hand them something plain and unembarrassing: <a href=\"/know-jesus\">the Gospel explained simply</a>, or <a href=\"https://IAmReborn.net\">I Am Reborn</a>, which exists for exactly this moment: someone new, at home, wanting to understand what just happened to them without being handed a reading list.",
       },
 
       { t: "h2", text: "Get them into the Scriptures themselves, early" },
       {
         t: "p",
-        text: "The goal of follow-up is not dependence on you. It is a person who can feed themselves. The fastest route is a Gospel — start them in John or Mark — read at their own pace, with a standing invitation to ask you about anything confusing.",
+        text: "The goal of follow-up is not dependence on you. It is a person who can feed themselves. The fastest route is a Gospel (start them in John or Mark) read at their own pace, with a standing invitation to ask you about anything confusing.",
       },
       {
         t: "steps",
@@ -1198,7 +1198,7 @@ export const POSTS: Post[] = [
       },
       {
         t: "p",
-        text: "Think in terms of their existing relationships too, not just yours. Everyone comes with an <em>oikos</em> — the household, workmates and friends already around them. Mapping that out with someone, gently, both shows them who might walk this with them and reveals who they are now praying for. <a href=\"https://OikosMap.com\">Oikos Map</a> is a free tool built for exactly that conversation.",
+        text: "Think in terms of their existing relationships too, not just yours. Everyone comes with an <em>oikos</em>: the household, workmates and friends already around them. Mapping that out with someone, gently, both shows them who might walk this with them and reveals who they are now praying for. <a href=\"https://OikosMap.com\">Oikos Map</a> is a free tool built for exactly that conversation.",
       },
 
       { t: "h2", text: "Write it down, or you will lose people to good intentions" },
@@ -1208,12 +1208,12 @@ export const POSTS: Post[] = [
       },
       {
         t: "p",
-        text: "A shared list — who responded, who is following up, what has happened, what is next — is not bureaucracy. It is the difference between a number in a report and a person being discipled. Keep it somewhere the whole team can see, keep it accurate, and review it weekly for the first month.",
+        text: "A shared list (who responded, who is following up, what has happened, what is next) is not bureaucracy. It is the difference between a number in a report and a person being discipled. Keep it somewhere the whole team can see, keep it accurate, and review it weekly for the first month.",
       },
       {
         t: "callout",
         title: "A free tool for the list",
-        text: "Kingdom Base is a free follow-up tool built for this exact problem: who responded, who's walking with them, and what happens next — so nobody falls through the gap between volunteers.",
+        text: "Kingdom Base is a free follow-up tool built for this exact problem: who responded, who's walking with them, and what happens next, so nobody falls through the gap between volunteers.",
         href: "https://KingdomBase.App",
         cta: "See Kingdom Base",
       },
@@ -1229,7 +1229,7 @@ export const POSTS: Post[] = [
       },
       {
         t: "p",
-        text: "That unevenness is in the parable. Four soils, one sower, one seed. Jesus told His disciples to expect exactly this — and He never suggested that the sower's response to poor soil was to stop sowing.",
+        text: "That unevenness is in the parable. Four soils, one sower, one seed. Jesus told His disciples to expect exactly this, and He never suggested that the sower's response to poor soil was to stop sowing.",
       },
       {
         t: "scripture",
@@ -1253,7 +1253,7 @@ export const POSTS: Post[] = [
       {
         t: "callout",
         title: "Planning the event that comes before all this",
-        text: "Follow-up is step 12 of 13 — and the playbook is deliberately built backwards from it, so the day is planned around what will still be running in six months.",
+        text: "Follow-up is step 12 of 13, and the playbook is deliberately built backwards from it, so the day is planned around what will still be running in six months.",
         href: "/start-a-jesus-festival/playbook",
         cta: "Open the free playbook",
       },
@@ -1263,7 +1263,7 @@ export const POSTS: Post[] = [
     slug: "how-to-share-your-testimony",
     title: "How To Share Your Testimony In Three Minutes",
     description:
-      "A simple, honest structure for telling your story of coming to Jesus — before, the turning point, and after — in about three minutes, without preaching, exaggerating or making it about you.",
+      "A simple, honest structure for telling your story of coming to Jesus (before, the turning point, and after) in about three minutes, without preaching, exaggerating or making it about you.",
     tldr: "Share your testimony in three parts: what your life was like before, the moment or season Jesus became real to you, and what is genuinely different now. Keep it to about three minutes, use plain words instead of church language, be honest about what is still hard, and end by asking about their story.",
     date: "2026-10-01",
     updated: "2026-10-18",
@@ -1295,7 +1295,7 @@ export const POSTS: Post[] = [
     body: [
       {
         t: "p",
-        text: "Most believers have exactly one piece of evidence for the Gospel that nobody can argue with, and almost none of them have ever practised telling it. Your testimony is not a sermon and it is not a debate. It is a true account of what happened to you — and people who would never sit through an argument will listen to a story all the way to the end.",
+        text: "Most believers have exactly one piece of evidence for the Gospel that nobody can argue with, and almost none of them have ever practised telling it. Your testimony is not a sermon and it is not a debate. It is a true account of what happened to you, and people who would never sit through an argument will listen to a story all the way to the end.",
       },
       {
         t: "p",
@@ -1316,16 +1316,16 @@ export const POSTS: Post[] = [
         t: "steps",
         items: [
           {
-            title: "Before — about 45 seconds",
-            text: "What was your life actually like? Not your worst moment for effect — the honest shape of things. What were you living for, what did you assume, what was quietly not working? Be specific enough that someone could recognise themselves.",
+            title: "Before: about 45 seconds",
+            text: "What was your life actually like? Not your worst moment for effect, just the honest shape of things. What were you living for, what did you assume, what was quietly not working? Be specific enough that someone could recognise themselves.",
           },
           {
-            title: "The turning point — about 60 seconds",
+            title: "The turning point: about 60 seconds",
             text: "How did Jesus become real to you? It might have been a single night or a slow two years. Say what actually happened, what you understood about Him, and what you did about it. This is the part to slow down for.",
           },
           {
-            title: "After — about 45 seconds",
-            text: "What is genuinely different now? Not that everything is fixed — what has changed. Where you find peace, what you are no longer carrying, how you treat people. Then stop talking and ask about them.",
+            title: "After: about 45 seconds",
+            text: "What is genuinely different now? Not that everything is fixed, but what has changed. Where you find peace, what you are no longer carrying, how you treat people. Then stop talking and ask about them.",
           },
         ],
       },
@@ -1337,7 +1337,7 @@ export const POSTS: Post[] = [
       { t: "h2", text: "If you grew up in church" },
       {
         t: "p",
-        text: "Many people quietly believe they do not have a testimony because there was no dramatic before. That is not true, and it is worth saying why. You still have a before — the point where faith was your parents' and not yet yours, or the season you believed the right things without trusting Him with anything real.",
+        text: "Many people quietly believe they do not have a testimony because there was no dramatic before. That is not true, and it is worth saying why. You still have a before: the point where faith was your parents' and not yet yours, or the season you believed the right things without trusting Him with anything real.",
       },
       {
         t: "p",
@@ -1350,7 +1350,7 @@ export const POSTS: Post[] = [
         items: [
           "<strong>Church language.</strong> \"I got saved and washed in the blood and now I walk in victory\" means a great deal to believers and almost nothing to anyone else. Say what you actually mean, in the words you would use with a colleague.",
           "<strong>Exaggeration.</strong> If it was a hard year, say a hard year. People can feel when a story has been polished, and the moment they suspect one detail they stop trusting the rest.",
-          "<strong>Making it a résumé.</strong> If the after is all about what you now do — your ministry, your discipline, your growth — the hero of the story has quietly become you. Keep pointing back at what He did.",
+          "<strong>Making it a résumé.</strong> If the after is all about what you now do (your ministry, your discipline, your growth), the hero of the story has quietly become you. Keep pointing back at what He did.",
           "<strong>Pretending it is finished.</strong> Saying what is still hard is not a weakness in a testimony. It is usually the most believable part of it.",
         ],
       },
@@ -1379,13 +1379,13 @@ export const POSTS: Post[] = [
       },
       {
         t: "p",
-        text: "If you want to see how others have told theirs, <a href=\"https://IAmReborn.net\">I Am Reborn</a> exists to gather exactly these stories — ordinary people describing, in plain words, what changed when they met Jesus. It is a good place both to read and, eventually, to add your own.",
+        text: "If you want to see how others have told theirs, <a href=\"https://IAmReborn.net\">I Am Reborn</a> exists to gather exactly these stories: ordinary people describing, in plain words, what changed when they met Jesus. It is a good place both to read and, eventually, to add your own.",
       },
 
       { t: "h2", text: "Who to tell first" },
       {
         t: "p",
-        text: "Not a stranger, usually. The people most likely to hear your story with interest are the ones who already know you — and who have probably noticed that something about you is different. Your workmates, your neighbours, the friend you have known since school.",
+        text: "Not a stranger, usually. The people most likely to hear your story with interest are the ones who already know you, and who have probably noticed that something about you is different. Your workmates, your neighbours, the friend you have known since school.",
       },
       {
         t: "p",
@@ -1393,7 +1393,7 @@ export const POSTS: Post[] = [
       },
       {
         t: "quote",
-        text: "You will never run out of people to tell. You will only run out of courage — and that comes back faster than you think once you have done it once.",
+        text: "You will never run out of people to tell. You will only run out of courage, and that comes back faster than you think once you have done it once.",
       },
 
       { t: "h2", text: "When the moment actually comes" },
@@ -1407,17 +1407,17 @@ export const POSTS: Post[] = [
           "Ask permission first: <em>\"Can I tell you what actually happened?\"</em> Almost no one says no, and it changes the whole tone.",
           "Keep it short and let them pull more out of you.",
           "End with a question about them rather than a pitch: <em>\"Has anything like that ever happened to you?\"</em>",
-          "If they want to go further, the simplest next step is a short, plain explanation of the Gospel — <a href=\"/know-jesus\">there is one here</a> you can send them.",
+          "If they want to go further, the simplest next step is a short, plain explanation of the Gospel: <a href=\"/know-jesus\">there is one here</a> you can send them.",
         ],
       },
       {
         t: "p",
-        text: "And if they do not — that is fine. You have told the truth to someone who now knows a real person whose life was changed. That is rarely the end of the story.",
+        text: "And if they do not, that is fine. You have told the truth to someone who now knows a real person whose life was changed. That is rarely the end of the story.",
       },
       {
         t: "callout",
         title: "Telling it at a festival",
-        text: "Testimonies are one of the heartbeats of a Jesus Festival — real people telling what changed. The full guide to sharing the Gospel with people you already know goes deeper on the conversations that come after.",
+        text: "Testimonies are one of the heartbeats of a Jesus Festival: real people telling what changed. The full guide to sharing the Gospel with people you already know goes deeper on the conversations that come after.",
         href: "/blog/share-the-gospel-with-someone-you-already-know",
         cta: "Read the guide",
       },
@@ -1427,8 +1427,8 @@ export const POSTS: Post[] = [
     slug: "church-outreach-ideas",
     title: "Church Outreach Ideas That Actually Reach People",
     description:
-      "Eleven church outreach ideas arranged by how much they ask of you — this week, this season, this year — with why each one works, how it usually goes wrong, and the follow-up step most lists leave out.",
-    tldr: "The outreach that reaches people is repeatable, relational and has a clear next step. Start this week with no budget — prayer walking, mapping the people you already know, sharing your story. Build to something weekly as a small team. Then gather across churches once a year. Plan the follow-up before any of it.",
+      "Eleven church outreach ideas arranged by how much they ask of you (this week, this season, this year), with why each one works, how it usually goes wrong, and the follow-up step most lists leave out.",
+    tldr: "The outreach that reaches people is repeatable, relational and has a clear next step. Start this week with no budget: prayer walking, mapping the people you already know, sharing your story. Build to something weekly as a small team. Then gather across churches once a year. Plan the follow-up before any of it.",
     date: "2026-10-04",
     updated: "2026-10-18",
     category: "Outreach",
@@ -1459,7 +1459,7 @@ export const POSTS: Post[] = [
     body: [
       {
         t: "p",
-        text: "Most lists of outreach ideas are lists of events. A barbecue, a concert, a carnival, a free car wash. Some of those are good. But a list of events quietly teaches a church that outreach is something you put on, rather than something you are — and the result is a busy weekend, a tired team, and a handful of names nobody calls on Monday.",
+        text: "Most lists of outreach ideas are lists of events. A barbecue, a concert, a carnival, a free car wash. Some of those are good. But a list of events quietly teaches a church that outreach is something you put on, rather than something you are, and the result is a busy weekend, a tired team, and a handful of names nobody calls on Monday.",
       },
       {
         t: "p",
@@ -1481,7 +1481,7 @@ export const POSTS: Post[] = [
         ],
       },
 
-      { t: "h2", text: "This week — no budget, no permission needed" },
+      { t: "h2", text: "This week: no budget, no permission needed" },
       { t: "h3", text: "1. Prayer walk the streets you already live on" },
       {
         t: "p",
@@ -1495,7 +1495,7 @@ export const POSTS: Post[] = [
       { t: "h3", text: "3. Get ready to tell your own story" },
       {
         t: "p",
-        text: "You have one piece of evidence nobody can argue with. Learn to tell it in three minutes — before, the turning point, after — so you can when someone asks. <a href=\"/blog/how-to-share-your-testimony\">Here is how</a>. <strong>Where it goes wrong:</strong> waiting until it is polished. It never will be, and that is fine.",
+        text: "You have one piece of evidence nobody can argue with. Learn to tell it in three minutes (before, the turning point, after) so you can when someone asks. <a href=\"/blog/how-to-share-your-testimony\">Here is how</a>. <strong>Where it goes wrong:</strong> waiting until it is polished. It never will be, and that is fine.",
       },
       { t: "h3", text: "4. Meet one practical need, unannounced" },
       {
@@ -1503,21 +1503,21 @@ export const POSTS: Post[] = [
         text: "A meal for a neighbour who has just had a baby, groceries for someone between jobs, a lift to an appointment. <strong>Why it works:</strong> love that costs something is noticed, and it opens conversations that a leaflet never could. <strong>Where it goes wrong:</strong> attaching a pitch. Let the kindness be kind.",
       },
 
-      { t: "h2", text: "This season — a small team, every week" },
+      { t: "h2", text: "This season: a small team, every week" },
       { t: "h3", text: "5. Weekly street outreach with practical care" },
       {
         t: "p",
-        text: "This is where the Jesus Festival Movement itself began. In 2014 <a href=\"https://www.loveonhamilton.com\">Love on Hamilton</a> started going out every week — sharing the Gospel with whoever would listen and bringing practical care to people living on the street — and it has kept going since. <strong>Why it works:</strong> consistency. The same faces, the same corner, week after week, builds a trust that one big event cannot. <strong>Where it goes wrong:</strong> going without training, or going once. Train first, then commit to a season.",
+        text: "This is where the Jesus Festival Movement itself began. In 2014 <a href=\"https://www.loveonhamilton.com\">Love on Hamilton</a> started going out every week, sharing the Gospel with whoever would listen and bringing practical care to people living on the street, and it has kept going since. <strong>Why it works:</strong> consistency. The same faces, the same corner, week after week, builds a trust that one big event cannot. <strong>Where it goes wrong:</strong> going without training, or going once. Train first, then commit to a season.",
       },
       { t: "h3", text: "6. A testimony night people can bring friends to" },
       {
         t: "p",
-        text: "Ordinary people telling, plainly, what changed when they met Jesus — with food, and without a sermon the guest has to sit through first. <strong>Why it works:</strong> it gives believers something easy to invite a friend to. <strong>Where it goes wrong:</strong> stacking it with the most dramatic stories. Quieter ones are often the ones that sound like the guest's life.",
+        text: "Ordinary people telling, plainly, what changed when they met Jesus, with food, and without a sermon the guest has to sit through first. <strong>Why it works:</strong> it gives believers something easy to invite a friend to. <strong>Where it goes wrong:</strong> stacking it with the most dramatic stories. Quieter ones are often the ones that sound like the guest's life.",
       },
       { t: "h3", text: "7. Serve alongside something already working" },
       {
         t: "p",
-        text: "Before inventing a new ministry, ask who in your city is already feeding people, mentoring kids or visiting the lonely — and offer to help. <strong>Why it works:</strong> the need is real and the relationships exist already. <strong>Where it goes wrong:</strong> showing up to be seen. Serve under their leadership, on their terms.",
+        text: "Before inventing a new ministry, ask who in your city is already feeding people, mentoring kids or visiting the lonely, and offer to help. <strong>Why it works:</strong> the need is real and the relationships exist already. <strong>Where it goes wrong:</strong> showing up to be seen. Serve under their leadership, on their terms.",
       },
       { t: "h3", text: "8. Be ready before the crisis comes" },
       {
@@ -1525,7 +1525,7 @@ export const POSTS: Post[] = [
         text: "Floods, fires, cold snaps and sudden closures find out which churches were prepared. A list of who can house, feed, drive or sit with people is outreach you build now and use later. <a href=\"/blog/serving-your-city-when-crisis-hits\">How churches can serve a city in crisis</a> covers the practical side.",
       },
 
-      { t: "h2", text: "This year — across churches in a city" },
+      { t: "h2", text: "This year: across churches in a city" },
       { t: "h3", text: "9. Pray together as a city before you plan together" },
       {
         t: "p",
@@ -1534,7 +1534,7 @@ export const POSTS: Post[] = [
       { t: "h3", text: "10. A public gathering in the heart of the city" },
       {
         t: "p",
-        text: "Worship, real stories, the Gospel preached clearly, prayer for anyone who wants it, and baptisms where a venue allows — free, outdoors and open to everyone. That is what a Jesus Festival is. <strong>Why it works:</strong> it gives a whole city one visible, unthreatening reason to hear about Jesus, and it gives churches a shared goal. <strong>Where it goes wrong:</strong> treating the day as the point. <a href=\"/blog/what-actually-happens-at-a-jesus-festival\">See what actually happens at one</a>, and use the <a href=\"/start-a-jesus-festival/playbook\">13-step playbook</a> to plan backwards from what should still be running six months later.",
+        text: "Worship, real stories, the Gospel preached clearly, prayer for anyone who wants it, and baptisms where a venue allows: free, outdoors and open to everyone. That is what a Jesus Festival is. <strong>Why it works:</strong> it gives a whole city one visible, unthreatening reason to hear about Jesus, and it gives churches a shared goal. <strong>Where it goes wrong:</strong> treating the day as the point. <a href=\"/blog/what-actually-happens-at-a-jesus-festival\">See what actually happens at one</a>, and use the <a href=\"/start-a-jesus-festival/playbook\">13-step playbook</a> to plan backwards from what should still be running six months later.",
       },
       { t: "h3", text: "11. Start a group that multiplies" },
       {
@@ -1545,7 +1545,7 @@ export const POSTS: Post[] = [
       { t: "h2", text: "The part most outreach lists leave out" },
       {
         t: "p",
-        text: "Every idea above can produce the moment where someone says <em>I want to know more</em> — and every one of them can waste it. The most important outreach decision is made before you start: who follows up, how quickly, and where that person goes next.",
+        text: "Every idea above can produce the moment where someone says <em>I want to know more</em>, and every one of them can waste it. The most important outreach decision is made before you start: who follows up, how quickly, and where that person goes next.",
       },
       {
         t: "list",
@@ -1568,7 +1568,7 @@ export const POSTS: Post[] = [
       {
         t: "callout",
         title: "When your church is ready for the city-wide one",
-        text: "The full playbook walks through all 13 steps of a Jesus Festival — timelines, checklists and the mistake most teams make at each stage. It is free.",
+        text: "The full playbook walks through all 13 steps of a Jesus Festival: timelines, checklists and the mistake most teams make at each stage. It is free.",
         href: "/start-a-jesus-festival/playbook",
         cta: "Open the playbook",
       },
@@ -1579,7 +1579,7 @@ export const POSTS: Post[] = [
     title: "Plunder Hell, Populate Heaven: An Invitation To Partner",
     description:
       "Daniel and Katie Ziedins have spent twelve years taking the Gospel to the streets of Hamilton and beyond. Now they serve with e3 Canada and I Am Second, and the vision is bigger than ever. Here is what it is, why it matters eternally, and how you can stand with it.",
-    tldr: "Daniel and Katie Ziedins began Love on Hamilton in 2014 and have spent twelve years taking the Gospel to the streets. Today they serve with e3 Canada and I Am Second, equipping believers to evangelize and helping establish multiplying churches — with a goal of 100 outreach groups worldwide. You can stand with them by praying, by giving through e3 Canada, and by going yourself.",
+    tldr: "Daniel and Katie Ziedins began Love on Hamilton in 2014 and have spent twelve years taking the Gospel to the streets. Today they serve with e3 Canada and I Am Second, equipping believers to evangelize and helping establish multiplying churches, with a goal of 100 outreach groups worldwide. You can stand with them by praying, by giving through e3 Canada, and by going yourself.",
     date: "2026-10-05",
     updated: "2026-10-18",
     category: "Mission",
@@ -1610,7 +1610,7 @@ export const POSTS: Post[] = [
     body: [
       {
         t: "p",
-        text: "There is a phrase the evangelist Reinhard Bonnke made famous, and it has never lost its edge: <strong>plunder hell, populate heaven</strong>. It sounds dramatic. It is meant to. Because underneath it is the most serious thing in the world — that every person you will pass today is eternal, that Jesus died and rose to bring them home, and that most of them have never once heard that clearly.",
+        text: "There is a phrase the evangelist Reinhard Bonnke made famous, and it has never lost its edge: <strong>plunder hell, populate heaven</strong>. It sounds dramatic. It is meant to. Because underneath it is the most serious thing in the world: that every person you will pass today is eternal, that Jesus died and rose to bring them home, and that most of them have never once heard that clearly.",
       },
       {
         t: "p",
@@ -1625,11 +1625,11 @@ export const POSTS: Post[] = [
       { t: "h2", text: "Gates are defensive" },
       {
         t: "p",
-        text: "Notice what Jesus actually said. Gates do not attack anyone. A gate is what a city hides behind. In Jesus' picture, it is not the Church that is under siege — it is the darkness, and it cannot hold. The Church is meant to be advancing.",
+        text: "Notice what Jesus actually said. Gates do not attack anyone. A gate is what a city hides behind. In Jesus' picture, it is not the Church that is under siege. It is the darkness, and it cannot hold. The Church is meant to be advancing.",
       },
       {
         t: "p",
-        text: "That is the whole meaning of the phrase. Jesus did not come to help us survive until the end. He came, as John puts it, to destroy the works of the devil — and He has already done the decisive part.",
+        text: "That is the whole meaning of the phrase. Jesus did not come to help us survive until the end. He came, as John puts it, to destroy the works of the devil, and He has already done the decisive part.",
       },
       {
         t: "scripture",
@@ -1657,7 +1657,7 @@ export const POSTS: Post[] = [
       },
       {
         t: "p",
-        text: "From there came the Overflow gatherings, the Jesus Festival — <a href=\"/festivals\">now reaching as far as Akuse, Ghana</a> — and years of training ordinary believers and whole churches to make evangelism a way of life rather than an event.",
+        text: "From there came the Overflow gatherings, the Jesus Festival (<a href=\"/festivals\">now reaching as far as Akuse, Ghana</a>) and years of training ordinary believers and whole churches to make evangelism a way of life rather than an event.",
       },
       {
         t: "quote",
@@ -1673,7 +1673,7 @@ export const POSTS: Post[] = [
       {
         t: "steps",
         items: [
-          { title: "Equipping God's people", text: "Ordinary believers trained, confident, and sent — not spectators of someone else's ministry." },
+          { title: "Equipping God's people", text: "Ordinary believers trained, confident, and sent, not spectators of someone else's ministry." },
           { title: "Evangelize His world", text: "Streets, campuses, hospitals, festivals: no place is off the map for the Gospel." },
           { title: "Establishing multiplying churches", text: "Disciples who make disciples, and churches that plant churches." },
           { title: "Love God", text: "Obedience to our King, before strategy and before results." },
@@ -1684,7 +1684,7 @@ export const POSTS: Post[] = [
       { t: "h2", text: "The vision ahead is bigger" },
       {
         t: "p",
-        text: "The goal now is not one more outreach in one more city. It is <strong>100 multiplying outreach groups</strong> around the world through <a href=\"https://www.evangelize.world\">Evangelize.World</a> — ordinary believers, equipped and sent to bring the Gospel and practical love into their own communities. Groups that train the next group. Work that keeps going long after any one person has moved on.",
+        text: "The goal now is not one more outreach in one more city. It is <strong>100 multiplying outreach groups</strong> around the world through <a href=\"https://www.evangelize.world\">Evangelize.World</a>: ordinary believers, equipped and sent to bring the Gospel and practical love into their own communities. Groups that train the next group. Work that keeps going long after any one person has moved on.",
       },
       {
         t: "p",
@@ -1700,7 +1700,7 @@ export const POSTS: Post[] = [
         text: "That is where this is all going. Every name added to that multitude is someone who was reached, here, by someone who went.",
       },
 
-      { t: "h2", text: "Somebody has to be sent — and somebody has to send" },
+      { t: "h2", text: "Somebody has to be sent, and somebody has to send" },
       {
         t: "scripture",
         text: "How then will they call on him in whom they have not believed? And how are they to believe in him of whom they have never heard? And how are they to hear without someone preaching? And how are they to preach unless they are sent?",
@@ -1708,7 +1708,7 @@ export const POSTS: Post[] = [
       },
       {
         t: "p",
-        text: "Paul's chain only works if every link holds. Someone preaches. Someone is sent. And behind every person who goes, there are people who make the going possible — people who pray when it is hard, who give so that the work can be full-time, who keep showing up.",
+        text: "Paul's chain only works if every link holds. Someone preaches. Someone is sent. And behind every person who goes, there are people who make the going possible: people who pray when it is hard, who give so that the work can be full-time, who keep showing up.",
       },
       {
         t: "p",
@@ -1725,16 +1725,16 @@ export const POSTS: Post[] = [
         t: "steps",
         items: [
           {
-            title: "Pray — first, and most",
+            title: "Pray: first, and most",
             text: "For boldness on the streets. For the people they will meet this week whose names nobody knows yet. For their family. For the outreach groups being raised up. Prayer is not the lesser option; every rescue begins there.",
           },
           {
-            title: "Give — if the Lord puts it on your heart",
+            title: "Give, if the Lord puts it on your heart",
             text: "Daniel and Katie are supported through e3 Canada. A monthly or one-time gift goes through e3 Canada's own secure giving page and funds the work directly: weekly outreach, training churches, and the freedom to say yes when God opens a door.",
           },
           {
-            title: "Go — the invitation that costs most",
-            text: "Learn to share your faith. Start where you live. Bring your church into training. The best partnership has never been a transaction — it is more people doing the same thing in their own city.",
+            title: "Go: the invitation that costs most",
+            text: "Learn to share your faith. Start where you live. Bring your church into training. The best partnership has never been a transaction. It is more people doing the same thing in their own city.",
           },
         ],
       },
@@ -1751,13 +1751,13 @@ export const POSTS: Post[] = [
       },
       {
         t: "p",
-        text: "If you want to start going yourself, begin with <a href=\"/blog/how-to-share-your-testimony\">telling your own story well</a>, then pick one of these <a href=\"/blog/church-outreach-ideas\">outreach ideas</a> and do it this week. And if you have never settled the question for yourself, <a href=\"/know-jesus\">start here</a> — that is where every one of these stories begins.",
+        text: "If you want to start going yourself, begin with <a href=\"/blog/how-to-share-your-testimony\">telling your own story well</a>, then pick one of these <a href=\"/blog/church-outreach-ideas\">outreach ideas</a> and do it this week. And if you have never settled the question for yourself, <a href=\"/know-jesus\">start here</a>. That is where every one of these stories begins.",
       },
 
       { t: "h2", text: "God gives the growth" },
       {
         t: "p",
-        text: "None of this is about a ministry's name, and none of it is ours to engineer. Paul said it best: one plants, another waters, God gives the growth — and all of us are simply His fellow workers. The invitation is to be one of them.",
+        text: "None of this is about a ministry's name, and none of it is ours to engineer. Paul said it best: one plants, another waters, God gives the growth, and all of us are simply His fellow workers. The invitation is to be one of them.",
       },
       {
         t: "scripture",
@@ -1776,7 +1776,7 @@ export const POSTS: Post[] = [
     slug: "the-harvest-is-real-kingdom-impact",
     title: "The Harvest Is Real: Kingdom Impact From Hamilton To The Nations",
     description:
-      "70+ people gave their lives to Jesus and 50+ were baptized at Jesus Festival Hamilton 2026. Here is the fruit behind it — twelve years of street evangelism, Love on The World, SIX33 — and how you can partner with Daniel and Katie Ziedins through e3 Canada to plunder hell and populate heaven.",
+      "70+ people gave their lives to Jesus and 50+ were baptized at Jesus Festival Hamilton 2026. Here is the fruit behind it: twelve years of street evangelism, Love on The World, SIX33, and how you can partner with Daniel and Katie Ziedins through e3 Canada to plunder hell and populate heaven.",
     tldr: "Early reports from Jesus Festival Hamilton 2026 count 70+ people giving their lives to Jesus and 50+ baptisms in a city park. That fruit grew from twelve years of weekly street evangelism that began with Love on Hamilton in 2014, became Love on The World, and is now reaching Niagara and Akuse, Ghana. SIX33, a Christian culture brand coming soon, is being built to fund the same street outreach. You can stand with it by praying, by giving to Daniel and Katie Ziedins through e3 Canada, and by going yourself.",
     date: "2026-10-06",
     updated: "2026-10-18",
@@ -1839,7 +1839,7 @@ export const POSTS: Post[] = [
       },
       {
         t: "quote",
-        text: "I was lost — who would have thought Jesus led me here!",
+        text: "I was lost, who would have thought Jesus led me here!",
         cite: "Shared at the baptism tank, Jesus Festival Hamilton 2026",
       },
       {
@@ -1913,7 +1913,7 @@ export const POSTS: Post[] = [
         cta: "Visit SIX33.World",
       },
 
-      { t: "h2", text: "Numbers are never the point — people are" },
+      { t: "h2", text: "Numbers are never the point: people are" },
       {
         t: "p",
         text: "We share these figures carefully, because they are early reports and because heaven counts differently than we do. Jesus left ninety-nine sheep for one. A festival can feel huge, and a single conversation on a Tuesday night can matter just as much.",
@@ -2193,7 +2193,7 @@ export const POSTS: Post[] = [
   },
   {
     slug: "how-to-give-an-altar-call-at-an-outdoor-event",
-    title: "How To Give An Altar Call At An Outdoor Event — And Care For Everyone Who Responds",
+    title: "How To Give An Altar Call At An Outdoor Event, And Care For Everyone Who Responds",
     description:
       "A biblical, practical guide to the Gospel invitation at a festival or outreach: preaching for a response, inviting without pressure, training a response team, praying for healing with care, connect cards and consent, and what happens in the first 48 hours.",
     tldr: "Preach the Gospel clearly enough that people know what they are responding to, then invite them plainly and without pressure, telling them exactly what will happen when they come forward. Have a trained response team from your partner churches waiting: in pairs, identifiable, never alone with a minor. Listen first, explain the Gospel simply, pray with people rather than for them, take a connect card only with consent, and make sure a local church contacts every person within 48 hours.",
@@ -2213,11 +2213,11 @@ export const POSTS: Post[] = [
     faq: [
       {
         q: "What is an altar call?",
-        a: "An altar call is an invitation, usually at the end of a Gospel message, for people to respond publicly to Jesus — to give their life to Him, come back to Him, or ask for prayer. At an outdoor event it usually means walking to the front of the stage or to a signed prayer tent, where a trained team member meets them.",
+        a: "An altar call is an invitation, usually at the end of a Gospel message, for people to respond publicly to Jesus: to give their life to Him, come back to Him, or ask for prayer. At an outdoor event it usually means walking to the front of the stage or to a signed prayer tent, where a trained team member meets them.",
       },
       {
         q: "How do you give an altar call without pressuring people?",
-        a: "Explain exactly what will happen if someone comes forward, give people time, and avoid tricks such as asking for raised hands with every head bowed and then asking those people to stand. Name more than one response — salvation, rededication, prayer, baptism — and keep the promise that nobody will be pushed.",
+        a: "Explain exactly what will happen if someone comes forward, give people time, and avoid tricks such as asking for raised hands with every head bowed and then asking those people to stand. Name more than one response (salvation, rededication, prayer, baptism) and keep the promise that nobody will be pushed.",
       },
       {
         q: "Who should be on an altar call response team?",
@@ -2419,7 +2419,7 @@ export const POSTS: Post[] = [
     faq: [
       {
         q: "What is open-air preaching?",
-        a: "Open-air preaching is proclaiming the Gospel in a public outdoor space — a park, a square, a street or a festival stage — to whoever is passing or gathered. It is as old as the Church: Jesus taught crowds on hillsides and from a boat, and the apostles preached in streets and marketplaces.",
+        a: "Open-air preaching is proclaiming the Gospel in a public outdoor space (a park, a square, a street or a festival stage) to whoever is passing or gathered. It is as old as the Church: Jesus taught crowds on hillsides and from a boat, and the apostles preached in streets and marketplaces.",
       },
       {
         q: "How long should an open-air sermon be?",
@@ -2446,7 +2446,7 @@ export const POSTS: Post[] = [
       },
       {
         t: "p",
-        text: "This guide is for anyone who will stand up outdoors and speak about Jesus — from a festival stage, a park bench or a street corner. It covers what to say, how to say it, and how to love the people listening, including the ones who don't want to.",
+        text: "This guide is for anyone who will stand up outdoors and speak about Jesus, from a festival stage, a park bench or a street corner. It covers what to say, how to say it, and how to love the people listening, including the ones who don't want to.",
       },
 
       { t: "h2", text: "A long, unbroken tradition" },
@@ -2472,10 +2472,10 @@ export const POSTS: Post[] = [
       {
         t: "steps",
         items: [
-          { title: "Who Jesus is", text: "The Son of God who became a man — not a moral teacher, a religious brand or a symbol." },
+          { title: "Who Jesus is", text: "The Son of God who became a man, not a moral teacher, a religious brand or a symbol." },
           { title: "Why we need Him", text: "We have all sinned, and sin separates us from God. Say it honestly and include yourself." },
           { title: "What He did", text: "He died in our place and rose again. The resurrection is the heart of the news." },
-          { title: "How to respond", text: "Turn from sin and trust Him as Lord — today, and here is how." },
+          { title: "How to respond", text: "Turn from sin and trust Him as Lord: today, and here is how." },
         ],
       },
       {
@@ -2510,7 +2510,7 @@ export const POSTS: Post[] = [
         t: "list",
         items: [
           "Stand where people can stop and listen without blocking a path, a doorway or a business",
-          "Keep amplification to what the space needs — loud enough to hear, not loud enough to drive people away",
+          "Keep amplification to what the space needs: loud enough to hear, not loud enough to drive people away",
           "Avoid competing with worship services, funerals, schools at dismissal, or residential streets late in the day",
           "Follow reasonable instructions from police, park staff and property owners, politely and at once",
         ],
@@ -2548,7 +2548,7 @@ export const POSTS: Post[] = [
       { t: "h2", text: "Never preach alone" },
       {
         t: "p",
-        text: "Open-air preaching works best as a team sport. While one person preaches, others pray, hand out water or Gospel tracts, and — most importantly — talk one-to-one with people who stop. Many of the best conversations start at the edge of the crowd, not in front of it.",
+        text: "Open-air preaching works best as a team sport. While one person preaches, others pray, hand out water or Gospel tracts, and, most importantly, talk one-to-one with people who stop. Many of the best conversations start at the edge of the crowd, not in front of it.",
       },
       {
         t: "p",
@@ -2568,7 +2568,7 @@ export const POSTS: Post[] = [
       {
         t: "callout",
         title: "Planning a Jesus Festival?",
-        text: "The free playbook covers the whole journey — partners, permits, the program, the preaching and the follow-up after.",
+        text: "The free playbook covers the whole journey: partners, permits, the program, the preaching and the follow-up after.",
         href: "/start-a-jesus-festival/playbook",
         cta: "Open the playbook",
       },
@@ -2579,7 +2579,7 @@ export const POSTS: Post[] = [
     title: "How To Recruit And Train Volunteers For A Church Outreach Event",
     description:
       "Every outreach event runs on volunteers. The roles you need, how to recruit through churches, safeguarding and screening, a simple training-night plan, the day-of briefing, and how to care for your team so they come back.",
-    tldr: "List every role before you recruit, with a clear description and time commitment for each. Recruit through partner churches and personal asks rather than general announcements. Follow your church's safeguarding policy and local screening requirements for anyone working with children. Train everyone together at one short training night, brief them again on the day, and thank them properly afterwards — then invite them into weekly outreach.",
+    tldr: "List every role before you recruit, with a clear description and time commitment for each. Recruit through partner churches and personal asks rather than general announcements. Follow your church's safeguarding policy and local screening requirements for anyone working with children. Train everyone together at one short training night, brief them again on the day, and thank them properly afterwards, then invite them into weekly outreach.",
     date: "2026-10-18",
     category: "Festival Playbook",
     eyebrow: "Playbook",
@@ -2634,14 +2634,14 @@ export const POSTS: Post[] = [
         t: "steps",
         items: [
           { title: "Welcome and information", text: "The first faces people see. Directions, questions, a smile, and making everyone feel expected." },
-          { title: "Prayer team", text: "Praying for the event, the city and anyone who asks — visible, approachable, and never pushy." },
+          { title: "Prayer team", text: "Praying for the event, the city and anyone who asks: visible, approachable, and never pushy." },
           { title: "Response team", text: "Trained to care for people who respond to the Gospel invitation. See our response team card." },
           { title: "Kids zone", text: "Screened volunteers only, working in pairs, with a clear check-in and pick-up process." },
           { title: "First aid", text: "Qualified people, clearly identified, with a known location everyone can find." },
           { title: "Stewarding and safety", text: "Crowd flow, lost children, accessibility, and calm responses when something goes wrong." },
           { title: "Set-up and tear-down", text: "Often the least seen and most appreciated team. Early starts and late finishes." },
           { title: "Hospitality and food", text: "Free food and drink say more about the Gospel than many sermons." },
-          { title: "Media and photography", text: "Capturing the story — always with consent, and never photographing children without a parent's permission." },
+          { title: "Media and photography", text: "Capturing the story, always with consent, and never photographing children without a parent's permission." },
           { title: "Follow-up administration", text: "Receiving connect cards, entering them securely, and passing each one to the right church that night." },
         ],
       },
@@ -2752,7 +2752,7 @@ export const POSTS: Post[] = [
     slug: "christmas-outreach-ideas-for-churches",
     title: "Christmas Outreach Ideas For Churches That Actually Reach People",
     description:
-      "Christmas is the one season most people are open to hearing about Jesus. Practical, low-cost Christmas outreach ideas for churches — carols in public, personal invitations, serving people alone at Christmas — and the January plan most churches forget.",
+      "Christmas is the one season most people are open to hearing about Jesus. Practical, low-cost Christmas outreach ideas for churches (carols in public, personal invitations, serving people alone at Christmas) and the January plan most churches forget.",
     tldr: "Christmas is one of the few seasons when people who never think about church are open to it. The outreach that works is personal and repeatable: invite people by name to a short, Gospel-clear Christmas service, take carols and hot drinks into public spaces, serve people who will be alone, and partner with ministries already caring for families in need. Above all, plan January before December, so everyone you meet has a next step.",
     date: "2026-10-18",
     updated: "2026-11-04",
@@ -2778,11 +2778,11 @@ export const POSTS: Post[] = [
       },
       {
         q: "When should a church start planning Christmas outreach?",
-        a: "By October. That leaves time to recruit and train volunteers, check permission for anything in a public space, coordinate with other churches and ministries, and — most importantly — plan the January next steps before December gets busy.",
+        a: "By October. That leaves time to recruit and train volunteers, check permission for anything in a public space, coordinate with other churches and ministries, and, most importantly, plan the January next steps before December gets busy.",
       },
       {
         q: "How do you follow up after Christmas outreach?",
-        a: "Decide before December what you will invite people to in January — a newcomers' lunch, a course exploring faith, a small group — and collect contact details with consent. Contact people within days, personally, rather than waiting for the new year to settle.",
+        a: "Decide before December what you will invite people to in January (a newcomers' lunch, a course exploring faith, a small group) and collect contact details with consent. Contact people within days, personally, rather than waiting for the new year to settle.",
       },
     ],
     body: [
@@ -2812,7 +2812,7 @@ export const POSTS: Post[] = [
       {
         t: "callout",
         title: "Free: an Advent prayer guide for your city",
-        text: "Four printable weeks of Hope, Peace, Joy and Love — Scripture, prayers for your city, people to pray for and one action each week.",
+        text: "Four printable weeks of Hope, Peace, Joy and Love: Scripture, prayers for your city, people to pray for and one action each week.",
         href: "/resources/advent-prayer-guide",
         cta: "Get the Advent guide",
       },
@@ -2854,7 +2854,7 @@ export const POSTS: Post[] = [
         t: "list",
         items: [
           "Keep it short and explain what is happening, without assuming church vocabulary",
-          "Preach the Gospel clearly: who Jesus is, why He came, what He did, and how to respond — the real meaning of Christmas",
+          "Preach the Gospel clearly: who Jesus is, why He came, what He did, and how to respond: the real meaning of Christmas",
           "Have friendly people at the door and parking, and somewhere obvious for families with young children",
           "Offer one simple next step, such as a card to request a Bible or an invitation to a January event",
         ],
@@ -2879,21 +2879,21 @@ export const POSTS: Post[] = [
       {
         t: "list",
         items: [
-          "What you will invite every new contact to in January — a newcomers' lunch, a course exploring faith, a small group",
+          "What you will invite every new contact to in January: a newcomers' lunch, a course exploring faith, a small group",
           "Who will contact each person, how, and within how many days",
           "How you will collect contact details with consent, and keep them secure",
-          "How you will care for anyone who decides to follow Jesus — see <a href=\"/blog/how-to-follow-up-with-a-new-believer\">the first 48 hours</a>",
+          "How you will care for anyone who decides to follow Jesus: see <a href=\"/blog/how-to-follow-up-with-a-new-believer\">the first 48 hours</a>",
         ],
       },
       {
         t: "p",
-        text: "And recruit your Christmas helpers well — our guide to <a href=\"/blog/how-to-recruit-and-train-volunteers-for-an-outreach-event\">recruiting and training volunteers</a> applies to a carol night as much as a festival.",
+        text: "And recruit your Christmas helpers well: our guide to <a href=\"/blog/how-to-recruit-and-train-volunteers-for-an-outreach-event\">recruiting and training volunteers</a> applies to a carol night as much as a festival.",
       },
 
       { t: "h2", text: "The best news there is" },
       {
         t: "p",
-        text: "Christmas outreach is not about competing with the season's noise. It is about telling the truth at the heart of it: God came near. A child was born who is Wonderful Counsellor, Mighty God, Everlasting Father, Prince of Peace — and He came for the very people your church will meet this December.",
+        text: "Christmas outreach is not about competing with the season's noise. It is about telling the truth at the heart of it: God came near. A child was born who is Wonderful Counsellor, Mighty God, Everlasting Father, Prince of Peace, and He came for the very people your church will meet this December.",
       },
       {
         t: "scripture",
@@ -2914,7 +2914,7 @@ export const POSTS: Post[] = [
     title: "How To Lead Someone To Christ: A Simple, Biblical Guide",
     description:
       "A clear, step-by-step guide to the most important conversation there is: praying first, listening, explaining the Gospel simply, inviting a response without pressure, praying together, giving assurance, and the next steps that turn a decision into a disciple.",
-    tldr: "Pray first and listen before you speak. Explain the Gospel simply — God loves us, sin separates us, Jesus died and rose to bring us back, and we respond by turning from sin and trusting Him as Lord. Check they understand, invite them to respond without pressure, and pray together, in their own words or a simple prayer. Then give them assurance from Scripture and one clear next step, and follow up within 48 hours.",
+    tldr: "Pray first and listen before you speak. Explain the Gospel simply: God loves us, sin separates us, Jesus died and rose to bring us back, and we respond by turning from sin and trusting Him as Lord. Check they understand, invite them to respond without pressure, and pray together, in their own words or a simple prayer. Then give them assurance from Scripture and one clear next step, and follow up within 48 hours.",
     date: "2026-10-18",
     category: "Evangelism",
     eyebrow: "The conversation",
@@ -2934,7 +2934,7 @@ export const POSTS: Post[] = [
       },
       {
         q: "Is there a specific prayer someone has to pray to be saved?",
-        a: "No. Salvation comes through faith in Jesus, not particular words. A simple prayer can help someone express that faith — confessing that Jesus is Lord, believing God raised Him from the dead, and asking for forgiveness — but their own honest words to God are just as real.",
+        a: "No. Salvation comes through faith in Jesus, not particular words. A simple prayer can help someone express that faith (confessing that Jesus is Lord, believing God raised Him from the dead, and asking for forgiveness), but their own honest words to God are just as real.",
       },
       {
         q: "What should you do after someone accepts Jesus?",
@@ -2948,7 +2948,7 @@ export const POSTS: Post[] = [
     body: [
       {
         t: "p",
-        text: "There is no conversation more important than this one. And yet many Christians who love Jesus have never led anyone to Him — not because they don't care, but because they aren't sure what to say, and are afraid of getting it wrong.",
+        text: "There is no conversation more important than this one. And yet many Christians who love Jesus have never led anyone to Him, not because they don't care, but because they aren't sure what to say, and are afraid of getting it wrong.",
       },
       {
         t: "p",
@@ -2977,7 +2977,7 @@ export const POSTS: Post[] = [
       },
       {
         t: "p",
-        text: "Your own story can open the door. Learn to <a href=\"/blog/how-to-share-your-testimony\">share your testimony in three minutes</a> — before, encounter, after.",
+        text: "Your own story can open the door. Learn to <a href=\"/blog/how-to-share-your-testimony\">share your testimony in three minutes</a>: before, encounter, after.",
       },
 
       { t: "h2", text: "3. Explain the Gospel simply" },
@@ -2991,7 +2991,7 @@ export const POSTS: Post[] = [
           { title: "God loves you", text: "You were created by God and for Him, and He loves you more than you can imagine. (John 3:16)" },
           { title: "Sin separates us", text: "We have all sinned, and sin separates us from God. No amount of effort can bridge that gap on our own. (Romans 3:23)" },
           { title: "Jesus made a way", text: "Jesus, God's Son, died on the cross in our place and rose again from the dead. (Romans 5:8)" },
-          { title: "We respond in faith", text: "We turn from sin and trust Jesus as Lord — and He forgives us and makes us new. (Romans 10:9)" },
+          { title: "We respond in faith", text: "We turn from sin and trust Jesus as Lord, and He forgives us and makes us new. (Romans 10:9)" },
         ],
       },
       {
@@ -3005,7 +3005,7 @@ export const POSTS: Post[] = [
         text: "Before you invite a response, ask: \"Does that make sense?\" or \"What do you think about what I just said?\" Answer honest questions honestly. If you don't know an answer, say so and offer to find out. Understanding matters more than speed.",
       },
 
-      { t: "h2", text: "5. Invite them to respond — without pressure" },
+      { t: "h2", text: "5. Invite them to respond, without pressure" },
       {
         t: "p",
         text: "If they seem open, ask a simple, gentle question: \"Is there anything stopping you from putting your trust in Jesus today?\" Then let them answer. Silence is fine. A no is fine. Pressure produces responses that don't last; clarity and kindness produce ones that do.",
@@ -3019,7 +3019,7 @@ export const POSTS: Post[] = [
       { t: "h2", text: "6. Pray together" },
       {
         t: "p",
-        text: "If they want to respond, invite them to pray, in their own words or by repeating a simple prayer after you. The words themselves don't save anyone — faith in Jesus does — but a prayer can help someone express that faith. For example:",
+        text: "If they want to respond, invite them to pray, in their own words or by repeating a simple prayer after you. The words themselves don't save anyone (faith in Jesus does), but a prayer can help someone express that faith. For example:",
       },
       {
         t: "quote",
@@ -3030,7 +3030,7 @@ export const POSTS: Post[] = [
       { t: "h2", text: "7. Give them assurance" },
       {
         t: "p",
-        text: "Many new believers wonder, a day later, whether it was real — especially if they didn't feel anything. Point them to God's promises rather than their feelings:",
+        text: "Many new believers wonder, a day later, whether it was real, especially if they didn't feel anything. Point them to God's promises rather than their feelings:",
       },
       {
         t: "list",
@@ -3046,7 +3046,7 @@ export const POSTS: Post[] = [
         t: "steps",
         items: [
           { title: "Read the Gospel of John", text: "A chapter a day is a great first habit." },
-          { title: "Find a church family", text: "Help them connect with a local church that loves Jesus and teaches the Bible — go with them if you can." },
+          { title: "Find a church family", text: "Help them connect with a local church that loves Jesus and teaches the Bible. Go with them if you can." },
           { title: "Talk about baptism", text: "Jesus asked His followers to be baptized as a public declaration of new life. See what baptism is." },
           { title: "Tell someone", text: "Encourage them to tell a friend or family member what has happened." },
           { title: "Stay in touch", text: "Contact them within 48 hours, and keep walking with them." },
@@ -3086,8 +3086,8 @@ export const POSTS: Post[] = [
     slug: "what-is-evangelism",
     title: "What Is Evangelism? A Simple, Biblical Definition (And How To Start)",
     description:
-      "What evangelism is, what it isn't, why every Christian is called to it, and how to start this week — a clear, biblical answer for anyone who has ever felt unsure, unqualified or afraid.",
-    tldr: "Evangelism is sharing the good news of Jesus — that God loves us, that Jesus died for our sins and rose again, and that anyone who turns from sin and trusts Him as Lord is forgiven and made new — and inviting people to respond. It isn't arguing, pressuring or performing. Every Christian is called to it, and it usually starts with the people you already know.",
+      "What evangelism is, what it isn't, why every Christian is called to it, and how to start this week: a clear, biblical answer for anyone who has ever felt unsure, unqualified or afraid.",
+    tldr: "Evangelism is sharing the good news of Jesus (that God loves us, that Jesus died for our sins and rose again, and that anyone who turns from sin and trusts Him as Lord is forgiven and made new) and inviting people to respond. It isn't arguing, pressuring or performing. Every Christian is called to it, and it usually starts with the people you already know.",
     date: "2026-10-18",
     category: "Evangelism",
     eyebrow: "The basics",
@@ -3103,7 +3103,7 @@ export const POSTS: Post[] = [
     faq: [
       {
         q: "What is evangelism?",
-        a: "Evangelism is sharing the good news of Jesus Christ — that God loves us, that Jesus died for our sins and rose again, and that anyone who turns from sin and trusts Him as Lord is forgiven and made new — and inviting people to respond. The word comes from the Greek euangelion, meaning good news.",
+        a: "Evangelism is sharing the good news of Jesus Christ (that God loves us, that Jesus died for our sins and rose again, and that anyone who turns from sin and trusts Him as Lord is forgiven and made new) and inviting people to respond. The word comes from the Greek euangelion, meaning good news.",
       },
       {
         q: "What is the difference between evangelism and discipleship?",
@@ -3163,7 +3163,7 @@ export const POSTS: Post[] = [
       },
       {
         t: "p",
-        text: "Notice the promise at the end. You are never sent alone. Read more about <a href=\"/blog/great-commission-in-numbers\">the Great Commission today</a> — and why it applies to your own street as much as the ends of the earth.",
+        text: "Notice the promise at the end. You are never sent alone. Read more about <a href=\"/blog/great-commission-in-numbers\">the Great Commission today</a>, and why it applies to your own street as much as the ends of the earth.",
       },
 
       { t: "h2", text: "Evangelism and discipleship" },
@@ -3176,7 +3176,7 @@ export const POSTS: Post[] = [
       {
         t: "steps",
         items: [
-          { title: "Relational", text: "Friends, family, neighbours and workmates — the people God has already put around you. The most common way people meet Jesus." },
+          { title: "Relational", text: "Friends, family, neighbours and workmates: the people God has already put around you. The most common way people meet Jesus." },
           { title: "Personal story", text: "Telling what Jesus has done for you. Nobody can argue with your testimony." },
           { title: "Practical love", text: "Serving people with no strings attached, which often prompts the question \"why do you do this?\"" },
           { title: "Public proclamation", text: "Open-air preaching, outreach teams and Gospel festivals, where the good news is announced to whoever will listen." },
@@ -3192,7 +3192,7 @@ export const POSTS: Post[] = [
           "Write down three people you know who don't follow Jesus. <a href=\"https://OikosMap.com\">OikosMap</a> can help.",
           "Pray for them by name every day.",
           "Learn to <a href=\"/blog/how-to-share-your-testimony\">share your story in three minutes</a>.",
-          "Look for one small, natural opening — a question, a hard week, an invitation.",
+          "Look for one small, natural opening: a question, a hard week, an invitation.",
           "When someone is ready, <a href=\"/blog/how-to-lead-someone-to-christ\">here's how to lead them to Christ</a>.",
         ],
       },
@@ -3205,7 +3205,7 @@ export const POSTS: Post[] = [
       { t: "h2", text: "If you're afraid" },
       {
         t: "p",
-        text: "You're in good company. Paul asked the churches to pray that he would speak boldly — so even he felt the pull to stay quiet. Fear isn't disqualifying; it's normal. Start small, go with a friend, and remember whose message it is. See <a href=\"/answers#afraid-to-share-faith\">what to do if you're afraid to share your faith</a>.",
+        text: "You're in good company. Paul asked the churches to pray that he would speak boldly, so even he felt the pull to stay quiet. Fear isn't disqualifying; it's normal. Start small, go with a friend, and remember whose message it is. See <a href=\"/answers#afraid-to-share-faith\">what to do if you're afraid to share your faith</a>.",
       },
       {
         t: "callout",
@@ -3220,7 +3220,7 @@ export const POSTS: Post[] = [
     slug: "how-to-plan-an-outdoor-worship-night",
     title: "How To Plan An Outdoor Worship Night In Your City",
     description:
-      "An outdoor worship night is one of the simplest ways to lift up Jesus in public — and a great first step toward a full festival. Venue and permission, sound, the program, prayer and the Gospel, weather, safety, and the follow-up after.",
+      "An outdoor worship night is one of the simplest ways to lift up Jesus in public, and a great first step toward a full festival. Venue and permission, sound, the program, prayer and the Gospel, weather, safety, and the follow-up after.",
     tldr: "Choose a public space you can get permission for, book sound that fits the space, and keep the program simple: worship, a short testimony, a clear Gospel message, an invitation to respond and prayer. Invite several churches to lead together, have a rain plan and a trained prayer team, and decide the follow-up before the night. Start small and make it something you could repeat.",
     date: "2026-10-18",
     category: "Festival Playbook",
@@ -3241,7 +3241,7 @@ export const POSTS: Post[] = [
       },
       {
         q: "Do you need a permit for a worship night in a park?",
-        a: "Often, yes — especially for amplified sound, a stage or a large crowd. Requirements vary by city, so contact your municipality's parks or events office early and treat their answer as final. Ask about sound limits, end times, power and insurance.",
+        a: "Often, yes, especially for amplified sound, a stage or a large crowd. Requirements vary by city, so contact your municipality's parks or events office early and treat their answer as final. Ask about sound limits, end times, power and insurance.",
       },
       {
         q: "How long should an outdoor worship night be?",
@@ -3249,7 +3249,7 @@ export const POSTS: Post[] = [
       },
       {
         q: "What happens if it rains on an outdoor worship night?",
-        a: "Decide beforehand: a covered space, a partner church building on standby, or a backup date. Agree in advance who makes the call and by when, and keep electrical safety non-negotiable — wind and lightning, not light rain, are what stop outdoor events.",
+        a: "Decide beforehand: a covered space, a partner church building on standby, or a backup date. Agree in advance who makes the call and by when, and keep electrical safety non-negotiable: wind and lightning, not light rain, are what stop outdoor events.",
       },
     ],
     body: [
@@ -3270,7 +3270,7 @@ export const POSTS: Post[] = [
       { t: "h2", text: "Start with prayer and a few partners" },
       {
         t: "p",
-        text: "Pray first, then invite two or three churches or worship teams to carry it with you. A night led by several churches says more to a city than any one congregation could alone — read <a href=\"/blog/why-city-wide-church-unity-is-worth-it\">why city-wide unity is worth the effort</a>.",
+        text: "Pray first, then invite two or three churches or worship teams to carry it with you. A night led by several churches says more to a city than any one congregation could alone. Read <a href=\"/blog/why-city-wide-church-unity-is-worth-it\">why city-wide unity is worth the effort</a>.",
       },
 
       { t: "h2", text: "Choose the place and get permission" },
@@ -3280,7 +3280,7 @@ export const POSTS: Post[] = [
           "Pick a public space people already pass through: a park, a square, a waterfront",
           "Contact your municipality's parks or events office early. <a href=\"/answers#permits\">Requirements vary by city</a>, especially for amplified sound and stages",
           "Ask about sound limits, end times, power, washrooms and accessibility",
-          "Check whether you need event insurance — <a href=\"/answers#insurance\">here's what to ask</a>",
+          "Check whether you need event insurance: <a href=\"/answers#insurance\">here's what to ask</a>",
         ],
       },
 
@@ -3311,7 +3311,7 @@ export const POSTS: Post[] = [
       {
         t: "list",
         items: [
-          "A small volunteer team: welcome, prayer, stewarding, set-up and tear-down — see <a href=\"/blog/how-to-recruit-and-train-volunteers-for-an-outreach-event\">recruiting and training volunteers</a>",
+          "A small volunteer team: welcome, prayer, stewarding, set-up and tear-down. See <a href=\"/blog/how-to-recruit-and-train-volunteers-for-an-outreach-event\">recruiting and training volunteers</a>",
           "A first-aider on site, and a clear plan if someone needs help",
           "Safeguarding basics: volunteers in pairs, nobody alone with a child",
           "A rain plan decided in advance, with <a href=\"/answers#rain-plan\">who makes the call and by when</a>",
@@ -3328,7 +3328,7 @@ export const POSTS: Post[] = [
       { t: "h2", text: "Plan the follow-up before the night" },
       {
         t: "p",
-        text: "Decide who will contact anyone who responds, how and within how many days, and which churches will welcome them. Read <a href=\"/blog/what-happens-after-the-festival\">what happens after the festival</a> — the same principles apply to a single night.",
+        text: "Decide who will contact anyone who responds, how and within how many days, and which churches will welcome them. Read <a href=\"/blog/what-happens-after-the-festival\">what happens after the festival</a>. The same principles apply to a single night.",
       },
 
       { t: "h2", text: "Make it repeatable" },
@@ -3355,7 +3355,7 @@ export const POSTS: Post[] = [
     title: "What Is Revival? A Biblical Look At Spiritual Awakening",
     description:
       "What revival is, what it isn't, what Scripture and history show about it, the marks of a genuine move of God, and how ordinary believers can pray and prepare for revival in their own city.",
-    tldr: "Revival is a season when God renews the spiritual life of His people by His Spirit — bringing deep repentance, fresh love for Jesus and His Word, earnest prayer and holy living — which often overflows into many unbelievers coming to faith. It can't be manufactured by events or hype. Scripture's pattern is that it begins with God's people humbling themselves, praying and turning from sin.",
+    tldr: "Revival is a season when God renews the spiritual life of His people by His Spirit, bringing deep repentance, fresh love for Jesus and His Word, earnest prayer and holy living, which often overflows into many unbelievers coming to faith. It can't be manufactured by events or hype. Scripture's pattern is that it begins with God's people humbling themselves, praying and turning from sin.",
     date: "2026-10-18",
     category: "Prayer",
     eyebrow: "Revival",
@@ -3379,7 +3379,7 @@ export const POSTS: Post[] = [
       },
       {
         q: "What are the signs of a genuine revival?",
-        a: "Conviction of sin and repentance, a fresh love for Jesus and His Word, earnest prayer, changed lives that last, unity among believers, and a burden to share the Gospel. Emotion may be present, but lasting fruit — not excitement — is the test.",
+        a: "Conviction of sin and repentance, a fresh love for Jesus and His Word, earnest prayer, changed lives that last, unity among believers, and a burden to share the Gospel. Emotion may be present, but lasting fruit, not excitement, is the test.",
       },
       {
         q: "How do you pray for revival?",
@@ -3389,7 +3389,7 @@ export const POSTS: Post[] = [
     body: [
       {
         t: "p",
-        text: "Few words stir Christians like revival. We pray for it, sing about it and long for it. But what actually is it — and how would we know if it came?",
+        text: "Few words stir Christians like revival. We pray for it, sing about it and long for it. But what actually is it, and how would we know if it came?",
       },
       {
         t: "scripture",
@@ -3400,7 +3400,7 @@ export const POSTS: Post[] = [
       { t: "h2", text: "A simple definition" },
       {
         t: "p",
-        text: "<strong>Revival is a season when God renews the spiritual life of His people by His Spirit.</strong> Believers who had grown cold are brought back to life: convicted of sin, filled with fresh love for Jesus, hungry for His Word and burdened to pray. And very often that renewal overflows, so that many outside the Church come to faith too — what is sometimes called an awakening.",
+        text: "<strong>Revival is a season when God renews the spiritual life of His people by His Spirit.</strong> Believers who had grown cold are brought back to life: convicted of sin, filled with fresh love for Jesus, hungry for His Word and burdened to pray. And very often that renewal overflows, so that many outside the Church come to faith too: what is sometimes called an awakening.",
       },
       {
         t: "p",
@@ -3442,7 +3442,7 @@ export const POSTS: Post[] = [
       {
         t: "steps",
         items: [
-          { title: "The First Great Awakening (1730s–1740s)", text: "Across Britain and the American colonies, through preachers such as Jonathan Edwards, George Whitefield and John Wesley — often in open fields." },
+          { title: "The First Great Awakening (1730s–1740s)", text: "Across Britain and the American colonies, through preachers such as Jonathan Edwards, George Whitefield and John Wesley, often in open fields." },
           { title: "The Welsh Revival (1904–1905)", text: "Associated with Evan Roberts, marked by fervent prayer meetings and widespread repentance across Wales." },
           { title: "Azusa Street (1906)", text: "In Los Angeles, under the leadership of William J. Seymour, with a deep impact on the worldwide Pentecostal movement." },
           { title: "The Hebrides Revival (1949–1952)", text: "In Scotland's Outer Hebrides, associated with Duncan Campbell and years of persistent prayer beforehand." },
@@ -3471,7 +3471,7 @@ export const POSTS: Post[] = [
         t: "steps",
         items: [
           { title: "Start with yourself", text: "Ask God to search your own heart first (Psalm 139:23–24). Revival in a city usually begins with repentance in the Church." },
-          { title: "Pray for your city by name", text: "Use Scripture when your words run out — see how to pray for your city." },
+          { title: "Pray for your city by name", text: "Use Scripture when your words run out. See how to pray for your city." },
           { title: "Pray with other churches", text: "Unity in prayer is one of the most consistent threads in revival history." },
           { title: "Keep going", text: "Many revivals were preceded by years of faithful, unspectacular prayer. Don't stop when the novelty wears off." },
           { title: "Share the Gospel now", text: "Don't wait for revival to start evangelism. Faithful witness is part of preparing the ground." },
@@ -3500,7 +3500,7 @@ export const POSTS: Post[] = [
     title: "Gospel Tracts: Do They Still Work? How To Use Them Well",
     description:
       "An honest, practical guide to Gospel tracts today: when they help and when they don't, how to choose a good one, how to hand them out graciously, digital tracts and QR codes, and the mistakes to avoid.",
-    tldr: "Gospel tracts still help when they're used well: as a follow-up to a real conversation, or something a person can read later when they're ready. Choose one that explains the Gospel clearly and honestly and gives a next step. Hand it out with a smile and a few words, respect local rules and property, never trick people, and consider a digital version — a link or QR code to a clear Gospel page.",
+    tldr: "Gospel tracts still help when they're used well: as a follow-up to a real conversation, or something a person can read later when they're ready. Choose one that explains the Gospel clearly and honestly and gives a next step. Hand it out with a smile and a few words, respect local rules and property, never trick people, and consider a digital version: a link or QR code to a clear Gospel page.",
     date: "2026-10-18",
     category: "Evangelism",
     eyebrow: "Tools for the harvest",
@@ -3516,7 +3516,7 @@ export const POSTS: Post[] = [
     faq: [
       {
         q: "What is a Gospel tract?",
-        a: "A Gospel tract is a short printed leaflet or card that explains the good news of Jesus — who He is, why we need Him, what He did and how to respond — so someone can read it in a few minutes, often with a next step such as a website or a local church to contact.",
+        a: "A Gospel tract is a short printed leaflet or card that explains the good news of Jesus (who He is, why we need Him, what He did and how to respond) so someone can read it in a few minutes, often with a next step such as a website or a local church to contact.",
       },
       {
         q: "Do Gospel tracts still work?",
@@ -3534,7 +3534,7 @@ export const POSTS: Post[] = [
     body: [
       {
         t: "p",
-        text: "For generations, Christians have handed out small printed explanations of the Gospel. Some people roll their eyes at them; others came to faith through one they kept in a coat pocket for years. So do tracts still work? The honest answer: they can — if they're used well.",
+        text: "For generations, Christians have handed out small printed explanations of the Gospel. Some people roll their eyes at them; others came to faith through one they kept in a coat pocket for years. So do tracts still work? The honest answer: they can, if they're used well.",
       },
       {
         t: "scripture",
@@ -3560,10 +3560,10 @@ export const POSTS: Post[] = [
       {
         t: "steps",
         items: [
-          { title: "A clear Gospel", text: "Who Jesus is, why we need Him, His death and resurrection, and how to respond — without jargon." },
+          { title: "A clear Gospel", text: "Who Jesus is, why we need Him, His death and resurrection, and how to respond, without jargon." },
           { title: "Honest and kind in tone", text: "Truthful about sin and judgement, but unmistakably good news. Nothing that mocks or shames." },
           { title: "Readable", text: "Short, plain language, a clean design, and large enough type to read easily." },
-          { title: "A next step", text: "A website, a local church or a real person to contact — so a reader who's stirred knows where to go." },
+          { title: "A next step", text: "A website, a local church or a real person to contact, so a reader who's stirred knows where to go." },
         ],
       },
 
@@ -3574,7 +3574,7 @@ export const POSTS: Post[] = [
           "Smile, make eye contact and say a few words: \"Can I give you this? It's about why Jesus matters to me.\"",
           "Accept a no warmly, and never chase anyone",
           "Offer to talk or pray if someone seems open",
-          "Respect local rules about leafleting and private property — ask permission where needed",
+          "Respect local rules about leafleting and private property. Ask permission where needed",
           "Never leave tracts as litter, on windscreens or in places they'll blow away",
           "Never disguise a tract as something else, like fake money or a fake notice. The Gospel never needs a trick.",
         ],
@@ -3598,13 +3598,13 @@ export const POSTS: Post[] = [
       { t: "h2", text: "Tracts at festivals and outreach" },
       {
         t: "p",
-        text: "At a festival or street outreach, a tract or card is most useful as a take-home after a conversation, prayer or response. Pair it with your <a href=\"/resources/response-team\">response team</a>, and make sure every card points to a real next step — a local church, a follow-up contact, or a page like Know Jesus. Then <a href=\"/blog/how-to-follow-up-with-a-new-believer\">follow up</a> with anyone who leaves their details.",
+        text: "At a festival or street outreach, a tract or card is most useful as a take-home after a conversation, prayer or response. Pair it with your <a href=\"/resources/response-team\">response team</a>, and make sure every card points to a real next step: a local church, a follow-up contact, or a page like Know Jesus. Then <a href=\"/blog/how-to-follow-up-with-a-new-believer\">follow up</a> with anyone who leaves their details.",
       },
 
       { t: "h2", text: "Better together with a conversation" },
       {
         t: "p",
-        text: "The best tract is still a person. Learn to <a href=\"/blog/how-to-share-your-testimony\">share your story in three minutes</a> and <a href=\"/blog/how-to-lead-someone-to-christ\">lead someone to Christ</a> when they're ready — and let the printed or digital tract be what they take home.",
+        text: "The best tract is still a person. Learn to <a href=\"/blog/how-to-share-your-testimony\">share your story in three minutes</a> and <a href=\"/blog/how-to-lead-someone-to-christ\">lead someone to Christ</a> when they're ready, and let the printed or digital tract be what they take home.",
       },
       {
         t: "callout",
@@ -3617,10 +3617,10 @@ export const POSTS: Post[] = [
   },
   {
     slug: "what-is-discipleship",
-    title: "What Is Discipleship? How To Follow Jesus — And Help Others Follow Him",
+    title: "What Is Discipleship? How To Follow Jesus, And Help Others Follow Him",
     description:
-      "What discipleship means, how Jesus made disciples, what following Him involves day to day, and a simple, practical way to disciple a new believer — so a decision becomes a lifelong walk with Jesus.",
-    tldr: "Discipleship is following Jesus day by day and helping others do the same: learning His teaching, obeying it, praying, and growing in a church family. A disciple is literally a learner or apprentice. Jesus made disciples by calling people to be with Him and then sending them out — and He told His followers to make disciples who make disciples. You can start by meeting regularly with one new believer to read the Bible, pray and practise obeying it.",
+      "What discipleship means, how Jesus made disciples, what following Him involves day to day, and a simple, practical way to disciple a new believer, so a decision becomes a lifelong walk with Jesus.",
+    tldr: "Discipleship is following Jesus day by day and helping others do the same: learning His teaching, obeying it, praying, and growing in a church family. A disciple is literally a learner or apprentice. Jesus made disciples by calling people to be with Him and then sending them out, and He told His followers to make disciples who make disciples. You can start by meeting regularly with one new believer to read the Bible, pray and practise obeying it.",
     date: "2026-10-20",
     category: "Discipleship",
     eyebrow: "The basics",
@@ -3636,7 +3636,7 @@ export const POSTS: Post[] = [
     faq: [
       {
         q: "What is discipleship?",
-        a: "Discipleship is following Jesus day by day and helping others do the same: learning His teaching, obeying it, praying, and growing in a church family. The word disciple means a learner or apprentice — someone who learns by being with their teacher and doing what they do.",
+        a: "Discipleship is following Jesus day by day and helping others do the same: learning His teaching, obeying it, praying, and growing in a church family. The word disciple means a learner or apprentice: someone who learns by being with their teacher and doing what they do.",
       },
       {
         q: "What is the difference between evangelism and discipleship?",
@@ -3644,7 +3644,7 @@ export const POSTS: Post[] = [
       },
       {
         q: "How do you disciple a new believer?",
-        a: "Meet regularly — weekly if you can. Read a book of the Bible together, starting with the Gospel of John; pray together; ask what they are learning and what they will obey this week; help them into a church family; and invite them to share their own story with someone else.",
+        a: "Meet regularly, weekly if you can. Read a book of the Bible together, starting with the Gospel of John; pray together; ask what they are learning and what they will obey this week; help them into a church family; and invite them to share their own story with someone else.",
       },
       {
         q: "Do you need to be a mature Christian to disciple someone?",
@@ -3654,7 +3654,7 @@ export const POSTS: Post[] = [
     body: [
       {
         t: "p",
-        text: "Jesus didn't tell His followers to make converts. He told them to make disciples. That one word changes everything about how we think of the Christian life — and about what happens after someone says yes to Jesus.",
+        text: "Jesus didn't tell His followers to make converts. He told them to make disciples. That one word changes everything about how we think of the Christian life, and about what happens after someone says yes to Jesus.",
       },
       {
         t: "scripture",
@@ -3665,7 +3665,7 @@ export const POSTS: Post[] = [
       { t: "h2", text: "What the word means" },
       {
         t: "p",
-        text: "In the New Testament, a disciple (<em>mathētēs</em>) is a learner — closer to an apprentice than a student. An apprentice doesn't just collect information. They spend time with their master, watch how they work, and learn by doing. <strong>Discipleship is following Jesus day by day, and helping others do the same.</strong>",
+        text: "In the New Testament, a disciple (<em>mathētēs</em>) is a learner, closer to an apprentice than a student. An apprentice doesn't just collect information. They spend time with their master, watch how they work, and learn by doing. <strong>Discipleship is following Jesus day by day, and helping others do the same.</strong>",
       },
       {
         t: "p",
@@ -3680,7 +3680,7 @@ export const POSTS: Post[] = [
       },
       {
         t: "p",
-        text: "Two movements, in that order: <strong>with Him</strong>, then <strong>sent</strong>. Jesus invited people into His life — meals, journeys, hard conversations — before He sent them out to do what they'd seen Him do. He spent His public ministry pouring Himself into a small group, and they turned the world upside down.",
+        text: "Two movements, in that order: <strong>with Him</strong>, then <strong>sent</strong>. Jesus invited people into His life (meals, journeys, hard conversations) before He sent them out to do what they'd seen Him do. He spent His public ministry pouring Himself into a small group, and they turned the world upside down.",
       },
 
       { t: "h2", text: "What following Jesus involves" },
@@ -3690,7 +3690,7 @@ export const POSTS: Post[] = [
           { title: "Abiding in Jesus", text: "A real relationship with Him, not just religious activity (John 15:5)." },
           { title: "His Word", text: "Reading Scripture regularly, and letting it shape what you believe and do." },
           { title: "Prayer", text: "Talking with God honestly, every day." },
-          { title: "Obedience", text: "Doing what Jesus says — in small things as much as big ones." },
+          { title: "Obedience", text: "Doing what Jesus says, in small things as much as big ones." },
           { title: "Church family", text: "Following Jesus alongside others who encourage, correct and carry one another." },
           { title: "Mission", text: "Sharing the good news and loving people, wherever He has placed you." },
         ],
@@ -3719,7 +3719,7 @@ export const POSTS: Post[] = [
           "<strong>Meet regularly.</strong> Weekly if you can, even for half an hour.",
           "<strong>Read the Bible together.</strong> Start with the Gospel of John, a chapter at a time.",
           "<strong>Ask three questions.</strong> What does this show us about God? What does it show us about people? What will we obey this week?",
-          "<strong>Pray together</strong> — for each other, and for people you both know who don't follow Jesus yet.",
+          "<strong>Pray together</strong>: for each other, and for people you both know who don't follow Jesus yet.",
           "<strong>Help them into a church family.</strong> Go with them the first few times.",
           "<strong>Talk about baptism</strong> as a step of obedience. See <a href=\"/glossary#baptism\">what baptism is</a>.",
           "<strong>Invite them to share their story</strong> with someone else. New believers are often the most natural evangelists.",
@@ -3727,18 +3727,18 @@ export const POSTS: Post[] = [
       },
       {
         t: "p",
-        text: "The first days matter most — read <a href=\"/blog/how-to-follow-up-with-a-new-believer\">the first 48 hours with a new believer</a> for what to do right away.",
+        text: "The first days matter most. Read <a href=\"/blog/how-to-follow-up-with-a-new-believer\">the first 48 hours with a new believer</a> for what to do right away.",
       },
 
       { t: "h2", text: "Common mistakes" },
       {
         t: "list",
         items: [
-          "Information without obedience — knowing more but changing nothing",
+          "Information without obedience: knowing more but changing nothing",
           "A programme without a relationship",
           "Doing it alone, instead of within a church family",
           "Waiting until you feel qualified before helping anyone",
-          "Forgetting mission — discipleship that never looks outward",
+          "Forgetting mission: discipleship that never looks outward",
         ],
       },
       {
@@ -3759,7 +3759,7 @@ export const POSTS: Post[] = [
     title: "How To Pray For Someone In Person (Without Making It Weird)",
     description:
       "A simple, respectful guide to offering prayer and praying with someone face to face: how to ask, how to listen, what to say, praying for healing with care, respecting boundaries, and following up.",
-    tldr: "Ask simply — \"Can I pray for you right now?\" — and accept a no warmly. Listen to what they want prayer for, then pray briefly and specifically in plain words, in Jesus' name. Ask before any touch, keep it to a shoulder or hand, and never promise outcomes or pressure anyone. Afterwards, ask how they are and, where it's natural, follow up later.",
+    tldr: "Ask simply, \"Can I pray for you right now?\", and accept a no warmly. Listen to what they want prayer for, then pray briefly and specifically in plain words, in Jesus' name. Ask before any touch, keep it to a shoulder or hand, and never promise outcomes or pressure anyone. Afterwards, ask how they are and, where it's natural, follow up later.",
     date: "2026-10-20",
     category: "Prayer",
     eyebrow: "Prayer",
@@ -3783,11 +3783,11 @@ export const POSTS: Post[] = [
       },
       {
         q: "Should you touch someone when you pray for them?",
-        a: "Only if you ask first and they say yes, and then keep it appropriate — a hand on the shoulder or holding a hand. Many people are more comfortable without any touch, and that is completely fine.",
+        a: "Only if you ask first and they say yes, and then keep it appropriate: a hand on the shoulder or holding a hand. Many people are more comfortable without any touch, and that is completely fine.",
       },
       {
         q: "How do you pray for someone's healing?",
-        a: "Ask what they would like prayer for, pray in faith and in Jesus' name, and afterwards gently ask how they are. Never promise an outcome, never pressure anyone to say they feel better, and never suggest stopping medication or medical care — encourage them to have any healing confirmed by their doctor.",
+        a: "Ask what they would like prayer for, pray in faith and in Jesus' name, and afterwards gently ask how they are. Never promise an outcome, never pressure anyone to say they feel better, and never suggest stopping medication or medical care. Encourage them to have any healing confirmed by their doctor.",
       },
     ],
     body: [
@@ -3804,7 +3804,7 @@ export const POSTS: Post[] = [
       { t: "h2", text: "1. Ask simply" },
       {
         t: "p",
-        text: "When someone mentions a hard week, a sick parent or a big decision, ask: <strong>\"Can I pray for you about that — right now?\"</strong> Asking to do it now, rather than promising to later, is often what makes it meaningful. If they say no, smile, say that's fine, and keep being kind.",
+        text: "When someone mentions a hard week, a sick parent or a big decision, ask: <strong>\"Can I pray for you about that, right now?\"</strong> Asking to do it now, rather than promising to later, is often what makes it meaningful. If they say no, smile, say that's fine, and keep being kind.",
       },
 
       { t: "h2", text: "2. Listen first" },
@@ -3817,11 +3817,11 @@ export const POSTS: Post[] = [
       {
         t: "list",
         items: [
-          "Keep it short — thirty seconds to a minute is plenty",
+          "Keep it short: thirty seconds to a minute is plenty",
           "Use their name and pray for exactly what they asked",
           "Use ordinary words, not church language",
-          "Pray in Jesus' name — it's His name, not your eloquence, that matters",
-          "Eyes open or closed — whichever helps them feel comfortable",
+          "Pray in Jesus' name: it's His name, not your eloquence, that matters",
+          "Eyes open or closed, whichever helps them feel comfortable",
         ],
       },
       {
@@ -3839,7 +3839,7 @@ export const POSTS: Post[] = [
       {
         t: "list",
         items: [
-          "Ask before any touch, and keep it to a shoulder or hand — or none at all",
+          "Ask before any touch, and keep it to a shoulder or hand, or none at all",
           "Respect people's beliefs; you're offering care, not winning an argument",
           "Where you can, men pray with men and women with women, especially in private settings",
           "Never take a child aside to pray; pray with a parent present",
@@ -3849,7 +3849,7 @@ export const POSTS: Post[] = [
       { t: "h2", text: "5. Praying for healing, with care" },
       {
         t: "p",
-        text: "God still heals, and Jesus healed out of compassion. Pray with faith — and with wisdom. Never promise an outcome God hasn't promised, never pressure someone to say they feel better, and never suggest they stop medication or medical care. Encourage them to have any healing confirmed by their doctor. If someone is in crisis or at risk, help them get immediate professional help.",
+        text: "God still heals, and Jesus healed out of compassion. Pray with faith, and with wisdom. Never promise an outcome God hasn't promised, never pressure someone to say they feel better, and never suggest they stop medication or medical care. Encourage them to have any healing confirmed by their doctor. If someone is in crisis or at risk, help them get immediate professional help.",
       },
       {
         t: "scripture",
@@ -3860,22 +3860,22 @@ export const POSTS: Post[] = [
       { t: "h2", text: "6. After you pray" },
       {
         t: "p",
-        text: "Ask how they are. Sometimes people are moved; sometimes they're simply grateful. If it's natural, ask if you can check in later, and do. A follow-up message — \"How did Friday go?\" — often opens the door to a deeper conversation about Jesus.",
+        text: "Ask how they are. Sometimes people are moved; sometimes they're simply grateful. If it's natural, ask if you can check in later, and do. A follow-up message (\"How did Friday go?\") often opens the door to a deeper conversation about Jesus.",
       },
       {
         t: "p",
-        text: "If they ask why you pray, tell them honestly — <a href=\"/blog/how-to-share-your-testimony\">your story in three minutes</a> is perfect for that moment. Daniel and Katie Ziedins have written more on this too: <a href=\"https://www.kd-ziedins.com/blog/how-to-pray-for-someone\">How to Pray for Someone</a> on KD-Ziedins.com.",
+        text: "If they ask why you pray, tell them honestly. <a href=\"/blog/how-to-share-your-testimony\">your story in three minutes</a> is perfect for that moment. Daniel and Katie Ziedins have written more on this too: <a href=\"https://www.kd-ziedins.com/blog/how-to-pray-for-someone\">How to Pray for Someone</a> on KD-Ziedins.com.",
       },
 
       { t: "h2", text: "Make it a habit" },
       {
         t: "p",
-        text: "The more you offer, the more natural it becomes. Try offering to pray for one person this week — a friend, a coworker, a neighbour. Then try it on a <a href=\"/resources/prayer-walk\">prayer walk</a>, or with a team at an outreach. You'll be surprised how many people say yes.",
+        text: "The more you offer, the more natural it becomes. Try offering to pray for one person this week: a friend, a coworker, a neighbour. Then try it on a <a href=\"/resources/prayer-walk\">prayer walk</a>, or with a team at an outreach. You'll be surprised how many people say yes.",
       },
       {
         t: "callout",
         title: "Serving on a prayer team?",
-        text: "The printable response team card covers listening, praying with people, healing prayer with care and safeguarding — on two pages.",
+        text: "The printable response team card covers listening, praying with people, healing prayer with care and safeguarding, on two pages.",
         href: "/resources/response-team",
         cta: "Get the card",
       },
@@ -3886,7 +3886,7 @@ export const POSTS: Post[] = [
     title: "Street Evangelism: A Beginner's Guide To Sharing Jesus In Public",
     description:
       "A practical, biblical beginner's guide to street evangelism: how to prepare, where to go, conversation starters that actually work, sharing the Gospel simply, staying safe and respectful, handling rejection, and following up.",
-    tldr: "Street evangelism means starting conversations about Jesus with people in public places. Go in pairs, pray first, and choose a busy but relaxed spot. Open with a friendly question or an offer to pray, listen more than you talk, share the Gospel simply and your own story, and invite — never pressure — a response. Accept no graciously, stay safe and respectful, and make it a weekly rhythm with a team.",
+    tldr: "Street evangelism means starting conversations about Jesus with people in public places. Go in pairs, pray first, and choose a busy but relaxed spot. Open with a friendly question or an offer to pray, listen more than you talk, share the Gospel simply and your own story, and invite (never pressure) a response. Accept no graciously, stay safe and respectful, and make it a weekly rhythm with a team.",
     date: "2026-10-21",
     category: "Evangelism",
     eyebrow: "Getting started",
@@ -3902,7 +3902,7 @@ export const POSTS: Post[] = [
     faq: [
       {
         q: "What is street evangelism?",
-        a: "Street evangelism is starting conversations about Jesus with people in public places — parks, streets, markets, transit stops — usually as a small team. It ranges from offering to pray for people to sharing your story and the Gospel with someone who wants to talk.",
+        a: "Street evangelism is starting conversations about Jesus with people in public places (parks, streets, markets, transit stops), usually as a small team. It ranges from offering to pray for people to sharing your story and the Gospel with someone who wants to talk.",
       },
       {
         q: "How do you start a conversation about Jesus with a stranger?",
@@ -3920,7 +3920,7 @@ export const POSTS: Post[] = [
     body: [
       {
         t: "p",
-        text: "The idea of walking up to a stranger to talk about Jesus terrifies most Christians. It terrified most of the people who now do it every week. Street evangelism isn't for a special kind of person — it's a skill, and like any skill it gets easier with practice, a good team and a few simple tools.",
+        text: "The idea of walking up to a stranger to talk about Jesus terrifies most Christians. It terrified most of the people who now do it every week. Street evangelism isn't for a special kind of person. It's a skill, and like any skill it gets easier with practice, a good team and a few simple tools.",
       },
       {
         t: "scripture",
@@ -3929,7 +3929,7 @@ export const POSTS: Post[] = [
       },
       {
         t: "p",
-        text: "This is how many movements start. Love on Hamilton began in 2014 with weekly street evangelism and care for Hamilton's homeless community — and it grew into 20+ weekly outreach teams and <a href=\"/blog/what-actually-happens-at-a-jesus-festival\">a city-wide festival</a>.",
+        text: "This is how many movements start. Love on Hamilton began in 2014 with weekly street evangelism and care for Hamilton's homeless community, and it grew into 20+ weekly outreach teams and <a href=\"/blog/what-actually-happens-at-a-jesus-festival\">a city-wide festival</a>.",
       },
 
       { t: "h2", text: "Before you go" },
@@ -3938,7 +3938,7 @@ export const POSTS: Post[] = [
         items: [
           "<strong>Pray first.</strong> For courage, for the people you'll meet, and for open hearts.",
           "<strong>Never go alone.</strong> Pairs at minimum; a small team is better.",
-          "<strong>Pick a place and time.</strong> Somewhere busy but relaxed — a park, a plaza, outside a café — where people aren't rushing.",
+          "<strong>Pick a place and time.</strong> Somewhere busy but relaxed (a park, a plaza, outside a café) where people aren't rushing.",
           "<strong>Bring something to give.</strong> Water, coffee or snacks open doors; a card or <a href=\"/blog/gospel-tracts-do-they-still-work\">Gospel tract</a> with a link gives people a next step.",
           "<strong>Know your story.</strong> Practise <a href=\"/blog/how-to-share-your-testimony\">your testimony in three minutes</a> before you go.",
         ],
@@ -3948,10 +3948,10 @@ export const POSTS: Post[] = [
       {
         t: "steps",
         items: [
-          { title: "\"Can I pray for you about anything?\"", text: "The simplest opener there is, and many people say yes — including people who never go to church." },
+          { title: "\"Can I pray for you about anything?\"", text: "The simplest opener there is, and many people say yes, including people who never go to church." },
           { title: "\"If you could ask God one question, what would it be?\"", text: "Honest, open, and it lets them lead." },
           { title: "\"What do you think happens after we die?\"", text: "A question nearly everyone has thought about, and few get asked." },
-          { title: "\"We're out here giving away free coffee — want one?\"", text: "Practical kindness starts conversations without any agenda." },
+          { title: "\"We're out here giving away free coffee. Want one?\"", text: "Practical kindness starts conversations without any agenda." },
           { title: "\"How's your day going, honestly?\"", text: "Then genuinely listen. Many conversations start with someone simply being heard." },
         ],
       },
@@ -3978,7 +3978,7 @@ export const POSTS: Post[] = [
           "Stay in pairs and in public, well-lit places; agree a check-in plan",
           "Never go into someone's home or car, and never take a child aside",
           "Don't block paths, doorways or businesses; follow local rules and reasonable requests",
-          "Accept no the first time, warmly — never chase or argue",
+          "Accept no the first time, warmly. Never chase or argue",
           "If anyone becomes aggressive, politely end the conversation and leave",
         ],
       },
@@ -3997,13 +3997,13 @@ export const POSTS: Post[] = [
       { t: "h2", text: "Follow up" },
       {
         t: "p",
-        text: "If someone wants to keep talking or responds to Jesus, ask — with their consent — for a way to stay in touch, and connect them to a local church within days. See <a href=\"/blog/how-to-follow-up-with-a-new-believer\">the first 48 hours with a new believer</a>.",
+        text: "If someone wants to keep talking or responds to Jesus, ask, with their consent, for a way to stay in touch, and connect them to a local church within days. See <a href=\"/blog/how-to-follow-up-with-a-new-believer\">the first 48 hours with a new believer</a>.",
       },
 
       { t: "h2", text: "Make it a weekly rhythm" },
       {
         t: "p",
-        text: "One outing is an adventure. A weekly rhythm with the same team, in the same place, at the same time, becomes a presence a neighbourhood recognises — and it's how most lasting fruit grows. Join or <a href=\"https://www.loveontheworld.com/start-a-group\">start a Love on The World outreach group</a> in your city.",
+        text: "One outing is an adventure. A weekly rhythm with the same team, in the same place, at the same time, becomes a presence a neighbourhood recognises, and it's how most lasting fruit grows. Join or <a href=\"https://www.loveontheworld.com/start-a-group\">start a Love on The World outreach group</a> in your city.",
       },
       {
         t: "callout",
@@ -4019,7 +4019,7 @@ export const POSTS: Post[] = [
     title: "How To Run An Evangelism Training Night At Your Church",
     description:
       "Most Christians want to share their faith but don't know how. A practical plan for a single evening that equips your church: the agenda, practising the Gospel and testimonies in pairs, praying for people, going out together, and keeping the momentum.",
-    tldr: "Plan one evening of about two to three hours: worship and pray, show from Scripture why every believer is sent, teach the Gospel in four simple truths, then practise — telling testimonies and explaining the Gospel in pairs, and praying for one another. If you can, go out together for 30–60 minutes and come back to debrief. Give everyone simple resources and a next step, and make it the start of a regular rhythm.",
+    tldr: "Plan one evening of about two to three hours: worship and pray, show from Scripture why every believer is sent, teach the Gospel in four simple truths, then practise: telling testimonies and explaining the Gospel in pairs, and praying for one another. If you can, go out together for 30–60 minutes and come back to debrief. Give everyone simple resources and a next step, and make it the start of a regular rhythm.",
     date: "2026-10-21",
     category: "The Church",
     eyebrow: "For pastors and leaders",
@@ -4043,7 +4043,7 @@ export const POSTS: Post[] = [
       },
       {
         q: "How long should evangelism training be?",
-        a: "A single evening of two to three hours is enough to equip people to start, especially if it includes practice and a short time of going out together. Then keep momentum with a regular rhythm — a monthly outreach or a weekly team — rather than another long training event.",
+        a: "A single evening of two to three hours is enough to equip people to start, especially if it includes practice and a short time of going out together. Then keep momentum with a regular rhythm (a monthly outreach or a weekly team) rather than another long training event.",
       },
       {
         q: "Can someone help train our church in evangelism?",
@@ -4070,10 +4070,10 @@ export const POSTS: Post[] = [
         t: "list",
         items: [
           "Pray, and ask God for the people who should come",
-          "Invite personally — a pastor's direct ask fills a room far better than a notice",
+          "Invite personally: a pastor's direct ask fills a room far better than a notice",
           "Plan for pairs: people learn best practising with one other person",
           "Decide whether you'll go out together at the end, and choose a nearby place",
-          "Print simple resources — a Gospel outline, a testimony worksheet, a prayer card",
+          "Print simple resources: a Gospel outline, a testimony worksheet, a prayer card",
         ],
       },
 
@@ -4082,9 +4082,9 @@ export const POSTS: Post[] = [
         t: "steps",
         items: [
           { title: "Worship and pray (15 minutes)", text: "Start where every mission starts: with Jesus. Pray for your city and the people you'll meet." },
-          { title: "Why we're sent (15 minutes)", text: "Show from Scripture that every believer is called — Matthew 28:19–20, Romans 10:14–15, 1 Peter 3:15. Keep it short and warm, not guilt-driven." },
+          { title: "Why we're sent (15 minutes)", text: "Show from Scripture that every believer is called: Matthew 28:19–20, Romans 10:14–15, 1 Peter 3:15. Keep it short and warm, not guilt-driven." },
           { title: "The Gospel in four truths (20 minutes)", text: "God loves us; sin separates us; Jesus died and rose to bring us back; we respond by turning from sin and trusting Him as Lord. Have everyone say it back." },
-          { title: "Testimony practice in pairs (25 minutes)", text: "Before, encounter, after — three minutes each, then swap. Give gentle feedback: shorter, plainer, more honest." },
+          { title: "Testimony practice in pairs (25 minutes)", text: "Before, encounter, after: three minutes each, then swap. Give gentle feedback: shorter, plainer, more honest." },
           { title: "Praying for people (15 minutes)", text: "Practise offering prayer and praying briefly and specifically for each other." },
           { title: "Go out together (30–60 minutes, optional)", text: "In pairs, nearby: offer to pray for people, start a few conversations. Learning by doing is where confidence grows." },
           { title: "Debrief (20 minutes)", text: "What happened? What did you learn? Celebrate every step of courage, whatever the result." },
@@ -4106,12 +4106,12 @@ export const POSTS: Post[] = [
       {
         t: "list",
         items: [
-          "<a href=\"/blog/what-is-evangelism\">What is evangelism?</a> — the basics, plainly",
+          "<a href=\"/blog/what-is-evangelism\">What is evangelism?</a>: the basics, plainly",
           "<a href=\"/blog/how-to-share-your-testimony\">How to share your testimony in three minutes</a>",
           "<a href=\"/blog/how-to-lead-someone-to-christ\">How to lead someone to Christ</a>",
           "<a href=\"/blog/how-to-pray-for-someone-in-person\">How to pray for someone in person</a>",
           "<a href=\"/blog/street-evangelism-beginners-guide\">Street evangelism: a beginner's guide</a>",
-          "<a href=\"https://OikosMap.com\">OikosMap</a> — to write down and pray for the people they already know",
+          "<a href=\"https://OikosMap.com\">OikosMap</a>: to write down and pray for the people they already know",
         ],
       },
 
@@ -4122,7 +4122,7 @@ export const POSTS: Post[] = [
       },
       {
         t: "p",
-        text: "If you'd like help, Daniel and Katie Ziedins train churches to make evangelism practical, biblical and repeatable — <a href=\"https://www.kd-ziedins.com/evangelism-training\">invite them through KD-Ziedins.com</a>.",
+        text: "If you'd like help, Daniel and Katie Ziedins train churches to make evangelism practical, biblical and repeatable. <a href=\"https://www.kd-ziedins.com/evangelism-training\">invite them through KD-Ziedins.com</a>.",
       },
       {
         t: "callout",
@@ -4135,10 +4135,10 @@ export const POSTS: Post[] = [
   },
   {
     slug: "i-just-became-a-christian-what-now",
-    title: "I Just Became A Christian — What Now? Your First 30 Days With Jesus",
+    title: "I Just Became A Christian: What Now? Your First 30 Days With Jesus",
     description:
       "Just gave your life to Jesus? Welcome. A warm, simple guide to your first 30 days: what just happened, assurance when doubts come, reading the Bible, praying, finding a church, baptism, telling someone, and what to do when you mess up.",
-    tldr: "Welcome to the family of God. When you trust Jesus, you are forgiven, made new and given His Spirit — and that rests on His promise, not your feelings. In your first 30 days: read the Gospel of John a chapter a day, talk to God honestly every day, find a local church that loves Jesus and teaches the Bible, tell someone what happened, and ask about baptism. When you stumble, come straight back to Him.",
+    tldr: "Welcome to the family of God. When you trust Jesus, you are forgiven, made new and given His Spirit, and that rests on His promise, not your feelings. In your first 30 days: read the Gospel of John a chapter a day, talk to God honestly every day, find a local church that loves Jesus and teaches the Bible, tell someone what happened, and ask about baptism. When you stumble, come straight back to Him.",
     date: "2026-10-26",
     updated: "2026-11-17",
     category: "Discipleship",
@@ -4155,7 +4155,7 @@ export const POSTS: Post[] = [
     faq: [
       {
         q: "What should I do after becoming a Christian?",
-        a: "Start simple: read the Gospel of John a chapter a day, talk to God honestly every day, find a local church that loves Jesus and teaches the Bible, tell someone what happened, and ask a church about baptism. You don't need to change everything at once — follow Jesus one day at a time.",
+        a: "Start simple: read the Gospel of John a chapter a day, talk to God honestly every day, find a local church that loves Jesus and teaches the Bible, tell someone what happened, and ask a church about baptism. You don't need to change everything at once. Follow Jesus one day at a time.",
       },
       {
         q: "How do I know I'm really saved?",
@@ -4163,17 +4163,17 @@ export const POSTS: Post[] = [
       },
       {
         q: "Do I have to go to church as a new Christian?",
-        a: "Following Jesus was never meant to be done alone. A church family helps you grow, prays for you and walks with you when it's hard. Look for one that loves Jesus and teaches the Bible — and if you don't know where to start, ask the person who shared Jesus with you, or contact us.",
+        a: "Following Jesus was never meant to be done alone. A church family helps you grow, prays for you and walks with you when it's hard. Look for one that loves Jesus and teaches the Bible, and if you don't know where to start, ask the person who shared Jesus with you, or contact us.",
       },
       {
         q: "What if I sin after becoming a Christian?",
-        a: "You will — every Christian does. Sin doesn't undo what Jesus did. Come straight back to Him, be honest, and receive His forgiveness (1 John 1:9). Then keep going. Growing in Jesus is a lifelong journey, not an overnight change.",
+        a: "You will. Every Christian does. Sin doesn't undo what Jesus did. Come straight back to Him, be honest, and receive His forgiveness (1 John 1:9). Then keep going. Growing in Jesus is a lifelong journey, not an overnight change.",
       },
     ],
     body: [
       {
         t: "p",
-        text: "If you've just given your life to Jesus — welcome. Heaven celebrated, and so do we. Whether it happened at a festival, in a conversation with a friend or alone in your room, something real has begun. This guide is for your first 30 days.",
+        text: "If you've just given your life to Jesus, welcome. Heaven celebrated, and so do we. Whether it happened at a festival, in a conversation with a friend or alone in your room, something real has begun. This guide is for your first 30 days.",
       },
       {
         t: "scripture",
@@ -4184,7 +4184,7 @@ export const POSTS: Post[] = [
       { t: "h2", text: "What just happened" },
       {
         t: "p",
-        text: "When you turned from sin and put your trust in Jesus, God did more than you can feel right now. You were <strong>forgiven</strong> — every sin, past, present and future. You were <strong>made new</strong> — given a fresh start from the inside. You were <strong>adopted</strong> into God's family. And His Holy Spirit came to live in you, to help you follow Jesus.",
+        text: "When you turned from sin and put your trust in Jesus, God did more than you can feel right now. You were <strong>forgiven</strong>: every sin, past, present and future. You were <strong>made new</strong>, given a fresh start from the inside. You were <strong>adopted</strong> into God's family. And His Holy Spirit came to live in you, to help you follow Jesus.",
       },
       {
         t: "scripture",
@@ -4195,7 +4195,7 @@ export const POSTS: Post[] = [
       { t: "h2", text: "When doubts come" },
       {
         t: "p",
-        text: "It's very common to wake up a day or a week later and wonder whether it was real — especially if you didn't feel anything dramatic. Your salvation doesn't rest on your feelings. It rests on Jesus' promise:",
+        text: "It's very common to wake up a day or a week later and wonder whether it was real, especially if you didn't feel anything dramatic. Your salvation doesn't rest on your feelings. It rests on Jesus' promise:",
       },
       {
         t: "list",
@@ -4211,7 +4211,7 @@ export const POSTS: Post[] = [
         t: "steps",
         items: [
           { title: "Read the Gospel of John", text: "A chapter a day takes three weeks. It was written so that you would believe and have life in Jesus' name. Here's how to read the Bible for the first time." },
-          { title: "Talk to God every day", text: "Prayer is simply talking with God — honestly, in your own words. Thank Him, tell Him what's on your mind, and ask for help." },
+          { title: "Talk to God every day", text: "Prayer is simply talking with God: honestly, in your own words. Thank Him, tell Him what's on your mind, and ask for help." },
           { title: "Find a church family", text: "Look for a church that loves Jesus and teaches the Bible. Go this Sunday if you can, and keep going." },
           { title: "Tell someone", text: "Tell a friend, a family member or the person who shared Jesus with you. Faith grows when it's spoken." },
           { title: "Ask about baptism", text: "Jesus asked His followers to be baptized as a public declaration of new life. A local church will gladly help." },
@@ -4226,7 +4226,7 @@ export const POSTS: Post[] = [
       { t: "h2", text: "When you mess up" },
       {
         t: "p",
-        text: "You will. Every Christian does. Becoming a Christian doesn't make you perfect overnight; it makes you forgiven and gives you a new direction. When you sin, don't hide from God — run to Him. Be honest, receive His forgiveness, and keep going.",
+        text: "You will. Every Christian does. Becoming a Christian doesn't make you perfect overnight; it makes you forgiven and gives you a new direction. When you sin, don't hide from God. Run to Him. Be honest, receive His forgiveness, and keep going.",
       },
       {
         t: "scripture",
@@ -4234,10 +4234,10 @@ export const POSTS: Post[] = [
         ref: "1 John 1:9",
       },
 
-      { t: "h2", text: "What changes — and what takes time" },
+      { t: "h2", text: "What changes, and what takes time" },
       {
         t: "p",
-        text: "Some things may change quickly: a new peace, a new desire to pray, old habits losing their grip. Others take years. That's normal. Following Jesus is called a walk, not a sprint. Discipleship is learning, day by day, to trust and obey Him — read <a href=\"/blog/what-is-discipleship\">what discipleship is</a>.",
+        text: "Some things may change quickly: a new peace, a new desire to pray, old habits losing their grip. Others take years. That's normal. Following Jesus is called a walk, not a sprint. Discipleship is learning, day by day, to trust and obey Him. Read <a href=\"/blog/what-is-discipleship\">what discipleship is</a>.",
       },
       {
         t: "scripture",
@@ -4296,11 +4296,11 @@ export const POSTS: Post[] = [
       },
       {
         q: "How long should I read the Bible each day?",
-        a: "Start small — one chapter, or ten to fifteen minutes. Consistency matters far more than length. A short daily habit you keep will shape you more than a long session you only manage once a month.",
+        a: "Start small: one chapter, or ten to fifteen minutes. Consistency matters far more than length. A short daily habit you keep will shape you more than a long session you only manage once a month.",
       },
       {
         q: "What if I don't understand what I'm reading?",
-        a: "That's normal, even for people who've read it for years. Keep reading, note your questions, and ask a pastor or a Christian friend. Reading with others — in a small group or with one person — helps enormously. Ask God to help you understand before you start.",
+        a: "That's normal, even for people who've read it for years. Keep reading, note your questions, and ask a pastor or a Christian friend. Reading with others (in a small group or with one person) helps enormously. Ask God to help you understand before you start.",
       },
     ],
     body: [
@@ -4317,7 +4317,7 @@ export const POSTS: Post[] = [
       { t: "h2", text: "Don't start at page one" },
       {
         t: "p",
-        text: "The Bible isn't one book; it's a library of 66, written over many centuries, all pointing to Jesus. You don't read a library front to back. <strong>Start with the Gospel of John</strong> — the story of Jesus' life, death and resurrection, written for exactly this purpose.",
+        text: "The Bible isn't one book; it's a library of 66, written over many centuries, all pointing to Jesus. You don't read a library front to back. <strong>Start with the Gospel of John</strong>: the story of Jesus' life, death and resurrection, written for exactly this purpose.",
       },
       {
         t: "scripture",
@@ -4329,8 +4329,8 @@ export const POSTS: Post[] = [
       {
         t: "list",
         items: [
-          "<strong>The Old Testament</strong> — God's story with His people before Jesus: creation, the law, history, poetry like the Psalms, and the prophets",
-          "<strong>The New Testament</strong> — Jesus and the early Church: four Gospels about Jesus' life, Acts (the first Christians), letters to churches, and Revelation",
+          "<strong>The Old Testament</strong>: God's story with His people before Jesus: creation, the law, history, poetry like the Psalms, and the prophets",
+          "<strong>The New Testament</strong>: Jesus and the early Church: four Gospels about Jesus' life, Acts (the first Christians), letters to churches, and Revelation",
           "References like <em>John 3:16</em> mean the book of John, chapter 3, verse 16",
         ],
       },
@@ -4358,7 +4358,7 @@ export const POSTS: Post[] = [
         t: "list",
         items: [
           "<strong>Days 1–21:</strong> the Gospel of John, one chapter a day",
-          "<strong>Days 22–30:</strong> the first nine chapters of Acts — what happened next",
+          "<strong>Days 22–30:</strong> the first nine chapters of Acts: what happened next",
           "<strong>Alongside:</strong> one Psalm whenever you need words to pray",
           "<strong>Then:</strong> the Gospel of Mark, the rest of Acts, and a short letter like Philippians",
         ],
@@ -4382,12 +4382,12 @@ export const POSTS: Post[] = [
       { t: "h2", text: "Make it a habit" },
       {
         t: "p",
-        text: "Attach it to something you already do every day — your morning coffee, your commute, your lunch break. Short and daily beats long and occasional. If you miss a day, simply pick up where you left off. Bible reading is one of the main ways we grow as followers of Jesus — see <a href=\"/blog/what-is-discipleship\">what discipleship is</a> and <a href=\"/blog/i-just-became-a-christian-what-now\">your first 30 days as a Christian</a>.",
+        text: "Attach it to something you already do every day: your morning coffee, your commute, your lunch break. Short and daily beats long and occasional. If you miss a day, simply pick up where you left off. Bible reading is one of the main ways we grow as followers of Jesus. See <a href=\"/blog/what-is-discipleship\">what discipleship is</a> and <a href=\"/blog/i-just-became-a-christian-what-now\">your first 30 days as a Christian</a>.",
       },
       {
         t: "callout",
         title: "New to all of this?",
-        text: "Know Jesus explains the heart of the Bible's message simply — and answers the honest questions people ask.",
+        text: "Know Jesus explains the heart of the Bible's message simply, and answers the honest questions people ask.",
         href: "/know-jesus",
         cta: "Open Know Jesus",
       },
@@ -4405,7 +4405,7 @@ export const POSTS: Post[] = [
     title: "What Is The Kingdom Of God? Jesus' Central Message, Explained",
     description:
       "The Kingdom of God was the heart of everything Jesus preached. What it means, why it is 'already here' and 'not yet', how you enter it, what it looks like in ordinary life, and what it means to seek it first.",
-    tldr: "The Kingdom of God is God's reign — His rule as King, and the life, peace and justice that come wherever He reigns. It was the centre of Jesus' preaching. In Jesus it has already arrived, and it will come in fullness when He returns. You enter it by turning from sin and trusting Jesus, being born again. It grows quietly like a mustard seed, and Jesus calls His followers to seek it first.",
+    tldr: "The Kingdom of God is God's reign: His rule as King, and the life, peace and justice that come wherever He reigns. It was the centre of Jesus' preaching. In Jesus it has already arrived, and it will come in fullness when He returns. You enter it by turning from sin and trusting Jesus, being born again. It grows quietly like a mustard seed, and Jesus calls His followers to seek it first.",
     date: "2026-10-29",
     category: "Discipleship",
     eyebrow: "The basics",
@@ -4421,11 +4421,11 @@ export const POSTS: Post[] = [
     faq: [
       {
         q: "What is the Kingdom of God?",
-        a: "The Kingdom of God is God's reign — His rule as King, and the life, righteousness, peace and joy that come wherever He reigns. It was the central theme of Jesus' preaching: He announced that in Him, God's Kingdom had come near.",
+        a: "The Kingdom of God is God's reign: His rule as King, and the life, righteousness, peace and joy that come wherever He reigns. It was the central theme of Jesus' preaching: He announced that in Him, God's Kingdom had come near.",
       },
       {
         q: "Is the Kingdom of God now or in the future?",
-        a: "Both. Christians often describe it as 'already and not yet'. In Jesus the Kingdom has already arrived — seen in forgiveness, healing and changed lives — but it will come in fullness when He returns and makes all things new.",
+        a: "Both. Christians often describe it as 'already and not yet'. In Jesus the Kingdom has already arrived (seen in forgiveness, healing and changed lives), but it will come in fullness when He returns and makes all things new.",
       },
       {
         q: "How do you enter the Kingdom of God?",
@@ -4439,7 +4439,7 @@ export const POSTS: Post[] = [
     body: [
       {
         t: "p",
-        text: "If you read the Gospels and ask what Jesus talked about most, the answer isn't hard to find. Again and again — in sermons, parables and prayers — it is the Kingdom of God. It was His opening announcement, and it is still the heart of the good news.",
+        text: "If you read the Gospels and ask what Jesus talked about most, the answer isn't hard to find. Again and again, in sermons, parables and prayers, it is the Kingdom of God. It was His opening announcement, and it is still the heart of the good news.",
       },
       {
         t: "scripture",
@@ -4450,7 +4450,7 @@ export const POSTS: Post[] = [
       { t: "h2", text: "What the Kingdom of God is" },
       {
         t: "p",
-        text: "<strong>The Kingdom of God is God's reign</strong> — His rule as the rightful King, and the life that flows wherever He reigns. It isn't first a place on a map. It is wherever God's will is done: forgiveness instead of guilt, healing instead of brokenness, justice instead of oppression, peace instead of fear.",
+        text: "<strong>The Kingdom of God is God's reign</strong>: His rule as the rightful King, and the life that flows wherever He reigns. It isn't first a place on a map. It is wherever God's will is done: forgiveness instead of guilt, healing instead of brokenness, justice instead of oppression, peace instead of fear.",
       },
       {
         t: "scripture",
@@ -4476,7 +4476,7 @@ export const POSTS: Post[] = [
       { t: "h2", text: "How you enter it" },
       {
         t: "p",
-        text: "You don't enter the Kingdom by being good enough, religious enough or important enough. Jesus said you must be born again — made new by God. You enter by turning from sin and trusting Him as Lord, receiving it as a gift, like a child.",
+        text: "You don't enter the Kingdom by being good enough, religious enough or important enough. Jesus said you must be born again, made new by God. You enter by turning from sin and trusting Him as Lord, receiving it as a gift, like a child.",
       },
       {
         t: "scripture",
@@ -4491,7 +4491,7 @@ export const POSTS: Post[] = [
       { t: "h2", text: "How it grows" },
       {
         t: "p",
-        text: "Jesus described the Kingdom in surprisingly small pictures: a mustard seed that becomes a tree, a little yeast that works through a whole batch of dough, a hidden treasure worth everything. It often grows quietly — one life, one family, one street at a time — until its effect is unmistakable.",
+        text: "Jesus described the Kingdom in surprisingly small pictures: a mustard seed that becomes a tree, a little yeast that works through a whole batch of dough, a hidden treasure worth everything. It often grows quietly (one life, one family, one street at a time) until its effect is unmistakable.",
       },
       {
         t: "scripture",
@@ -4505,7 +4505,7 @@ export const POSTS: Post[] = [
         items: [
           "Forgiving someone who hurt you, because you've been forgiven",
           "Serving people no one else notices",
-          "Doing honest, excellent work as worship — see <a href=\"/blog/kingdom-work-outside-of-sunday\">Kingdom work outside of Sunday</a>",
+          "Doing honest, excellent work as worship. See <a href=\"/blog/kingdom-work-outside-of-sunday\">Kingdom work outside of Sunday</a>",
           "Sharing the good news of the King with the people around you",
           "Churches across a city lifting up one name together",
         ],
@@ -4523,7 +4523,7 @@ export const POSTS: Post[] = [
       },
       {
         t: "p",
-        text: "Seeking the Kingdom first means asking, in every part of life, \"What does Jesus as King want here?\" — and then doing it. It is the heartbeat of <a href=\"/blog/what-is-discipleship\">discipleship</a> and of <a href=\"/blog/what-is-evangelism\">evangelism</a>: following the King, and inviting others to know Him.",
+        text: "Seeking the Kingdom first means asking, in every part of life, \"What does Jesus as King want here?\", and then doing it. It is the heartbeat of <a href=\"/blog/what-is-discipleship\">discipleship</a> and of <a href=\"/blog/what-is-evangelism\">evangelism</a>: following the King, and inviting others to know Him.",
       },
       {
         t: "callout",
@@ -4539,7 +4539,7 @@ export const POSTS: Post[] = [
     title: "How To Share Your Faith On Social Media (Without Being Preachy)",
     description:
       "A practical, biblical guide to sharing Jesus online: what to post, telling your story, responding to comments and messages with grace, consent and safety, avoiding arguments, and pointing people to a next step.",
-    tldr: "Share your faith online the way you would in person: honestly, kindly and consistently. Post your own story and what God is doing, share Scripture that has helped you, and show practical love. Reply to comments with grace and take real questions to private messages. Get consent before posting other people's stories or photos, never argue for an audience, and always give curious people a next step — a conversation, a church, or a clear Gospel page.",
+    tldr: "Share your faith online the way you would in person: honestly, kindly and consistently. Post your own story and what God is doing, share Scripture that has helped you, and show practical love. Reply to comments with grace and take real questions to private messages. Get consent before posting other people's stories or photos, never argue for an audience, and always give curious people a next step: a conversation, a church, or a clear Gospel page.",
     date: "2026-10-29",
     category: "Evangelism",
     eyebrow: "Online",
@@ -4573,7 +4573,7 @@ export const POSTS: Post[] = [
     body: [
       {
         t: "p",
-        text: "Most of the people you know spend hours a day on their phones. Social media is one of the places your friends, family and coworkers actually are — which makes it part of your mission field. The question isn't whether to be a Christian online, but how.",
+        text: "Most of the people you know spend hours a day on their phones. Social media is one of the places your friends, family and coworkers actually are, which makes it part of your mission field. The question isn't whether to be a Christian online, but how.",
       },
       {
         t: "scripture",
@@ -4591,8 +4591,8 @@ export const POSTS: Post[] = [
       {
         t: "steps",
         items: [
-          { title: "A verse and why it matters", text: "Not just the verse — one honest sentence about why it spoke to you this week." },
-          { title: "What God is doing", text: "Answered prayers, changed lives, your church serving the city — with permission from anyone involved." },
+          { title: "A verse and why it matters", text: "Not just the verse: one honest sentence about why it spoke to you this week." },
+          { title: "What God is doing", text: "Answered prayers, changed lives, your church serving the city, with permission from anyone involved." },
           { title: "Honest questions", text: "Doubts you've wrestled with and what helped. Honesty invites conversation; perfection shuts it down." },
           { title: "Invitations", text: "To church, a worship night or an outreach. A personal invite in a post reaches people no flyer will." },
           { title: "Ordinary life, lived for Jesus", text: "Faith woven into normal posts says more than a feed full of slogans." },
@@ -4604,10 +4604,10 @@ export const POSTS: Post[] = [
         t: "list",
         items: [
           "Thank people for engaging, even when they disagree",
-          "Answer sincere questions kindly — or offer to talk by private message, where real conversations happen",
+          "Answer sincere questions kindly, or offer to talk by private message, where real conversations happen",
           "Never argue for an audience; nobody is won by being humiliated in public",
           "Ignore or remove abuse rather than feeding it",
-          "Offer to pray when someone shares something hard — and then actually do it",
+          "Offer to pray when someone shares something hard, and then actually do it",
         ],
       },
       {
@@ -4621,7 +4621,7 @@ export const POSTS: Post[] = [
         t: "list",
         items: [
           "Ask before posting anyone's photo, story or testimony",
-          "Never post children without a parent's permission — and avoid identifying details like school or location",
+          "Never post children without a parent's permission, and avoid identifying details like school or location",
           "Never share someone's prayer request publicly without asking",
           "Be careful with live locations at events and outreach",
           "Keep private conversations private",
@@ -4641,11 +4641,11 @@ export const POSTS: Post[] = [
       { t: "h2", text: "Always give a next step" },
       {
         t: "p",
-        text: "When someone is curious, make it easy to take one step: offer a conversation over coffee, invite them to church, or send them a clear explanation of the Gospel. Our <a href=\"/know-jesus\">Know Jesus page</a> was written for exactly that moment — the Gospel in four simple truths, honest answers to common doubts, and a prayer anyone can pray.",
+        text: "When someone is curious, make it easy to take one step: offer a conversation over coffee, invite them to church, or send them a clear explanation of the Gospel. Our <a href=\"/know-jesus\">Know Jesus page</a> was written for exactly that moment: the Gospel in four simple truths, honest answers to common doubts, and a prayer anyone can pray.",
       },
       {
         t: "p",
-        text: "And when someone is ready, here's <a href=\"/blog/how-to-lead-someone-to-christ\">how to lead someone to Christ</a> — whether you're talking in person or by message.",
+        text: "And when someone is ready, here's <a href=\"/blog/how-to-lead-someone-to-christ\">how to lead someone to Christ</a>, whether you're talking in person or by message.",
       },
       {
         t: "callout",
@@ -4661,7 +4661,7 @@ export const POSTS: Post[] = [
     title: "What Is Advent? Meaning, Themes And How To Celebrate It",
     description:
       "What Advent means, when it starts, why it looks back to Jesus' birth and forward to His return, the traditional themes and the Advent wreath, and simple ways for individuals, families and churches to keep it.",
-    tldr: "Advent is the season of preparation before Christmas. The word comes from the Latin adventus, meaning coming or arrival. It begins on the fourth Sunday before Christmas — always between November 27 and December 3 — and looks back to Jesus' first coming at Bethlehem and forward to His return. Many churches mark its four Sundays with the themes of hope, peace, joy and love, often with an Advent wreath.",
+    tldr: "Advent is the season of preparation before Christmas. The word comes from the Latin adventus, meaning coming or arrival. It begins on the fourth Sunday before Christmas (always between November 27 and December 3) and looks back to Jesus' first coming at Bethlehem and forward to His return. Many churches mark its four Sundays with the themes of hope, peace, joy and love, often with an Advent wreath.",
     date: "2026-11-05",
     category: "Prayer",
     eyebrow: "The season",
@@ -4685,17 +4685,17 @@ export const POSTS: Post[] = [
       },
       {
         q: "What are the four Sundays of Advent?",
-        a: "Many churches give each Sunday a theme — commonly hope, peace, joy and love — and light one more candle on an Advent wreath each week. Traditions vary; some use other themes, such as the prophets, Bethlehem, the shepherds and the angels.",
+        a: "Many churches give each Sunday a theme (commonly hope, peace, joy and love) and light one more candle on an Advent wreath each week. Traditions vary; some use other themes, such as the prophets, Bethlehem, the shepherds and the angels.",
       },
       {
         q: "What do the candles on an Advent wreath mean?",
-        a: "An Advent wreath usually holds four candles, one lit for each Sunday of Advent, often three purple and one pink — the pink for the third Sunday, a Sunday of joy. Many wreaths have a white centre candle, the Christ candle, lit on Christmas Eve or Christmas Day.",
+        a: "An Advent wreath usually holds four candles, one lit for each Sunday of Advent, often three purple and one pink, the pink for the third Sunday, a Sunday of joy. Many wreaths have a white centre candle, the Christ candle, lit on Christmas Eve or Christmas Day.",
       },
     ],
     body: [
       {
         t: "p",
-        text: "Before the lights, the shopping and the carols, the Church has always kept a quieter season: Advent. It is four weeks of waiting, longing and getting ready — not just for a holiday, but for a Person.",
+        text: "Before the lights, the shopping and the carols, the Church has always kept a quieter season: Advent. It is four weeks of waiting, longing and getting ready: not just for a holiday, but for a Person.",
       },
       {
         t: "scripture",
@@ -4706,7 +4706,7 @@ export const POSTS: Post[] = [
       { t: "h2", text: "What the word means" },
       {
         t: "p",
-        text: "Advent comes from the Latin <em>adventus</em>, meaning <strong>coming</strong> or <strong>arrival</strong>. The season remembers that God's people waited centuries for the promised Messiah — and that He came, born in Bethlehem. Immanuel: God with us.",
+        text: "Advent comes from the Latin <em>adventus</em>, meaning <strong>coming</strong> or <strong>arrival</strong>. The season remembers that God's people waited centuries for the promised Messiah, and that He came, born in Bethlehem. Immanuel: God with us.",
       },
 
       { t: "h2", text: "When Advent starts" },
@@ -4718,7 +4718,7 @@ export const POSTS: Post[] = [
       { t: "h2", text: "Looking back, and looking forward" },
       {
         t: "p",
-        text: "Advent holds two arrivals together. It looks <strong>back</strong> to Jesus' first coming, as a baby in a manger. And it looks <strong>forward</strong> to His second coming, when He will return and make all things new. Christians live between the two — which is why Advent is about hope, not just nostalgia.",
+        text: "Advent holds two arrivals together. It looks <strong>back</strong> to Jesus' first coming, as a baby in a manger. And it looks <strong>forward</strong> to His second coming, when He will return and make all things new. Christians live between the two, which is why Advent is about hope, not just nostalgia.",
       },
       {
         t: "scripture",
@@ -4742,13 +4742,13 @@ export const POSTS: Post[] = [
       },
       {
         t: "p",
-        text: "Traditions vary — some churches use other themes, such as the prophets, Bethlehem, the shepherds and the angels — but every version points to the same Saviour.",
+        text: "Traditions vary (some churches use other themes, such as the prophets, Bethlehem, the shepherds and the angels), but every version points to the same Saviour.",
       },
 
       { t: "h2", text: "The Advent wreath" },
       {
         t: "p",
-        text: "An Advent wreath is a ring of evergreen with four candles, one lit for each Sunday, so the light grows as Christmas nears. Often three candles are purple and one is pink, for the third Sunday, a Sunday of joy. Many wreaths have a white centre candle — the Christ candle — lit on Christmas Eve or Christmas Day, because the Light of the world has come.",
+        text: "An Advent wreath is a ring of evergreen with four candles, one lit for each Sunday, so the light grows as Christmas nears. Often three candles are purple and one is pink, for the third Sunday, a Sunday of joy. Many wreaths have a white centre candle, the Christ candle, lit on Christmas Eve or Christmas Day, because the Light of the world has come.",
       },
 
       { t: "h2", text: "How to keep Advent" },
@@ -4780,8 +4780,8 @@ export const POSTS: Post[] = [
     slug: "how-to-invite-someone-to-church-at-christmas",
     title: "How To Invite Someone To Church At Christmas (What To Say, And What Not To)",
     description:
-      "Christmas is one of the easiest times of the year to invite someone to church. How to choose who to invite, what to actually say, how to make it easy to say yes, what to do on the day, and how to follow up — without pressure.",
-    tldr: "Pray for a few names, then invite personally — face to face or by message — with a specific service, time and place. Keep it warm and simple: \"Would you like to come with me to our Christmas Eve service? I'd love to have you.\" Offer to pick them up and sit together, tell them what to expect, accept a no graciously, and follow up afterwards with a thank-you and one next step.",
+      "Christmas is one of the easiest times of the year to invite someone to church. How to choose who to invite, what to actually say, how to make it easy to say yes, what to do on the day, and how to follow up, without pressure.",
+    tldr: "Pray for a few names, then invite personally (face to face or by message) with a specific service, time and place. Keep it warm and simple: \"Would you like to come with me to our Christmas Eve service? I'd love to have you.\" Offer to pick them up and sit together, tell them what to expect, accept a no graciously, and follow up afterwards with a thank-you and one next step.",
     date: "2026-11-05",
     updated: "2026-11-16",
     category: "Outreach",
@@ -4806,11 +4806,11 @@ export const POSTS: Post[] = [
       },
       {
         q: "What if they say no?",
-        a: "Thank them and keep being a good friend. A no to one service is not a no to Jesus, and many people say yes on a later invitation. Pray for them, and look for the next natural opportunity — a carol night, a meal, or a conversation.",
+        a: "Thank them and keep being a good friend. A no to one service is not a no to Jesus, and many people say yes on a later invitation. Pray for them, and look for the next natural opportunity: a carol night, a meal, or a conversation.",
       },
       {
         q: "What should I do after someone visits church with me?",
-        a: "Thank them for coming, ask what they thought, and listen. Answer questions honestly, and offer one simple next step — coming again, a meal together, or a newcomers' event in January. Keep the friendship going whatever they decide.",
+        a: "Thank them for coming, ask what they thought, and listen. Answer questions honestly, and offer one simple next step: coming again, a meal together, or a newcomers' event in January. Keep the friendship going whatever they decide.",
       },
     ],
     body: [
@@ -4827,13 +4827,13 @@ export const POSTS: Post[] = [
       { t: "h2", text: "Start with names" },
       {
         t: "p",
-        text: "Write down three people you could invite this Christmas — a neighbour, a coworker, a family member, a friend who has drifted. Pray for them by name every day through Advent. Our <a href=\"/resources/advent-prayer-guide\">Advent prayer guide</a> builds that into week one. A tool like <a href=\"https://OikosMap.com\">OikosMap</a> helps you see who God has already put around you.",
+        text: "Write down three people you could invite this Christmas: a neighbour, a coworker, a family member, a friend who has drifted. Pray for them by name every day through Advent. Our <a href=\"/resources/advent-prayer-guide\">Advent prayer guide</a> builds that into week one. A tool like <a href=\"https://OikosMap.com\">OikosMap</a> helps you see who God has already put around you.",
       },
 
       { t: "h2", text: "Invite personally" },
       {
         t: "p",
-        text: "A flyer or a social post reaches people; a personal invitation moves them. Ask face to face if you can, or send a personal message — not a group text. Be specific: which service, what time, where.",
+        text: "A flyer or a social post reaches people; a personal invitation moves them. Ask face to face if you can, or send a personal message, not a group text. Be specific: which service, what time, where.",
       },
       {
         t: "steps",
@@ -4841,7 +4841,7 @@ export const POSTS: Post[] = [
           { title: "Simple and warm", text: "\"Would you like to come with me to our Christmas Eve service at 6? I'd love to have you.\"" },
           { title: "Personal", text: "\"Christmas Eve at church is one of my favourite nights of the year. Want to come with us?\"" },
           { title: "Low-pressure", text: "\"No pressure at all, but if you're free on Christmas Eve, we'd love you to join us.\"" },
-          { title: "For families", text: "\"There's a family carol service on Sunday afternoon — the kids would love it. Want to come along?\"" },
+          { title: "For families", text: "\"There's a family carol service on Sunday afternoon. The kids would love it. Want to come along?\"" },
         ],
       },
 
@@ -4851,8 +4851,8 @@ export const POSTS: Post[] = [
         items: [
           "Offer to pick them up, or meet them outside so they don't walk in alone",
           "Sit with them, and introduce them to a couple of friendly people",
-          "Tell them what to expect: how long it is, what people wear, whether there are kids' activities — or send them our <a href=\"/blog/going-to-church-on-christmas-eve-for-the-first-time\">first-timer's guide to Christmas services</a>",
-          "Mention anything afterwards — a hot drink, a meal at your place",
+          "Tell them what to expect: how long it is, what people wear, whether there are kids' activities, or send them our <a href=\"/blog/going-to-church-on-christmas-eve-for-the-first-time\">first-timer's guide to Christmas services</a>",
+          "Mention anything afterwards: a hot drink, a meal at your place",
           "Choose a service that's welcoming to first-time guests",
         ],
       },
@@ -4861,7 +4861,7 @@ export const POSTS: Post[] = [
       {
         t: "list",
         items: [
-          "Don't pressure or guilt anyone — Christmas is good news, not an obligation",
+          "Don't pressure or guilt anyone. Christmas is good news, not an obligation",
           "Don't make them feel like a project; they're your friend",
           "Don't invite and then leave them alone at the door",
           "Don't take a no personally, or stop being their friend",
@@ -4876,7 +4876,7 @@ export const POSTS: Post[] = [
       { t: "h2", text: "After the service" },
       {
         t: "p",
-        text: "Thank them for coming. Ask what they thought, and really listen. Answer questions honestly — and if you don't know, say so. Offer one simple next step: coming again, a meal together, or a newcomers' event in January. If they want to explore faith further, <a href=\"/know-jesus\">Know Jesus</a> is a good page to share, and here's <a href=\"/blog/how-to-lead-someone-to-christ\">how to lead someone to Christ</a> when they're ready.",
+        text: "Thank them for coming. Ask what they thought, and really listen. Answer questions honestly, and if you don't know, say so. Offer one simple next step: coming again, a meal together, or a newcomers' event in January. If they want to explore faith further, <a href=\"/know-jesus\">Know Jesus</a> is a good page to share, and here's <a href=\"/blog/how-to-lead-someone-to-christ\">how to lead someone to Christ</a> when they're ready.",
       },
 
       { t: "h2", text: "For church leaders" },
@@ -4887,14 +4887,14 @@ export const POSTS: Post[] = [
       {
         t: "callout",
         title: "Pray for your three names",
-        text: "The free Advent prayer guide walks you through four weeks of praying for your city — and for the people you'll invite.",
+        text: "The free Advent prayer guide walks you through four weeks of praying for your city, and for the people you'll invite.",
         href: "/resources/advent-prayer-guide",
         cta: "Get the Advent guide",
       },
       {
         t: "callout",
         title: "Make your invitation cards",
-        text: "Add your church's details, preview it live, and print four Christmas invitation cards per page — free, with no sign-up.",
+        text: "Add your church's details, preview it live, and print four Christmas invitation cards per page, free, with no sign-up.",
         href: "/resources/christmas-invitation",
         cta: "Open the card maker",
       },
@@ -4905,7 +4905,7 @@ export const POSTS: Post[] = [
     title: "Evangelism For Introverts: Sharing Jesus Without Becoming Someone Else",
     description:
       "You don't need to be loud, outgoing or a natural talker to share your faith. A practical, biblical guide to evangelism for introverts: one-to-one conversations, listening, writing, hospitality, prayer, and doing outreach in a way that fits how God made you.",
-    tldr: "Introverts make some of the best evangelists, because so much of sharing Jesus is listening, noticing and deep one-to-one conversation. Start with the people you already know, ask good questions and really listen, share your story honestly, and use your strengths — writing, hospitality, prayer and faithfulness over time. Serve at events in roles that suit you, and give yourself time to recharge.",
+    tldr: "Introverts make some of the best evangelists, because so much of sharing Jesus is listening, noticing and deep one-to-one conversation. Start with the people you already know, ask good questions and really listen, share your story honestly, and use your strengths: writing, hospitality, prayer and faithfulness over time. Serve at events in roles that suit you, and give yourself time to recharge.",
     date: "2026-11-05",
     category: "Evangelism",
     eyebrow: "For the quieter ones",
@@ -4921,7 +4921,7 @@ export const POSTS: Post[] = [
     faq: [
       {
         q: "Can introverts be good at evangelism?",
-        a: "Yes. Much of evangelism is listening, noticing people and having honest one-to-one conversations — strengths many introverts already have. You don't need to be loud or outgoing; you need to be faithful, kind and willing to share what Jesus has done for you.",
+        a: "Yes. Much of evangelism is listening, noticing people and having honest one-to-one conversations: strengths many introverts already have. You don't need to be loud or outgoing; you need to be faithful, kind and willing to share what Jesus has done for you.",
       },
       {
         q: "How can an introvert share their faith?",
@@ -4929,7 +4929,7 @@ export const POSTS: Post[] = [
       },
       {
         q: "Do I have to do street evangelism if I'm an introvert?",
-        a: "No one is required to do every kind of outreach. Every Christian is called to share their faith, but there are many ways to do it. If you join a street team, roles like prayer, hospitality or one-to-one conversations often suit introverts well — and many find it easier than they expected.",
+        a: "No one is required to do every kind of outreach. Every Christian is called to share their faith, but there are many ways to do it. If you join a street team, roles like prayer, hospitality or one-to-one conversations often suit introverts well, and many find it easier than they expected.",
       },
       {
         q: "How do introverts avoid burning out in ministry?",
@@ -4939,7 +4939,7 @@ export const POSTS: Post[] = [
     body: [
       {
         t: "p",
-        text: "If the word \"evangelism\" makes you picture a loud stranger with a megaphone, and you're quietly sure that isn't you — good news. It doesn't have to be. Some of the most fruitful evangelists in history were quiet, thoughtful people who listened more than they talked.",
+        text: "If the word \"evangelism\" makes you picture a loud stranger with a megaphone, and you're quietly sure that isn't you: good news. It doesn't have to be. Some of the most fruitful evangelists in history were quiet, thoughtful people who listened more than they talked.",
       },
       {
         t: "scripture",
@@ -4948,13 +4948,13 @@ export const POSTS: Post[] = [
       },
       {
         t: "p",
-        text: "Notice the setting in that verse: someone asks, and you answer — gently. That's a conversation, not a performance.",
+        text: "Notice the setting in that verse: someone asks, and you answer, gently. That's a conversation, not a performance.",
       },
 
       { t: "h2", text: "Your quietness is not a weakness" },
       {
         t: "p",
-        text: "Jesus had many of His most important conversations one-to-one: Nicodemus at night, the woman at the well, Zacchaeus over dinner. Introverts tend to be good listeners, notice what others miss and prefer depth to small talk — all of which make for real conversations about real things.",
+        text: "Jesus had many of His most important conversations one-to-one: Nicodemus at night, the woman at the well, Zacchaeus over dinner. Introverts tend to be good listeners, notice what others miss and prefer depth to small talk, all of which make for real conversations about real things.",
       },
 
       { t: "h2", text: "Start with people you already know" },
@@ -4968,7 +4968,7 @@ export const POSTS: Post[] = [
         t: "steps",
         items: [
           { title: "\"How are you, really?\"", text: "And then wait. People notice when someone actually wants to know." },
-          { title: "\"What's been on your mind lately?\"", text: "Deep questions suit deep thinkers — on both sides." },
+          { title: "\"What's been on your mind lately?\"", text: "Deep questions suit deep thinkers, on both sides." },
           { title: "\"Can I pray for you about that?\"", text: "Often the simplest and most natural bridge to Jesus. Here's how to pray for someone in person." },
           { title: "\"Do you ever think about faith?\"", text: "Asked gently, with real curiosity, it opens more doors than an argument." },
         ],
@@ -4978,7 +4978,7 @@ export const POSTS: Post[] = [
       {
         t: "list",
         items: [
-          "<strong>Writing.</strong> A thoughtful message, card or letter can say what you'd struggle to say out loud — and people keep them.",
+          "<strong>Writing.</strong> A thoughtful message, card or letter can say what you'd struggle to say out loud, and people keep them.",
           "<strong>Hospitality.</strong> A meal at your table, with one or two people, is one of the most natural places to talk about what matters.",
           "<strong>Prayer.</strong> Faithful, persistent prayer for people by name is real evangelism, not a lesser version of it.",
           "<strong>Faithfulness.</strong> Being a steady, trustworthy friend for years often opens the door that a single bold conversation can't.",
@@ -4989,7 +4989,7 @@ export const POSTS: Post[] = [
       { t: "h2", text: "Your story, in your words" },
       {
         t: "p",
-        text: "Prepare your story ahead of time so you're not searching for words in the moment. Write it out once — before, encounter, after — and keep it to about three minutes. See <a href=\"/blog/how-to-share-your-testimony\">how to share your testimony in three minutes</a>.",
+        text: "Prepare your story ahead of time so you're not searching for words in the moment. Write it out once (before, encounter, after) and keep it to about three minutes. See <a href=\"/blog/how-to-share-your-testimony\">how to share your testimony in three minutes</a>.",
       },
 
       { t: "h2", text: "At outreach and festivals" },
@@ -5006,7 +5006,7 @@ export const POSTS: Post[] = [
       { t: "h2", text: "God uses you as you are" },
       {
         t: "p",
-        text: "Moses told God he wasn't a good speaker. God sent him anyway — and sent help with him. You don't have to become someone else to share Jesus. You just need to be honest about what He has done, and willing to say it when the moment comes.",
+        text: "Moses told God he wasn't a good speaker. God sent him anyway, and sent help with him. You don't have to become someone else to share Jesus. You just need to be honest about what He has done, and willing to say it when the moment comes.",
       },
       {
         t: "callout",
@@ -5021,8 +5021,8 @@ export const POSTS: Post[] = [
     slug: "how-to-start-a-small-group-bible-study",
     title: "How To Start A Small Group Bible Study (A Simple, Practical Guide)",
     description:
-      "Small groups are where many Christians grow most — and where new believers find a home. How to start one: who to invite, where and when to meet, a simple format, what to study first, leading discussion, and keeping it healthy.",
-    tldr: "Pray, invite a few people personally, and pick a regular time and place — a home, café or church room. Keep the format simple: welcome and food, read a passage together, discuss it with a few good questions, pray for one another, and decide one thing to put into practice. Start with a Gospel such as John or Mark, keep it to 60–90 minutes, and make it easy for newcomers and new believers to join.",
+      "Small groups are where many Christians grow most, and where new believers find a home. How to start one: who to invite, where and when to meet, a simple format, what to study first, leading discussion, and keeping it healthy.",
+    tldr: "Pray, invite a few people personally, and pick a regular time and place: a home, café or church room. Keep the format simple: welcome and food, read a passage together, discuss it with a few good questions, pray for one another, and decide one thing to put into practice. Start with a Gospel such as John or Mark, keep it to 60–90 minutes, and make it easy for newcomers and new believers to join.",
     date: "2026-11-05",
     category: "Discipleship",
     eyebrow: "Discipleship",
@@ -5038,11 +5038,11 @@ export const POSTS: Post[] = [
     faq: [
       {
         q: "How do you start a small group Bible study?",
-        a: "Pray first, invite a few people personally, and choose a regular time and place. Keep the format simple — welcome, read a passage, discuss it, pray together and choose one thing to practise — and start with a Gospel such as John or Mark.",
+        a: "Pray first, invite a few people personally, and choose a regular time and place. Keep the format simple (welcome, read a passage, discuss it, pray together and choose one thing to practise) and start with a Gospel such as John or Mark.",
       },
       {
         q: "How many people should be in a small group?",
-        a: "Small enough that everyone can talk — often around four to twelve. If a group grows much larger, discussion gets harder; consider splitting into two groups or breaking into smaller circles for prayer.",
+        a: "Small enough that everyone can talk, often around four to twelve. If a group grows much larger, discussion gets harder; consider splitting into two groups or breaking into smaller circles for prayer.",
       },
       {
         q: "What should a small group study first?",
@@ -5073,16 +5073,16 @@ export const POSTS: Post[] = [
         t: "list",
         items: [
           "<strong>Pray</strong> for the people God wants in the group",
-          "<strong>Talk to your church leaders</strong> — most churches love to support new groups",
+          "<strong>Talk to your church leaders</strong>: most churches love to support new groups",
           "<strong>Find a co-leader</strong> so the group never depends on one person",
-          "<strong>Invite personally</strong> — a direct ask works far better than an announcement",
+          "<strong>Invite personally</strong>: a direct ask works far better than an announcement",
         ],
       },
 
       { t: "h2", text: "When and where" },
       {
         t: "p",
-        text: "Pick a regular time — the same day each week or fortnight — and a welcoming place: a home, a quiet café, or a room at church. Keep it to 60–90 minutes so it's sustainable. Food helps more than almost anything.",
+        text: "Pick a regular time (the same day each week or fortnight) and a welcoming place: a home, a quiet café, or a room at church. Keep it to 60–90 minutes so it's sustainable. Food helps more than almost anything.",
       },
 
       { t: "h2", text: "A simple format" },
@@ -5092,7 +5092,7 @@ export const POSTS: Post[] = [
           { title: "Welcome and food (15 minutes)", text: "Unhurried. Relationships are half the point." },
           { title: "Read the passage (5 minutes)", text: "Out loud, together. Short passages are fine." },
           { title: "Discuss (30 minutes)", text: "What does this show us about God? About people? What will we do this week?" },
-          { title: "Pray for one another (15 minutes)", text: "Share requests and pray for each other — and for people you know who don't follow Jesus yet." },
+          { title: "Pray for one another (15 minutes)", text: "Share requests and pray for each other, and for people you know who don't follow Jesus yet." },
           { title: "One thing to practise", text: "Each person names one thing to put into practice before you meet again." },
         ],
       },
@@ -5100,17 +5100,17 @@ export const POSTS: Post[] = [
       { t: "h2", text: "What to study first" },
       {
         t: "p",
-        text: "Start with a Gospel — John or Mark — a passage at a time. It keeps Jesus at the centre and works for everyone from long-time believers to people exploring faith. Our guide to <a href=\"/blog/how-to-read-the-bible-for-the-first-time\">reading the Bible for the first time</a> is a good handout for newcomers.",
+        text: "Start with a Gospel (John or Mark), a passage at a time. It keeps Jesus at the centre and works for everyone from long-time believers to people exploring faith. Our guide to <a href=\"/blog/how-to-read-the-bible-for-the-first-time\">reading the Bible for the first time</a> is a good handout for newcomers.",
       },
 
       { t: "h2", text: "Leading discussion well" },
       {
         t: "list",
         items: [
-          "Ask open questions, then wait — silence often means people are thinking",
+          "Ask open questions, then wait: silence often means people are thinking",
           "Don't answer your own questions; let the group discover",
           "Gently bring quieter voices in, and gently rein in dominant ones",
-          "It's fine to say \"I don't know — let's find out\"",
+          "It's fine to say \"I don't know, let's find out\"",
           "Keep coming back to the passage and to Jesus",
         ],
       },
@@ -5121,7 +5121,7 @@ export const POSTS: Post[] = [
         items: [
           "Keep what's shared in the group confidential",
           "Look outward: pray for people you know, and serve together sometimes",
-          "Welcome newcomers and new believers — leave an empty chair",
+          "Welcome newcomers and new believers: leave an empty chair",
           "When the group gets too big to talk, multiply into two",
           "Stay connected to a local church, and follow its safeguarding policies",
         ],
@@ -5133,7 +5133,7 @@ export const POSTS: Post[] = [
       },
       {
         t: "p",
-        text: "A healthy small group is discipleship in action — read <a href=\"/blog/what-is-discipleship\">what discipleship is</a>. And it's often the best next step for someone who has just come to faith: see <a href=\"/blog/i-just-became-a-christian-what-now\">your first 30 days as a Christian</a>.",
+        text: "A healthy small group is discipleship in action: read <a href=\"/blog/what-is-discipleship\">what discipleship is</a>. And it's often the best next step for someone who has just come to faith: see <a href=\"/blog/i-just-became-a-christian-what-now\">your first 30 days as a Christian</a>.",
       },
       {
         t: "callout",
@@ -5149,7 +5149,7 @@ export const POSTS: Post[] = [
     title: "What Is Baptism? Meaning, Why It Matters, And How To Get Baptized",
     description:
       "A plain, biblical answer: what baptism is, what it means, why Jesus asked His followers to be baptized, whether it saves you, who can be baptized, what happens at a baptism, and how to take the step.",
-    tldr: "Baptism is a public act of obedience in which a follower of Jesus is baptized in water, picturing dying to an old life and rising to new life with Him. The word comes from the Greek baptizō, to immerse. It doesn't save you — faith in Jesus does — but Jesus commanded it, and it is the normal first step for a new believer. Churches practise it in different ways; talk to a local church about being baptized.",
+    tldr: "Baptism is a public act of obedience in which a follower of Jesus is baptized in water, picturing dying to an old life and rising to new life with Him. The word comes from the Greek baptizō, to immerse. It doesn't save you (faith in Jesus does), but Jesus commanded it, and it is the normal first step for a new believer. Churches practise it in different ways; talk to a local church about being baptized.",
     date: "2026-11-06",
     category: "Discipleship",
     eyebrow: "New to faith",
@@ -5169,21 +5169,21 @@ export const POSTS: Post[] = [
       },
       {
         q: "Does baptism save you?",
-        a: "Salvation comes through faith in Jesus, not through any ritual — it is a gift of grace (Ephesians 2:8–9). But Jesus commanded His followers to be baptized, and in the New Testament new believers were baptized soon after coming to faith. Baptism is the outward sign of what God has done inside.",
+        a: "Salvation comes through faith in Jesus, not through any ritual. It is a gift of grace (Ephesians 2:8–9). But Jesus commanded His followers to be baptized, and in the New Testament new believers were baptized soon after coming to faith. Baptism is the outward sign of what God has done inside.",
       },
       {
         q: "Who can be baptized?",
-        a: "Anyone who has put their faith in Jesus. In the New Testament, people were baptized soon after believing — like the Ethiopian official who saw water and asked what prevented him (Acts 8:36). Some churches also baptize the infants of believing families; ask your local church how it practises baptism.",
+        a: "Anyone who has put their faith in Jesus. In the New Testament, people were baptized soon after believing, like the Ethiopian official who saw water and asked what prevented him (Acts 8:36). Some churches also baptize the infants of believing families; ask your local church how it practises baptism.",
       },
       {
         q: "How do I get baptized?",
-        a: "Talk to a local church. Most will meet with you to hear your story, explain what baptism means and what will happen, and arrange a baptism — often during a service, and sometimes outdoors in a lake, river or park. Invite your friends and family to celebrate with you.",
+        a: "Talk to a local church. Most will meet with you to hear your story, explain what baptism means and what will happen, and arrange a baptism, often during a service, and sometimes outdoors in a lake, river or park. Invite your friends and family to celebrate with you.",
       },
     ],
     body: [
       {
         t: "p",
-        text: "Few moments in the Christian life are as joyful as a baptism. At Jesus Festival Hamilton 2026, <a href=\"/blog/the-harvest-is-real-kingdom-impact\">early reports counted 50+ baptisms</a> in the middle of a city park — and the crowd cheered every one. But what actually is baptism, and why does it matter?",
+        text: "Few moments in the Christian life are as joyful as a baptism. At Jesus Festival Hamilton 2026, <a href=\"/blog/the-harvest-is-real-kingdom-impact\">early reports counted 50+ baptisms</a> in the middle of a city park, and the crowd cheered every one. But what actually is baptism, and why does it matter?",
       },
       {
         t: "scripture",
@@ -5200,7 +5200,7 @@ export const POSTS: Post[] = [
       { t: "h2", text: "What it means" },
       {
         t: "p",
-        text: "Baptism is a picture of the Gospel. Going under the water pictures dying and being buried with Jesus — the old life ending. Coming up out of the water pictures rising with Him to a new life.",
+        text: "Baptism is a picture of the Gospel. Going under the water pictures dying and being buried with Jesus: the old life ending. Coming up out of the water pictures rising with Him to a new life.",
       },
       {
         t: "scripture",
@@ -5210,7 +5210,7 @@ export const POSTS: Post[] = [
       {
         t: "list",
         items: [
-          "<strong>A declaration:</strong> \"I belong to Jesus now\" — said publicly, in front of others",
+          "<strong>A declaration:</strong> \"I belong to Jesus now\", said publicly, in front of others",
           "<strong>A picture:</strong> death to the old life, and new life with Him",
           "<strong>A step of obedience:</strong> doing what Jesus asked His followers to do",
           "<strong>A welcome:</strong> into the family of God's people",
@@ -5220,13 +5220,13 @@ export const POSTS: Post[] = [
       { t: "h2", text: "Jesus was baptized too" },
       {
         t: "p",
-        text: "Jesus Himself was baptized by John in the Jordan River — not because He needed forgiveness, but to identify with us and to begin His public ministry. As He came up out of the water, the Spirit descended and the Father spoke: \"This is my beloved Son, with whom I am well pleased\" (Matthew 3:17).",
+        text: "Jesus Himself was baptized by John in the Jordan River, not because He needed forgiveness, but to identify with us and to begin His public ministry. As He came up out of the water, the Spirit descended and the Father spoke: \"This is my beloved Son, with whom I am well pleased\" (Matthew 3:17).",
       },
 
       { t: "h2", text: "Does baptism save you?" },
       {
         t: "p",
-        text: "No ritual saves anyone. Salvation is a gift received by faith in Jesus — not earned by anything we do. Baptism is the outward sign of what God has already done inside. But that doesn't make it optional: Jesus commanded it, and it is the normal first step of obedience for a new believer.",
+        text: "No ritual saves anyone. Salvation is a gift received by faith in Jesus, not earned by anything we do. Baptism is the outward sign of what God has already done inside. But that doesn't make it optional: Jesus commanded it, and it is the normal first step of obedience for a new believer.",
       },
       {
         t: "scripture",
@@ -5237,7 +5237,7 @@ export const POSTS: Post[] = [
       { t: "h2", text: "Who can be baptized" },
       {
         t: "p",
-        text: "Anyone who has put their faith in Jesus. You don't need to have your life sorted out first — baptism marks a beginning, not a graduation. In the book of Acts, people were baptized soon after believing, sometimes the same day.",
+        text: "Anyone who has put their faith in Jesus. You don't need to have your life sorted out first: baptism marks a beginning, not a graduation. In the book of Acts, people were baptized soon after believing, sometimes the same day.",
       },
       {
         t: "scripture",
@@ -5254,17 +5254,17 @@ export const POSTS: Post[] = [
         t: "steps",
         items: [
           { title: "A conversation first", text: "A pastor or leader meets with you to hear your story and explain what will happen." },
-          { title: "Your story", text: "Many churches invite you to share briefly how you came to faith — a few sentences is plenty." },
+          { title: "Your story", text: "Many churches invite you to share briefly how you came to faith. A few sentences is plenty." },
           { title: "A few questions", text: "Often something like: \"Have you turned from sin and put your trust in Jesus? Will you follow Him?\"" },
           { title: "Into the water", text: "You're baptized in the name of the Father, the Son and the Holy Spirit." },
-          { title: "Celebration", text: "Friends, family and the church celebrate with you — it's one of the happiest moments in church life." },
+          { title: "Celebration", text: "Friends, family and the church celebrate with you. It's one of the happiest moments in church life." },
         ],
       },
 
       { t: "h2", text: "How to take the step" },
       {
         t: "p",
-        text: "Talk to a local church — tell them you've put your trust in Jesus and want to be baptized. They'll take it from there. Invite the people who matter to you; your baptism is a powerful way to tell them what Jesus has done. If you've just come to faith, see <a href=\"/blog/i-just-became-a-christian-what-now\">your first 30 days as a Christian</a>.",
+        text: "Talk to a local church: tell them you've put your trust in Jesus and want to be baptized. They'll take it from there. Invite the people who matter to you; your baptism is a powerful way to tell them what Jesus has done. If you've just come to faith, see <a href=\"/blog/i-just-became-a-christian-what-now\">your first 30 days as a Christian</a>.",
       },
       {
         t: "p",
@@ -5283,7 +5283,7 @@ export const POSTS: Post[] = [
     slug: "how-to-pray-a-simple-guide-for-beginners",
     title: "How To Pray: A Simple Guide For Beginners",
     description:
-      "Prayer is simply talking with God — and anyone can do it. A warm, practical guide for beginners: what prayer is, the pattern Jesus taught, a simple framework, praying Scripture, listening, when prayer feels empty, and building a daily habit.",
+      "Prayer is simply talking with God, and anyone can do it. A warm, practical guide for beginners: what prayer is, the pattern Jesus taught, a simple framework, praying Scripture, listening, when prayer feels empty, and building a daily habit.",
     tldr: "Prayer is talking with God, honestly, in your own words. Jesus gave a pattern in the Lord's Prayer: honour God, ask for His will, ask for what you need, confess and forgive, and ask for help against temptation. A simple framework is Thanks, Sorry, Please. Pray anywhere, use the Psalms when words run out, leave space to listen, and start with five minutes a day. Feelings come and go; God still hears.",
     date: "2026-11-06",
     category: "Prayer",
@@ -5300,7 +5300,7 @@ export const POSTS: Post[] = [
     faq: [
       {
         q: "How do I start praying?",
-        a: "Just start talking to God honestly, in your own words — out loud, silently or written down. Thank Him for something, tell Him what's on your mind, and ask for what you need. Five minutes a day at a regular time is a great beginning.",
+        a: "Just start talking to God honestly, in your own words: out loud, silently or written down. Thank Him for something, tell Him what's on your mind, and ask for what you need. Five minutes a day at a regular time is a great beginning.",
       },
       {
         q: "What is the Lord's Prayer?",
@@ -5318,7 +5318,7 @@ export const POSTS: Post[] = [
     body: [
       {
         t: "p",
-        text: "If you've never really prayed before, it can feel awkward — like talking to the ceiling, or worrying you'll get the words wrong. Here's the good news: prayer isn't a performance. It's simply talking with God, who already knows you and wants to hear from you.",
+        text: "If you've never really prayed before, it can feel awkward, like talking to the ceiling, or worrying you'll get the words wrong. Here's the good news: prayer isn't a performance. It's simply talking with God, who already knows you and wants to hear from you.",
       },
       {
         t: "scripture",
@@ -5329,7 +5329,7 @@ export const POSTS: Post[] = [
       { t: "h2", text: "What prayer is" },
       {
         t: "p",
-        text: "<strong>Prayer is talking with God — honestly, in your own words.</strong> You can pray out loud or silently, kneeling or walking, in a church or on a bus. Because of Jesus, you can come to God as a child comes to a loving father.",
+        text: "<strong>Prayer is talking with God, honestly, in your own words.</strong> You can pray out loud or silently, kneeling or walking, in a church or on a bus. Because of Jesus, you can come to God as a child comes to a loving father.",
       },
 
       { t: "h2", text: "The pattern Jesus taught" },
@@ -5340,9 +5340,9 @@ export const POSTS: Post[] = [
       {
         t: "steps",
         items: [
-          { title: "\"Our Father in heaven, hallowed be your name\"", text: "Start with who God is — your Father, holy and good." },
+          { title: "\"Our Father in heaven, hallowed be your name\"", text: "Start with who God is: your Father, holy and good." },
           { title: "\"Your kingdom come, your will be done\"", text: "Ask for God's way in your life, your family and your city." },
-          { title: "\"Give us this day our daily bread\"", text: "Ask for what you need today — nothing is too small." },
+          { title: "\"Give us this day our daily bread\"", text: "Ask for what you need today. Nothing is too small." },
           { title: "\"Forgive us our debts, as we also have forgiven our debtors\"", text: "Be honest about your sins, receive forgiveness, and forgive others." },
           { title: "\"Lead us not into temptation, but deliver us from evil\"", text: "Ask for strength and protection." },
         ],
@@ -5359,20 +5359,20 @@ export const POSTS: Post[] = [
         items: [
           "<strong>Thanks:</strong> name one or two things you're grateful for today",
           "<strong>Sorry:</strong> be honest about where you've gone wrong, and receive God's forgiveness",
-          "<strong>Please:</strong> ask for what you need — and pray for other people by name",
+          "<strong>Please:</strong> ask for what you need, and pray for other people by name",
         ],
       },
 
       { t: "h2", text: "When your words run out" },
       {
         t: "p",
-        text: "Borrow God's words. The Psalms are full of honest prayers — joy, fear, anger, grief and hope. Read one slowly and make it your own. Psalm 23, Psalm 46 and Psalm 139 are good places to start.",
+        text: "Borrow God's words. The Psalms are full of honest prayers: joy, fear, anger, grief and hope. Read one slowly and make it your own. Psalm 23, Psalm 46 and Psalm 139 are good places to start.",
       },
 
       { t: "h2", text: "Leave space to listen" },
       {
         t: "p",
-        text: "Prayer is a conversation, not a speech. After you pray, sit quietly for a minute. Read a passage of Scripture — God most often speaks through His Word. Over time you'll learn to notice His peace, His prompting, and His answers.",
+        text: "Prayer is a conversation, not a speech. After you pray, sit quietly for a minute. Read a passage of Scripture. God most often speaks through His Word. Over time you'll learn to notice His peace, His prompting, and His answers.",
       },
 
       { t: "h2", text: "When prayer feels empty" },
@@ -5390,11 +5390,11 @@ export const POSTS: Post[] = [
       {
         t: "list",
         items: [
-          "Pick a time — first thing in the morning, or before bed",
+          "Pick a time: first thing in the morning, or before bed",
           "Start with five minutes; it will grow naturally",
-          "Pair it with a short Bible reading — see <a href=\"/blog/how-to-read-the-bible-for-the-first-time\">how to read the Bible for the first time</a>",
+          "Pair it with a short Bible reading. See <a href=\"/blog/how-to-read-the-bible-for-the-first-time\">how to read the Bible for the first time</a>",
           "Keep a simple list of people and needs you're praying for",
-          "Pray with others sometimes — a friend, a small group or a church",
+          "Pray with others sometimes: a friend, a small group or a church",
         ],
       },
       {
@@ -5404,7 +5404,7 @@ export const POSTS: Post[] = [
       {
         t: "callout",
         title: "New to following Jesus?",
-        text: "Your first 30 days as a Christian: assurance, prayer, the Bible, church and baptism — simply explained.",
+        text: "Your first 30 days as a Christian: assurance, prayer, the Bible, church and baptism, simply explained.",
         href: "/blog/i-just-became-a-christian-what-now",
         cta: "Your first 30 days",
       },
@@ -5415,7 +5415,7 @@ export const POSTS: Post[] = [
     title: "What Is Grace? God's Undeserved Kindness, Explained",
     description:
       "Grace is at the heart of the Christian faith. What it means, how it differs from mercy, why it's a gift and not a wage, what it changes in everyday life, and how to receive it.",
-    tldr: "Grace is God's undeserved kindness — His favour and help given freely to people who could never earn it. Mercy is God not giving us the judgement we deserve; grace is God giving us the good we don't deserve. We are saved by grace through faith, not by our works, and the same grace then changes how we live, gives strength in weakness, and makes us gracious to others.",
+    tldr: "Grace is God's undeserved kindness: His favour and help given freely to people who could never earn it. Mercy is God not giving us the judgement we deserve; grace is God giving us the good we don't deserve. We are saved by grace through faith, not by our works, and the same grace then changes how we live, gives strength in weakness, and makes us gracious to others.",
     date: "2026-11-08",
     category: "Discipleship",
     eyebrow: "The basics",
@@ -5435,7 +5435,7 @@ export const POSTS: Post[] = [
       },
       {
         q: "What is the difference between grace and mercy?",
-        a: "Mercy is God not giving us the judgement our sin deserves. Grace is God giving us what we don't deserve — forgiveness, new life, adoption into His family and eternal life. In Jesus we receive both.",
+        a: "Mercy is God not giving us the judgement our sin deserves. Grace is God giving us what we don't deserve: forgiveness, new life, adoption into His family and eternal life. In Jesus we receive both.",
       },
       {
         q: "If we're saved by grace, do good works matter?",
@@ -5443,13 +5443,13 @@ export const POSTS: Post[] = [
       },
       {
         q: "How do I receive God's grace?",
-        a: "By trusting Jesus. Grace can't be earned, only received — by turning from sin and putting your faith in Him as Lord. If you've never done that, Know Jesus explains how, simply and honestly.",
+        a: "By trusting Jesus. Grace can't be earned, only received, by turning from sin and putting your faith in Him as Lord. If you've never done that, Know Jesus explains how, simply and honestly.",
       },
     ],
     body: [
       {
         t: "p",
-        text: "\"Amazing grace, how sweet the sound, that saved a wretch like me.\" It's one of the best-known lines ever sung. But what is grace, really — and why do Christians say everything depends on it?",
+        text: "\"Amazing grace, how sweet the sound, that saved a wretch like me.\" It's one of the best-known lines ever sung. But what is grace, really, and why do Christians say everything depends on it?",
       },
 
       { t: "h2", text: "A simple definition" },
@@ -5484,7 +5484,7 @@ export const POSTS: Post[] = [
       { t: "h2", text: "Why we can't earn it" },
       {
         t: "p",
-        text: "Most religions — and most of our instincts — work on a simple deal: be good enough, and God will accept you. The Gospel turns that upside down. Nobody is good enough, and nobody has to be. Jesus lived the life we couldn't, died the death we deserved, and rose again, so that anyone who trusts Him is accepted as a gift.",
+        text: "Most religions (and most of our instincts) work on a simple deal: be good enough, and God will accept you. The Gospel turns that upside down. Nobody is good enough, and nobody has to be. Jesus lived the life we couldn't, died the death we deserved, and rose again, so that anyone who trusts Him is accepted as a gift.",
       },
       {
         t: "p",
@@ -5495,10 +5495,10 @@ export const POSTS: Post[] = [
       {
         t: "steps",
         items: [
-          { title: "How God sees you", text: "Forgiven, accepted and loved — not on probation." },
+          { title: "How God sees you", text: "Forgiven, accepted and loved, not on probation." },
           { title: "How you live", text: "Grace doesn't make holiness optional; it makes it possible. It trains us to say no to sin and yes to God (Titus 2:11–12)." },
           { title: "Your weakness", text: "\"My grace is sufficient for you, for my power is made perfect in weakness\" (2 Corinthians 12:9)." },
-          { title: "How you treat others", text: "People who've received grace become gracious — slower to judge, quicker to forgive." },
+          { title: "How you treat others", text: "People who've received grace become gracious: slower to judge, quicker to forgive." },
         ],
       },
       {
@@ -5510,23 +5510,23 @@ export const POSTS: Post[] = [
       { t: "h2", text: "Grace and good works" },
       {
         t: "p",
-        text: "If we're saved by grace, do good works matter? Yes — but as the fruit of salvation, not the root of it. Right after saying we're saved by grace, Paul adds that we were created in Christ Jesus <em>for good works</em> (Ephesians 2:10). We don't obey to be loved; we obey because we are loved.",
+        text: "If we're saved by grace, do good works matter? Yes, but as the fruit of salvation, not the root of it. Right after saying we're saved by grace, Paul adds that we were created in Christ Jesus <em>for good works</em> (Ephesians 2:10). We don't obey to be loved; we obey because we are loved.",
       },
 
       { t: "h2", text: "Living by grace" },
       {
         t: "list",
         items: [
-          "When you fail, come back to God quickly — grace is for exactly that moment",
+          "When you fail, come back to God quickly. Grace is for exactly that moment",
           "Let go of trying to earn what has already been given",
-          "Extend grace to others, especially when they don't deserve it — see <a href=\"/blog/how-to-forgive-someone-who-hurt-you\">how to forgive someone who hurt you</a>",
+          "Extend grace to others, especially when they don't deserve it. See <a href=\"/blog/how-to-forgive-someone-who-hurt-you\">how to forgive someone who hurt you</a>",
           "Tell others about it: grace is the best news there is",
         ],
       },
       {
         t: "callout",
         title: "Receive it",
-        text: "Grace can't be earned — only received, by trusting Jesus. Know Jesus explains how, simply and honestly.",
+        text: "Grace can't be earned, only received, by trusting Jesus. Know Jesus explains how, simply and honestly.",
         href: "/know-jesus",
         cta: "Open Know Jesus",
       },
@@ -5536,8 +5536,8 @@ export const POSTS: Post[] = [
     slug: "how-to-forgive-someone-who-hurt-you",
     title: "How To Forgive Someone Who Hurt You (A Biblical, Honest Guide)",
     description:
-      "Forgiveness is one of the hardest things Jesus asks of us — and one of the most freeing. What forgiveness is and isn't, why it matters, practical steps, what to do when the feelings don't follow, and why forgiving never means staying in danger.",
-    tldr: "Forgiving someone means releasing your right to make them pay for what they did and handing the debt to God — because God has forgiven you. It isn't pretending it didn't hurt, excusing it, or automatically trusting the person again, and it never means staying in an unsafe situation. It's usually a decision followed by a process: be honest about the hurt, choose to release it, pray for the person, and keep choosing when the feelings return.",
+      "Forgiveness is one of the hardest things Jesus asks of us, and one of the most freeing. What forgiveness is and isn't, why it matters, practical steps, what to do when the feelings don't follow, and why forgiving never means staying in danger.",
+    tldr: "Forgiving someone means releasing your right to make them pay for what they did and handing the debt to God, because God has forgiven you. It isn't pretending it didn't hurt, excusing it, or automatically trusting the person again, and it never means staying in an unsafe situation. It's usually a decision followed by a process: be honest about the hurt, choose to release it, pray for the person, and keep choosing when the feelings return.",
     date: "2026-11-08",
     category: "Discipleship",
     eyebrow: "Life with Jesus",
@@ -5582,7 +5582,7 @@ export const POSTS: Post[] = [
       { t: "h2", text: "What forgiveness is" },
       {
         t: "p",
-        text: "<strong>Forgiving someone means releasing your right to make them pay, and handing the debt to God.</strong> In Jesus' parables, sin is pictured as a debt. When you forgive, you tear up the IOU — not because it wasn't real, but because you're choosing not to collect it yourself.",
+        text: "<strong>Forgiving someone means releasing your right to make them pay, and handing the debt to God.</strong> In Jesus' parables, sin is pictured as a debt. When you forgive, you tear up the IOU, not because it wasn't real, but because you're choosing not to collect it yourself.",
       },
       {
         t: "p",
@@ -5595,9 +5595,9 @@ export const POSTS: Post[] = [
         items: [
           "<strong>Not pretending</strong> it didn't happen or didn't hurt",
           "<strong>Not excusing</strong> what they did, or calling wrong right",
-          "<strong>Not automatically trusting</strong> them again — trust is rebuilt over time, if at all",
-          "<strong>Not reconciliation</strong> — that takes two people; forgiveness can take one",
-          "<strong>Not staying in danger</strong> — forgiveness never requires you to remain in an unsafe situation or keep quiet about abuse",
+          "<strong>Not automatically trusting</strong> them again: trust is rebuilt over time, if at all",
+          "<strong>Not reconciliation</strong>: that takes two people; forgiveness can take one",
+          "<strong>Not staying in danger</strong>: forgiveness never requires you to remain in an unsafe situation or keep quiet about abuse",
         ],
       },
       {
@@ -5609,7 +5609,7 @@ export const POSTS: Post[] = [
       { t: "h2", text: "Why forgiveness matters" },
       {
         t: "p",
-        text: "Jesus tied our forgiveness of others closely to our own life with God. Unforgiveness keeps us chained to the person who hurt us; resentment is a heavy thing to carry for years. Forgiveness doesn't set them free from accountability — it sets you free from the weight.",
+        text: "Jesus tied our forgiveness of others closely to our own life with God. Unforgiveness keeps us chained to the person who hurt us; resentment is a heavy thing to carry for years. Forgiveness doesn't set them free from accountability; it sets you free from the weight.",
       },
       {
         t: "scripture",
@@ -5624,7 +5624,7 @@ export const POSTS: Post[] = [
           { title: "Be honest about the hurt", text: "Name what happened and how it affected you. The Psalms show that God welcomes honest lament." },
           { title: "Remember how you've been forgiven", text: "Grace received is the soil grace grows in." },
           { title: "Make the decision", text: "Tell God, in your own words, that you release the person and hand the debt to Him. Write it down if it helps." },
-          { title: "Pray for them", text: "Jesus told us to pray for those who hurt us. It's hard — and it changes us." },
+          { title: "Pray for them", text: "Jesus told us to pray for those who hurt us. It's hard, and it changes us." },
           { title: "Set wise boundaries", text: "Forgiveness and boundaries go together. You can forgive and still protect yourself." },
           { title: "Choose again when it returns", text: "The feelings may come back. Each time, bring them to God and release the debt again." },
         ],
@@ -5659,8 +5659,8 @@ export const POSTS: Post[] = [
     slug: "what-is-the-gospel",
     title: "What Is the Gospel? The Good News of Jesus in Plain Words",
     description:
-      "What the Gospel actually is, in plain words: who God is, what went wrong, what Jesus did, and how to respond — plus what the Gospel is not, and how to explain it in a minute.",
-    tldr: "The Gospel is the good news that God, who made us and loves us, sent His Son Jesus to rescue us. We have all turned away from God, and sin separates us from Him. Jesus lived the life we couldn't, died on the cross in our place, and rose again. Anyone who turns from sin and trusts Him as Lord is forgiven and given new, eternal life — as a gift.",
+      "What the Gospel actually is, in plain words: who God is, what went wrong, what Jesus did, and how to respond, plus what the Gospel is not, and how to explain it in a minute.",
+    tldr: "The Gospel is the good news that God, who made us and loves us, sent His Son Jesus to rescue us. We have all turned away from God, and sin separates us from Him. Jesus lived the life we couldn't, died on the cross in our place, and rose again. Anyone who turns from sin and trusts Him as Lord is forgiven and given new, eternal life, as a gift.",
     date: "2026-11-11",
     category: "Evangelism",
     eyebrow: "The basics",
@@ -5677,7 +5677,7 @@ export const POSTS: Post[] = [
     faq: [
       {
         q: "What is the Gospel in one sentence?",
-        a: "The Gospel is the good news that Jesus Christ, the Son of God, died for our sins and rose again, so that everyone who turns from sin and trusts Him as Lord is forgiven, made new and brought home to God — as a free gift.",
+        a: "The Gospel is the good news that Jesus Christ, the Son of God, died for our sins and rose again, so that everyone who turns from sin and trusts Him as Lord is forgiven, made new and brought home to God, as a free gift.",
       },
       {
         q: "What does the word gospel mean?",
@@ -5685,7 +5685,7 @@ export const POSTS: Post[] = [
       },
       {
         q: "What are the four Gospels?",
-        a: "Matthew, Mark, Luke and John — the first four books of the New Testament. Each tells the story of Jesus' life, death and resurrection. They are called Gospels because they tell the good news. John is often recommended as the best place to start reading.",
+        a: "Matthew, Mark, Luke and John: the first four books of the New Testament. Each tells the story of Jesus' life, death and resurrection. They are called Gospels because they tell the good news. John is often recommended as the best place to start reading.",
       },
       {
         q: "How do I respond to the Gospel?",
@@ -5695,7 +5695,7 @@ export const POSTS: Post[] = [
     body: [
       {
         t: "p",
-        text: "Christians use the word all the time — Gospel music, Gospel preaching, the Gospel of John, a Gospel festival. But ask ten people what the Gospel actually <em>is</em> and you might get ten different answers. Here it is in plain words.",
+        text: "Christians use the word all the time: Gospel music, Gospel preaching, the Gospel of John, a Gospel festival. But ask ten people what the Gospel actually <em>is</em> and you might get ten different answers. Here it is in plain words.",
       },
 
       { t: "h2", text: "The short answer" },
@@ -5719,7 +5719,7 @@ export const POSTS: Post[] = [
         items: [
           {
             title: "God made us, and loves us",
-            text: "We aren't accidents. God created us to know Him and to enjoy life with Him — and He still loves the world He made (John 3:16).",
+            text: "We aren't accidents. God created us to know Him and to enjoy life with Him, and He still loves the world He made (John 3:16).",
           },
           {
             title: "We turned away",
@@ -5731,7 +5731,7 @@ export const POSTS: Post[] = [
           },
           {
             title: "We respond by turning and trusting",
-            text: "Forgiveness and new life are a gift, received by repenting — turning from sin — and believing in Jesus as Lord. Anyone can receive it, whatever they have done (Romans 10:9).",
+            text: "Forgiveness and new life are a gift, received by repenting (turning from sin) and believing in Jesus as Lord. Anyone can receive it, whatever they have done (Romans 10:9).",
           },
         ],
       },
@@ -5741,7 +5741,7 @@ export const POSTS: Post[] = [
         t: "list",
         items: [
           "<strong>Not \"be a good person.\"</strong> Nobody is good enough, and the Gospel never asks us to be. It offers grace to people who aren't.",
-          "<strong>Not just a ticket to heaven.</strong> It is about being reconciled to God now — forgiven, adopted into His family and changed by His Spirit — as well as forever.",
+          "<strong>Not just a ticket to heaven.</strong> It is about being reconciled to God now (forgiven, adopted into His family and changed by His Spirit) as well as forever.",
           "<strong>Not a self-improvement plan.</strong> Change follows, but it is the fruit of the good news, not the price of it.",
           "<strong>Not only for religious people.</strong> Jesus was famous for welcoming the people religion had written off (Luke 15:1–2).",
         ],
@@ -5759,7 +5759,7 @@ export const POSTS: Post[] = [
       },
       {
         t: "p",
-        text: "That is why Christians want to share it. Not to win an argument or fill a building, but because good news is meant to be told — which is the whole heart of a <a href=\"/blog/what-actually-happens-at-a-jesus-festival\">Jesus Festival</a>.",
+        text: "That is why Christians want to share it. Not to win an argument or fill a building, but because good news is meant to be told, which is the whole heart of a <a href=\"/blog/what-actually-happens-at-a-jesus-festival\">Jesus Festival</a>.",
       },
 
       { t: "h2", text: "How to explain it in a minute" },
@@ -5774,12 +5774,12 @@ export const POSTS: Post[] = [
           "God made us to know Him, and He loves us.",
           "But we've all gone our own way, and that cuts us off from Him.",
           "Jesus died in our place and rose again, so we can be forgiven and brought back.",
-          "Anyone who turns to Him and trusts Him receives that as a gift — would you like to?",
+          "Anyone who turns to Him and trusts Him receives that as a gift. Would you like to?",
         ],
       },
       {
         t: "p",
-        text: "Then stop and listen. Add a sentence about what Jesus has done in your own life — see <a href=\"/blog/how-to-share-your-testimony\">how to share your testimony</a> — and if they want to respond, <a href=\"/blog/how-to-lead-someone-to-christ\">here is how to lead someone to Christ</a>.",
+        text: "Then stop and listen. Add a sentence about what Jesus has done in your own life (see <a href=\"/blog/how-to-share-your-testimony\">how to share your testimony</a>), and if they want to respond, <a href=\"/blog/how-to-lead-someone-to-christ\">here is how to lead someone to Christ</a>.",
       },
 
       { t: "h2", text: "How to respond" },
@@ -5795,7 +5795,7 @@ export const POSTS: Post[] = [
       {
         t: "callout",
         title: "Ready to respond?",
-        text: "You can talk to God right now, in your own words. Know Jesus walks through it simply and honestly — including a prayer you can pray and what to do next.",
+        text: "You can talk to God right now, in your own words. Know Jesus walks through it simply and honestly, including a prayer you can pray and what to do next.",
         href: "/know-jesus",
         cta: "Know Jesus",
       },
@@ -5806,7 +5806,7 @@ export const POSTS: Post[] = [
     title: "What Is the True Meaning of Christmas?",
     description:
       "Beneath the lights and the shopping, Christmas is about one astonishing claim: God came near. The real meaning of Christmas, where its traditions point, and how to share it this year.",
-    tldr: "The true meaning of Christmas is that God came near. Christians celebrate the birth of Jesus — God the Son becoming a human being — who came to rescue the world from sin and bring people back to God. The Bible calls Him Immanuel, \"God with us.\" Gifts, lights and gatherings point to that greater gift: a Saviour, given in love.",
+    tldr: "The true meaning of Christmas is that God came near. Christians celebrate the birth of Jesus (God the Son becoming a human being), who came to rescue the world from sin and bring people back to God. The Bible calls Him Immanuel, \"God with us.\" Gifts, lights and gatherings point to that greater gift: a Saviour, given in love.",
     date: "2026-11-11",
     updated: "2026-12-08",
     category: "Outreach",
@@ -5823,11 +5823,11 @@ export const POSTS: Post[] = [
     faq: [
       {
         q: "What is the true meaning of Christmas?",
-        a: "Christmas celebrates the birth of Jesus Christ — God the Son becoming human. The Bible calls Him Immanuel, which means God with us (Matthew 1:23). He came to save people from their sins and bring them back to God, which is why the angels called it good news of great joy for all people.",
+        a: "Christmas celebrates the birth of Jesus Christ: God the Son becoming human. The Bible calls Him Immanuel, which means God with us (Matthew 1:23). He came to save people from their sins and bring them back to God, which is why the angels called it good news of great joy for all people.",
       },
       {
         q: "Was Jesus really born on December 25?",
-        a: "The Bible doesn't give a date. Christians have celebrated Jesus' birth on December 25 since at least the fourth century. The date isn't the point; the event is — Jesus' birth is a historical claim, and the reason for the celebration.",
+        a: "The Bible doesn't give a date. Christians have celebrated Jesus' birth on December 25 since at least the fourth century. The date isn't the point; the event is. Jesus' birth is a historical claim, and the reason for the celebration.",
       },
       {
         q: "What does Immanuel mean?",
@@ -5835,7 +5835,7 @@ export const POSTS: Post[] = [
       },
       {
         q: "How can I share the meaning of Christmas with others?",
-        a: "Invite someone to a Christmas service or carol event — many people are more open to an invitation at Christmas than at any other time of year. Include them at your table, give a Gospel of Luke with a card, and be ready to say simply why Jesus' birth matters to you.",
+        a: "Invite someone to a Christmas service or carol event. Many people are more open to an invitation at Christmas than at any other time of year. Include them at your table, give a Gospel of Luke with a card, and be ready to say simply why Jesus' birth matters to you.",
       },
     ],
     body: [
@@ -5847,7 +5847,7 @@ export const POSTS: Post[] = [
       { t: "h2", text: "The short answer" },
       {
         t: "p",
-        text: "Christmas is the celebration of the birth of Jesus — and Christians believe He wasn't just a good teacher born in humble circumstances, but God the Son taking on human flesh. Theologians call this the <em>incarnation</em>, from the Latin for \"in flesh.\"",
+        text: "Christmas is the celebration of the birth of Jesus, and Christians believe He wasn't just a good teacher born in humble circumstances, but God the Son taking on human flesh. Theologians call this the <em>incarnation</em>, from the Latin for \"in flesh.\"",
       },
       {
         t: "scripture",
@@ -5858,11 +5858,11 @@ export const POSTS: Post[] = [
       { t: "h2", text: "God with us" },
       {
         t: "p",
-        text: "Centuries before Bethlehem, the prophet Isaiah promised a child who would be called <em>Immanuel</em> — \"God with us.\" Matthew's Gospel says that promise was fulfilled in Jesus (Matthew 1:23).",
+        text: "Centuries before Bethlehem, the prophet Isaiah promised a child who would be called <em>Immanuel</em>: \"God with us.\" Matthew's Gospel says that promise was fulfilled in Jesus (Matthew 1:23).",
       },
       {
         t: "p",
-        text: "That changes how we see God. He isn't an absent landlord or a distant idea. He entered our world at its most ordinary and vulnerable — a baby, a borrowed manger, a working family, an occupied country.",
+        text: "That changes how we see God. He isn't an absent landlord or a distant idea. He entered our world at its most ordinary and vulnerable: a baby, a borrowed manger, a working family, an occupied country.",
       },
 
       { t: "h2", text: "Why He came" },
@@ -5877,13 +5877,13 @@ export const POSTS: Post[] = [
       },
       {
         t: "p",
-        text: "The manger points to the cross. Jesus came to live the life we couldn't and to die the death we deserved, then rise again — so that anyone who trusts Him can be forgiven and brought home to God. That is <a href=\"/blog/what-is-the-gospel\">the Gospel</a>, and Christmas is where it begins.",
+        text: "The manger points to the cross. Jesus came to live the life we couldn't and to die the death we deserved, then rise again, so that anyone who trusts Him can be forgiven and brought home to God. That is <a href=\"/blog/what-is-the-gospel\">the Gospel</a>, and Christmas is where it begins.",
       },
 
       { t: "h2", text: "Good news for everyone" },
       {
         t: "p",
-        text: "The first people to hear about Jesus' birth weren't kings or priests. They were shepherds on a night shift — ordinary, overlooked workers.",
+        text: "The first people to hear about Jesus' birth weren't kings or priests. They were shepherds on a night shift: ordinary, overlooked workers.",
       },
       {
         t: "scripture",
@@ -5903,16 +5903,16 @@ export const POSTS: Post[] = [
       {
         t: "list",
         items: [
-          "<strong>Gifts</strong> echo the wise men's gifts to Jesus (Matthew 2:11) — and the greater gift: \"Thanks be to God for his inexpressible gift!\" (2 Corinthians 9:15)",
+          "<strong>Gifts</strong> echo the wise men's gifts to Jesus (Matthew 2:11), and the greater gift: \"Thanks be to God for his inexpressible gift!\" (2 Corinthians 9:15)",
           "<strong>Lights</strong> recall Jesus as \"the light of the world\" (John 8:12), shining into a dark season",
           "<strong>The star</strong> remembers the one that led the wise men to Him",
-          "<strong>Carols</strong> retell the story in song, often with remarkable theology — listen to the words of \"Hark! The Herald Angels Sing\"",
+          "<strong>Carols</strong> retell the story in song, often with remarkable theology. Listen to the words of \"Hark! The Herald Angels Sing\"",
           "<strong>A shared table</strong> reflects a God who welcomes outsiders in",
         ],
       },
       {
         t: "p",
-        text: "And the four weeks before Christmas — <a href=\"/blog/what-is-advent\">Advent</a> — are a season of preparing your heart for it all.",
+        text: "And the four weeks before Christmas (<a href=\"/blog/what-is-advent\">Advent</a>) are a season of preparing your heart for it all.",
       },
 
       { t: "h2", text: "How to keep Christ at the centre this year" },
@@ -5921,7 +5921,7 @@ export const POSTS: Post[] = [
         items: [
           {
             title: "Read the story",
-            text: "Read Luke 1–2 and Matthew 1–2 before the big day — alone, or aloud with family. It takes less than half an hour. Or follow <a href=\"/resources/christmas-story-reading-plan\">the Christmas story in 12 days</a> (<a href=\"/blog/where-is-the-christmas-story-in-the-bible\">every passage explained</a>).",
+            text: "Read Luke 1–2 and Matthew 1–2 before the big day, alone, or aloud with family. It takes less than half an hour. Or follow <a href=\"/resources/christmas-story-reading-plan\">the Christmas story in 12 days</a> (<a href=\"/blog/where-is-the-christmas-story-in-the-bible\">every passage explained</a>).",
           },
           {
             title: "Pray through Advent",
@@ -5946,7 +5946,7 @@ export const POSTS: Post[] = [
       },
       {
         t: "p",
-        text: "Leading a church? See <a href=\"/blog/christmas-outreach-ideas-for-churches\">Christmas outreach ideas</a> and <a href=\"/blog/how-to-invite-someone-to-church-at-christmas\">how to invite someone to church at Christmas</a>. And if you are exploring faith yourself, the best Christmas gift there is can be received today — <a href=\"/know-jesus\">here's how</a>.",
+        text: "Leading a church? See <a href=\"/blog/christmas-outreach-ideas-for-churches\">Christmas outreach ideas</a> and <a href=\"/blog/how-to-invite-someone-to-church-at-christmas\">how to invite someone to church at Christmas</a>. And if you are exploring faith yourself, the best Christmas gift there is can be received today: <a href=\"/know-jesus\">here's how</a>.",
       },
     ],
   },
@@ -5954,8 +5954,8 @@ export const POSTS: Post[] = [
     slug: "how-to-answer-hard-questions-about-faith",
     title: "How to Answer Hard Questions About Your Faith (Without Winning Arguments)",
     description:
-      "Suffering, other religions, the Bible, hypocrisy in the church: how to respond to the hard questions people ask about Christianity — honestly, humbly and with the Gospel at the centre.",
-    tldr: "Listen first and ask what's behind the question. Answer honestly, admit what you don't know, and offer to find out. Point to Jesus — His life, death and resurrection — rather than trying to win the argument. Respond with gentleness and respect (1 Peter 3:15), and remember that people are rarely argued into faith but often loved and patiently helped towards it.",
+      "Suffering, other religions, the Bible, hypocrisy in the church: how to respond to the hard questions people ask about Christianity: honestly, humbly and with the Gospel at the centre.",
+    tldr: "Listen first and ask what's behind the question. Answer honestly, admit what you don't know, and offer to find out. Point to Jesus (His life, death and resurrection) rather than trying to win the argument. Respond with gentleness and respect (1 Peter 3:15), and remember that people are rarely argued into faith but often loved and patiently helped towards it.",
     date: "2026-11-11",
     category: "Evangelism",
     eyebrow: "Sharing your faith",
@@ -5972,25 +5972,25 @@ export const POSTS: Post[] = [
     faq: [
       {
         q: "What is apologetics?",
-        a: "Apologetics is giving reasons for the Christian faith. The word comes from the Greek apologia, a reasoned defence — the word Peter uses in 1 Peter 3:15. It isn't apologising; it's explaining why Christianity is true and makes sense, with gentleness and respect.",
+        a: "Apologetics is giving reasons for the Christian faith. The word comes from the Greek apologia, a reasoned defence, the word Peter uses in 1 Peter 3:15. It isn't apologising; it's explaining why Christianity is true and makes sense, with gentleness and respect.",
       },
       {
         q: "What should I say if I don't know the answer?",
-        a: "Say so. \"That's a great question — I don't know, but I'd love to find out and come back to you\" is honest and builds trust. Then actually follow up. Admitting the limits of your knowledge is far more persuasive than bluffing.",
+        a: "Say so. \"That's a great question. I don't know, but I'd love to find out and come back to you\" is honest and builds trust. Then actually follow up. Admitting the limits of your knowledge is far more persuasive than bluffing.",
       },
       {
         q: "How do Christians answer why God allows suffering?",
-        a: "Carefully and humbly. Christians point out that God gave people real freedom, that the world is broken by sin, and that God hasn't stayed distant from pain — in Jesus He suffered alongside us and for us, and promises a day when He will wipe away every tear (Revelation 21:4). With someone who is hurting, listening and lament often matter more than explanations.",
+        a: "Carefully and humbly. Christians point out that God gave people real freedom, that the world is broken by sin, and that God hasn't stayed distant from pain: in Jesus He suffered alongside us and for us, and promises a day when He will wipe away every tear (Revelation 21:4). With someone who is hurting, listening and lament often matter more than explanations.",
       },
       {
         q: "Do I need to be an expert to share my faith?",
-        a: "No. You need to know Jesus and be willing to tell what He has done for you. Your own story is something nobody can argue with. Learn a little over time, but don't wait until you have every answer — nobody ever does.",
+        a: "No. You need to know Jesus and be willing to tell what He has done for you. Your own story is something nobody can argue with. Learn a little over time, but don't wait until you have every answer. Nobody ever does.",
       },
     ],
     body: [
       {
         t: "p",
-        text: "You start sharing your faith and someone asks: <em>\"But why would a loving God allow suffering?\"</em> Your mind goes blank. Most Christians know the feeling — and it keeps many from talking about Jesus at all. The good news: you don't need to be a philosopher to answer well.",
+        text: "You start sharing your faith and someone asks: <em>\"But why would a loving God allow suffering?\"</em> Your mind goes blank. Most Christians know the feeling, and it keeps many from talking about Jesus at all. The good news: you don't need to be a philosopher to answer well.",
       },
 
       { t: "h2", text: "Start with the right goal" },
@@ -6010,7 +6010,7 @@ export const POSTS: Post[] = [
         items: [
           {
             title: "Listen for the question behind the question",
-            text: "\"Why does God allow suffering?\" might be an academic puzzle — or it might mean \"My mum died last year.\" Ask gently: \"Is that something you've been through?\"",
+            text: "\"Why does God allow suffering?\" might be an academic puzzle, or it might mean \"My mum died last year.\" Ask gently: \"Is that something you've been through?\"",
           },
           {
             title: "Ask before you answer",
@@ -6018,7 +6018,7 @@ export const POSTS: Post[] = [
           },
           {
             title: "Be honest about what you don't know",
-            text: "\"I don't know — let me find out\" builds more trust than a confident guess. Then follow up.",
+            text: "\"I don't know, let me find out\" builds more trust than a confident guess. Then follow up.",
           },
           {
             title: "Bring it back to Jesus",
@@ -6034,27 +6034,27 @@ export const POSTS: Post[] = [
       { t: "h2", text: "Common questions, and where to begin" },
       {
         t: "p",
-        text: "These aren't scripts. They are starting points — short, honest ways into questions people genuinely ask.",
+        text: "These aren't scripts. They are starting points: short, honest ways into questions people genuinely ask.",
       },
       { t: "h3", text: "\"Why does God allow suffering?\"" },
       {
         t: "p",
-        text: "It is the hardest question, and the Bible doesn't dodge it — whole books like Job and many of the Psalms wrestle with it. Christians point to a world broken by sin, to the real freedom God gave people, and above all to the cross: God didn't watch suffering from a distance but entered it in Jesus. He promises a day when \"he will wipe away every tear\" (Revelation 21:4). With someone in pain, listen and grieve with them first (Romans 12:15).",
+        text: "It is the hardest question, and the Bible doesn't dodge it: whole books like Job and many of the Psalms wrestle with it. Christians point to a world broken by sin, to the real freedom God gave people, and above all to the cross: God didn't watch suffering from a distance but entered it in Jesus. He promises a day when \"he will wipe away every tear\" (Revelation 21:4). With someone in pain, listen and grieve with them first (Romans 12:15).",
       },
       { t: "h3", text: "\"Aren't all religions basically the same?\"" },
       {
         t: "p",
-        text: "Respectfully, they make very different claims — about who God is, what is wrong with us and how it is fixed. Most religions describe what we must do to reach God. The Gospel says God came to reach us, by grace (Ephesians 2:8–9). Jesus' claim was unique: \"I am the way, and the truth, and the life\" (John 14:6). Take people to what He said.",
+        text: "Respectfully, they make very different claims: about who God is, what is wrong with us and how it is fixed. Most religions describe what we must do to reach God. The Gospel says God came to reach us, by grace (Ephesians 2:8–9). Jesus' claim was unique: \"I am the way, and the truth, and the life\" (John 14:6). Take people to what He said.",
       },
       { t: "h3", text: "\"Can I really trust the Bible?\"" },
       {
         t: "p",
-        text: "Invite them to read it for themselves, starting with one of the Gospels — Luke says he wrote his after carefully investigating eyewitness accounts (Luke 1:1–4). Many sceptics have started reading to disprove it and ended up meeting Jesus. A short read together often does more than a long debate.",
+        text: "Invite them to read it for themselves, starting with one of the Gospels. Luke says he wrote his after carefully investigating eyewitness accounts (Luke 1:1–4). Many sceptics have started reading to disprove it and ended up meeting Jesus. A short read together often does more than a long debate.",
       },
       { t: "h3", text: "\"The church is full of hypocrites.\"" },
       {
         t: "p",
-        text: "Often it's fair to say: \"You're right, and I'm sorry for how Christians have hurt you.\" Then gently separate Jesus from His followers. The church isn't a museum for good people but a hospital for broken ones — and Jesus Himself had harsh words for religious hypocrisy (Matthew 23).",
+        text: "Often it's fair to say: \"You're right, and I'm sorry for how Christians have hurt you.\" Then gently separate Jesus from His followers. The church isn't a museum for good people but a hospital for broken ones, and Jesus Himself had harsh words for religious hypocrisy (Matthew 23).",
       },
       { t: "h3", text: "\"Did Jesus really rise from the dead?\"" },
       {
@@ -6065,13 +6065,13 @@ export const POSTS: Post[] = [
       { t: "h2", text: "When the question is really a wall" },
       {
         t: "p",
-        text: "Sometimes a question is a sincere search; sometimes it's a way to keep God at arm's length. You can kindly ask: \"If I could answer that to your satisfaction, would you be ready to follow Jesus?\" If not, the question may not be the real issue — and that is something only prayer and the Holy Spirit can reach.",
+        text: "Sometimes a question is a sincere search; sometimes it's a way to keep God at arm's length. You can kindly ask: \"If I could answer that to your satisfaction, would you be ready to follow Jesus?\" If not, the question may not be the real issue, and that is something only prayer and the Holy Spirit can reach.",
       },
 
       { t: "h2", text: "Your story still matters most" },
       {
         t: "p",
-        text: "Arguments can be debated. What Jesus has done in your life can't. Have a short version of <a href=\"/blog/how-to-share-your-testimony\">your testimony</a> ready, and know how to explain <a href=\"/blog/what-is-the-gospel\">the Gospel</a> simply. If you're quieter by nature, read <a href=\"/blog/evangelism-for-introverts\">evangelism for introverts</a> — thoughtful listeners are often the best at this.",
+        text: "Arguments can be debated. What Jesus has done in your life can't. Have a short version of <a href=\"/blog/how-to-share-your-testimony\">your testimony</a> ready, and know how to explain <a href=\"/blog/what-is-the-gospel\">the Gospel</a> simply. If you're quieter by nature, read <a href=\"/blog/evangelism-for-introverts\">evangelism for introverts</a>: thoughtful listeners are often the best at this.",
       },
       {
         t: "callout",
@@ -6086,7 +6086,7 @@ export const POSTS: Post[] = [
     slug: "who-is-jesus",
     title: "Who Is Jesus? A Clear, Honest Introduction",
     description:
-      "Who was Jesus of Nazareth — and who did He say He was? The historical Jesus, His claims, His death and resurrection, why He still matters, and how to know Him personally.",
+      "Who was Jesus of Nazareth, and who did He say He was? The historical Jesus, His claims, His death and resurrection, why He still matters, and how to know Him personally.",
     tldr: "Jesus of Nazareth was a Jewish teacher from first-century Galilee, crucified under the Roman governor Pontius Pilate around AD 30–33. Christians believe He is far more: the Son of God, fully God and fully human, who died for the sins of the world and rose from the dead. He claimed to be the way to God, and He invites everyone to follow Him.",
     date: "2026-11-16",
     category: "Evangelism",
@@ -6108,15 +6108,15 @@ export const POSTS: Post[] = [
       },
       {
         q: "Did Jesus claim to be God?",
-        a: "Yes, in both words and actions. He forgave sins (Mark 2:5–7), accepted worship (John 20:28), said \"before Abraham was, I am\" (John 8:58) and \"I and the Father are one\" (John 10:30). His opponents understood the claim — it is why they accused Him of blasphemy.",
+        a: "Yes, in both words and actions. He forgave sins (Mark 2:5–7), accepted worship (John 20:28), said \"before Abraham was, I am\" (John 8:58) and \"I and the Father are one\" (John 10:30). His opponents understood the claim; it is why they accused Him of blasphemy.",
       },
       {
         q: "What does Son of God mean?",
-        a: "It doesn't mean God had a child in a human way. It means Jesus shares God's own nature and has a unique, eternal relationship with the Father. Christians believe there is one God in three persons — Father, Son and Holy Spirit — and that the Son became human in Jesus.",
+        a: "It doesn't mean God had a child in a human way. It means Jesus shares God's own nature and has a unique, eternal relationship with the Father. Christians believe there is one God in three persons (Father, Son and Holy Spirit) and that the Son became human in Jesus.",
       },
       {
         q: "How can I know Jesus personally?",
-        a: "By turning to Him and trusting Him. Read one of the Gospels — John is a good start — and talk to Him honestly in prayer. If you're ready to follow Him, tell Him so in your own words. Know Jesus explains it simply, including what to do next.",
+        a: "By turning to Him and trusting Him. Read one of the Gospels (John is a good start) and talk to Him honestly in prayer. If you're ready to follow Him, tell Him so in your own words. Know Jesus explains it simply, including what to do next.",
       },
     ],
     body: [
@@ -6128,13 +6128,13 @@ export const POSTS: Post[] = [
       { t: "h2", text: "The short answer" },
       {
         t: "p",
-        text: "<strong>Jesus of Nazareth</strong> was a Jewish teacher from Galilee, born around 4 BC and crucified in Jerusalem under the Roman governor Pontius Pilate around AD 30–33. <strong>Christians believe He is the Son of God</strong> — fully God and fully human — who died for the sins of the world and rose from the dead three days later.",
+        text: "<strong>Jesus of Nazareth</strong> was a Jewish teacher from Galilee, born around 4 BC and crucified in Jerusalem under the Roman governor Pontius Pilate around AD 30–33. <strong>Christians believe He is the Son of God</strong>, fully God and fully human, who died for the sins of the world and rose from the dead three days later.",
       },
 
       { t: "h2", text: "The Jesus of history" },
       {
         t: "p",
-        text: "Jesus isn't a legend from a vague and distant past. He lived in a known time and place, under named rulers. The four Gospels — Matthew, Mark, Luke and John — were written within living memory of the events, and Luke says he carefully investigated eyewitness accounts (Luke 1:1–4).",
+        text: "Jesus isn't a legend from a vague and distant past. He lived in a known time and place, under named rulers. The four Gospels (Matthew, Mark, Luke and John) were written within living memory of the events, and Luke says he carefully investigated eyewitness accounts (Luke 1:1–4).",
       },
       {
         t: "p",
@@ -6145,10 +6145,10 @@ export const POSTS: Post[] = [
       {
         t: "list",
         items: [
-          "<strong>The Kingdom of God has come near</strong> — God's reign arriving in Him (Mark 1:15). See <a href=\"/blog/what-is-the-kingdom-of-god\">what is the Kingdom of God?</a>",
+          "<strong>The Kingdom of God has come near</strong>: God's reign arriving in Him (Mark 1:15). See <a href=\"/blog/what-is-the-kingdom-of-god\">what is the Kingdom of God?</a>",
           "<strong>God is a Father</strong> who seeks the lost, like a shepherd searching for one sheep (Luke 15)",
-          "<strong>Love God with everything, and your neighbour as yourself</strong> — even your enemies (Matthew 22:37–39; 5:44)",
-          "<strong>You must be born again</strong> — a new start that only God can give (John 3:3)",
+          "<strong>Love God with everything, and your neighbour as yourself</strong>, even your enemies (Matthew 22:37–39; 5:44)",
+          "<strong>You must be born again</strong>: a new start that only God can give (John 3:3)",
           "<strong>He came to serve</strong>, \"and to give his life as a ransom for many\" (Mark 10:45)",
         ],
       },
@@ -6162,7 +6162,7 @@ export const POSTS: Post[] = [
         t: "list",
         items: [
           "\"I am the bread of life\" (John 6:35) and \"I am the light of the world\" (John 8:12)",
-          "\"Before Abraham was, I am\" (John 8:58) — using the name God gave Himself at the burning bush",
+          "\"Before Abraham was, I am\" (John 8:58), using the name God gave Himself at the burning bush",
           "\"I and the Father are one\" (John 10:30)",
           "\"I am the resurrection and the life\" (John 11:25)",
           "\"I am the way, and the truth, and the life. No one comes to the Father except through me\" (John 14:6)",
@@ -6170,29 +6170,29 @@ export const POSTS: Post[] = [
       },
       {
         t: "p",
-        text: "He also forgave sins (Mark 2:5–7) and accepted worship (John 20:28) — things only God can rightly do. His opponents understood exactly what He meant, which is why they accused Him of blasphemy.",
+        text: "He also forgave sins (Mark 2:5–7) and accepted worship (John 20:28), things only God can rightly do. His opponents understood exactly what He meant, which is why they accused Him of blasphemy.",
       },
 
       { t: "h2", text: "Liar, lunatic or Lord?" },
       {
         t: "p",
-        text: "C.S. Lewis famously argued that Jesus' claims leave us fewer options than we'd like. A man who said what Jesus said, if it weren't true, would hardly be a merely <em>good</em> teacher. Either He was deceiving people, or He was deceived about Himself — or He is who He said He is. Many people who set out to admire Jesus from a safe distance find that His claims won't let them.",
+        text: "C.S. Lewis famously argued that Jesus' claims leave us fewer options than we'd like. A man who said what Jesus said, if it weren't true, would hardly be a merely <em>good</em> teacher. Either He was deceiving people, or He was deceived about Himself, or He is who He said He is. Many people who set out to admire Jesus from a safe distance find that His claims won't let them.",
       },
 
       { t: "h2", text: "Why He died, and why the resurrection matters" },
       {
         t: "p",
-        text: "Jesus wasn't a victim caught by surprise. He said repeatedly that He would be handed over, killed and raised on the third day (Mark 8:31). Christians believe He died in our place, taking the penalty for our sin — read <a href=\"/blog/why-did-jesus-die\">why did Jesus die?</a> — and that God raised Him from the dead.",
+        text: "Jesus wasn't a victim caught by surprise. He said repeatedly that He would be handed over, killed and raised on the third day (Mark 8:31). Christians believe He died in our place, taking the penalty for our sin (read <a href=\"/blog/why-did-jesus-die\">why did Jesus die?</a>) and that God raised Him from the dead.",
       },
       {
         t: "p",
-        text: "Everything rests on that resurrection. Paul writes that if Christ has not been raised, faith is futile (1 Corinthians 15:17). But he also lists hundreds of people who saw Jesus alive (1 Corinthians 15:3–8), many still living when he wrote — and the first followers went from hiding in fear to proclaiming it publicly at the cost of their lives.",
+        text: "Everything rests on that resurrection. Paul writes that if Christ has not been raised, faith is futile (1 Corinthians 15:17). But he also lists hundreds of people who saw Jesus alive (1 Corinthians 15:3–8), many still living when he wrote, and the first followers went from hiding in fear to proclaiming it publicly at the cost of their lives.",
       },
 
       { t: "h2", text: "Why He still matters" },
       {
         t: "p",
-        text: "If Jesus is who He said He is, He is not just someone to learn about but Someone to know. He offers forgiveness, a new life, a family, and a hope that doesn't end at the grave — to anyone, whatever their past. That is <a href=\"/blog/what-is-the-gospel\">the Gospel</a>.",
+        text: "If Jesus is who He said He is, He is not just someone to learn about but Someone to know. He offers forgiveness, a new life, a family, and a hope that doesn't end at the grave, to anyone, whatever their past. That is <a href=\"/blog/what-is-the-gospel\">the Gospel</a>.",
       },
       {
         t: "scripture",
@@ -6204,10 +6204,10 @@ export const POSTS: Post[] = [
       {
         t: "steps",
         items: [
-          { title: "Read a Gospel", text: "Start with John — 21 short chapters. It was written \"so that you may believe that Jesus is the Christ, the Son of God\" (John 20:31)." },
+          { title: "Read a Gospel", text: "Start with John: 21 short chapters. It was written \"so that you may believe that Jesus is the Christ, the Son of God\" (John 20:31)." },
           { title: "Ask Him honestly", text: "Something as simple as \"Jesus, if You're real, show me\" is a real prayer." },
           { title: "Talk with a Christian you trust", text: "Ask your questions out loud. Good questions deserve good conversations." },
-          { title: "Visit a church", text: "See Jesus' followers up close — imperfect people learning to follow Him together." },
+          { title: "Visit a church", text: "See Jesus' followers up close: imperfect people learning to follow Him together." },
         ],
       },
       {
@@ -6223,8 +6223,8 @@ export const POSTS: Post[] = [
     slug: "why-did-jesus-die",
     title: "Why Did Jesus Die? The Meaning of the Cross",
     description:
-      "Why did Jesus have to die — and what does His death on the cross actually do? The meaning of the cross in plain words: sin, substitution, love, the resurrection, and what it means for you.",
-    tldr: "Jesus died to rescue us from sin and bring us back to God. The Bible teaches that sin separates us from a holy God and deserves judgement. On the cross Jesus took that judgement in our place — the innocent for the guilty — so that anyone who trusts Him is forgiven. His death shows God's love and justice together, and His resurrection proves it worked.",
+      "Why did Jesus have to die, and what does His death on the cross actually do? The meaning of the cross in plain words: sin, substitution, love, the resurrection, and what it means for you.",
+    tldr: "Jesus died to rescue us from sin and bring us back to God. The Bible teaches that sin separates us from a holy God and deserves judgement. On the cross Jesus took that judgement in our place (the innocent for the guilty) so that anyone who trusts Him is forgiven. His death shows God's love and justice together, and His resurrection proves it worked.",
     date: "2026-11-16",
     category: "Evangelism",
     eyebrow: "The basics",
@@ -6248,7 +6248,7 @@ export const POSTS: Post[] = [
       },
       {
         q: "Who killed Jesus?",
-        a: "Historically, He was condemned by the Jewish religious leaders of the time and executed by the Roman authorities under Pontius Pilate. But the Bible's deeper answer is that Jesus laid down His life willingly (John 10:18), for the sins of all people — so no group can be blamed, and everyone is invited to be forgiven.",
+        a: "Historically, He was condemned by the Jewish religious leaders of the time and executed by the Roman authorities under Pontius Pilate. But the Bible's deeper answer is that Jesus laid down His life willingly (John 10:18), for the sins of all people, so no group can be blamed, and everyone is invited to be forgiven.",
       },
       {
         q: "Did Jesus stay dead?",
@@ -6258,13 +6258,13 @@ export const POSTS: Post[] = [
     body: [
       {
         t: "p",
-        text: "The cross is the best-known symbol in the world. It hangs in churches, on necklaces and on hillsides. But it was a Roman instrument of execution — so why would Christians put it at the centre of their faith? Because they believe that on it, Jesus did something no one else could.",
+        text: "The cross is the best-known symbol in the world. It hangs in churches, on necklaces and on hillsides. But it was a Roman instrument of execution, so why would Christians put it at the centre of their faith? Because they believe that on it, Jesus did something no one else could.",
       },
 
       { t: "h2", text: "The short answer" },
       {
         t: "p",
-        text: "<strong>Jesus died to rescue us from sin and bring us back to God.</strong> He took the judgement our sin deserved, in our place, so that anyone who trusts Him can be forgiven — completely and freely.",
+        text: "<strong>Jesus died to rescue us from sin and bring us back to God.</strong> He took the judgement our sin deserved, in our place, so that anyone who trusts Him can be forgiven, completely and freely.",
       },
       {
         t: "scripture",
@@ -6275,7 +6275,7 @@ export const POSTS: Post[] = [
       { t: "h2", text: "The problem: sin" },
       {
         t: "p",
-        text: "We all know the world isn't as it should be — and if we're honest, neither are we. The Bible calls this sin: not just bad actions, but a heart turned away from God. \"All have sinned and fall short of the glory of God\" (Romans 3:23).",
+        text: "We all know the world isn't as it should be, and if we're honest, neither are we. The Bible calls this sin: not just bad actions, but a heart turned away from God. \"All have sinned and fall short of the glory of God\" (Romans 3:23).",
       },
       {
         t: "p",
@@ -6294,14 +6294,14 @@ export const POSTS: Post[] = [
       },
       {
         t: "p",
-        text: "Jesus, who never sinned, stood in the place of sinners. \"For our sake he made him to be sin who knew no sin, so that in him we might become the righteousness of God\" (2 Corinthians 5:21). He takes our guilt; we receive His goodness. Theologians call this substitution — the innocent for the guilty.",
+        text: "Jesus, who never sinned, stood in the place of sinners. \"For our sake he made him to be sin who knew no sin, so that in him we might become the righteousness of God\" (2 Corinthians 5:21). He takes our guilt; we receive His goodness. Theologians call this substitution: the innocent for the guilty.",
       },
 
       { t: "h2", text: "What the cross shows us" },
       {
         t: "list",
         items: [
-          "<strong>God's love.</strong> \"God shows his love for us in that while we were still sinners, Christ died for us\" (Romans 5:8). Not after we improved — while we were still far away.",
+          "<strong>God's love.</strong> \"God shows his love for us in that while we were still sinners, Christ died for us\" (Romans 5:8). Not after we improved, while we were still far away.",
           "<strong>God's justice.</strong> Sin is not ignored; it is paid for. At the cross, God is both \"just and the justifier\" of the one who has faith in Jesus (Romans 3:26).",
           "<strong>The cost of forgiveness.</strong> Forgiveness is free to us because it was costly to Him.",
           "<strong>Victory over evil.</strong> The cross disarmed the powers of darkness (Colossians 2:15). What looked like defeat was victory.",
@@ -6328,11 +6328,11 @@ export const POSTS: Post[] = [
       { t: "h2", text: "What it means for you" },
       {
         t: "p",
-        text: "The cross means nothing you have done is beyond forgiveness, and nothing you could do would earn it. It's offered as a gift — received by turning from sin and trusting Jesus as Lord. That is <a href=\"/blog/what-is-grace\">grace</a>, and it is the heart of <a href=\"/blog/what-is-the-gospel\">the Gospel</a>.",
+        text: "The cross means nothing you have done is beyond forgiveness, and nothing you could do would earn it. It's offered as a gift, received by turning from sin and trusting Jesus as Lord. That is <a href=\"/blog/what-is-grace\">grace</a>, and it is the heart of <a href=\"/blog/what-is-the-gospel\">the Gospel</a>.",
       },
       {
         t: "p",
-        text: "Want to go deeper on who Jesus is? Read <a href=\"/blog/who-is-jesus\">who is Jesus?</a> — or if you're ready to respond, you can do it today.",
+        text: "Want to go deeper on who Jesus is? Read <a href=\"/blog/who-is-jesus\">who is Jesus?</a>, or if you're ready to respond, you can do it today.",
       },
       {
         t: "callout",
@@ -6347,8 +6347,8 @@ export const POSTS: Post[] = [
     slug: "is-god-real",
     title: "Is God Real? Honest Reasons People Believe",
     description:
-      "Is there really a God? An honest look at the reasons many thoughtful people believe — the universe, its order, morality, the longing for meaning, and above all Jesus — plus the honest objections, and how to find out for yourself.",
-    tldr: "Christians believe God is real for several reasons that point the same way: a universe that had a beginning, laws finely suited to life, a moral sense we can't shake, a longing for meaning, and above all the life, death and resurrection of Jesus. None of these forces belief, but together they make faith reasonable — and God invites anyone who honestly seeks Him to find Him.",
+      "Is there really a God? An honest look at the reasons many thoughtful people believe (the universe, its order, morality, the longing for meaning, and above all Jesus), plus the honest objections, and how to find out for yourself.",
+    tldr: "Christians believe God is real for several reasons that point the same way: a universe that had a beginning, laws finely suited to life, a moral sense we can't shake, a longing for meaning, and above all the life, death and resurrection of Jesus. None of these forces belief, but together they make faith reasonable, and God invites anyone who honestly seeks Him to find Him.",
     date: "2026-11-17",
     category: "Evangelism",
     eyebrow: "Honest questions",
@@ -6364,11 +6364,11 @@ export const POSTS: Post[] = [
     faq: [
       {
         q: "Can you prove God exists?",
-        a: "Not in the way you prove a maths equation — and most important things in life, like whether someone loves you, aren't proved that way either. Christians point to strong evidence and good reasons that together make belief in God reasonable, and to Jesus as the place where God has shown Himself most clearly.",
+        a: "Not in the way you prove a maths equation, and most important things in life, like whether someone loves you, aren't proved that way either. Christians point to strong evidence and good reasons that together make belief in God reasonable, and to Jesus as the place where God has shown Himself most clearly.",
       },
       {
         q: "Why doesn't God just show Himself?",
-        a: "Christians believe He has — most fully in Jesus, who lived in history and was seen, heard and touched by eyewitnesses (1 John 1:1). God also seems to value a relationship freely chosen rather than forced. He promises that those who seek Him with all their heart will find Him (Jeremiah 29:13).",
+        a: "Christians believe He has, most fully in Jesus, who lived in history and was seen, heard and touched by eyewitnesses (1 John 1:1). God also seems to value a relationship freely chosen rather than forced. He promises that those who seek Him with all their heart will find Him (Jeremiah 29:13).",
       },
       {
         q: "Doesn't science disprove God?",
@@ -6376,25 +6376,25 @@ export const POSTS: Post[] = [
       },
       {
         q: "How can I find out if God is real?",
-        a: "Read one of the Gospels with an open mind — John is a good start — and ask God honestly to show you if He is there. Talk with a Christian you trust and bring your real questions. Many people discover that God was looking for them long before they started looking for Him.",
+        a: "Read one of the Gospels with an open mind (John is a good start) and ask God honestly to show you if He is there. Talk with a Christian you trust and bring your real questions. Many people discover that God was looking for them long before they started looking for Him.",
       },
     ],
     body: [
       {
         t: "p",
-        text: "It might be the biggest question there is. If God is real, it changes everything — where we came from, how we should live, and what happens when we die. If He isn't, that changes everything too. It deserves an honest look.",
+        text: "It might be the biggest question there is. If God is real, it changes everything: where we came from, how we should live, and what happens when we die. If He isn't, that changes everything too. It deserves an honest look.",
       },
 
       { t: "h2", text: "The short answer" },
       {
         t: "p",
-        text: "<strong>Christians believe God is real</strong>, not because of one knock-down proof, but because many lines of evidence point the same way — and because they believe God has shown Himself personally in Jesus. You don't have to switch off your mind to believe. You're invited to use it.",
+        text: "<strong>Christians believe God is real</strong>, not because of one knock-down proof, but because many lines of evidence point the same way, and because they believe God has shown Himself personally in Jesus. You don't have to switch off your mind to believe. You're invited to use it.",
       },
 
       { t: "h2", text: "1. Something rather than nothing" },
       {
         t: "p",
-        text: "Why is there anything at all? Most scientists agree the universe had a beginning. Things that begin to exist have a cause — so what caused the universe? The Bible's first sentence gives an answer: \"In the beginning, God created the heavens and the earth\" (Genesis 1:1).",
+        text: "Why is there anything at all? Most scientists agree the universe had a beginning. Things that begin to exist have a cause, so what caused the universe? The Bible's first sentence gives an answer: \"In the beginning, God created the heavens and the earth\" (Genesis 1:1).",
       },
 
       { t: "h2", text: "2. A universe set up for life" },
@@ -6406,19 +6406,19 @@ export const POSTS: Post[] = [
       { t: "h2", text: "3. Right and wrong are real" },
       {
         t: "p",
-        text: "Almost everyone believes some things are truly wrong — cruelty to children, for example — not just unfashionable. But if there's no God, where does a real, binding moral law come from? Christians believe our sense of right and wrong points to a moral Lawgiver who made us in His image (Romans 2:15).",
+        text: "Almost everyone believes some things are truly wrong (cruelty to children, for example), not just unfashionable. But if there's no God, where does a real, binding moral law come from? Christians believe our sense of right and wrong points to a moral Lawgiver who made us in His image (Romans 2:15).",
       },
 
       { t: "h2", text: "4. The longing for more" },
       {
         t: "p",
-        text: "We long for meaning, love, justice and a home that lasts — and nothing in this world quite satisfies. C.S. Lewis observed that if we find in ourselves a desire no experience in this world can satisfy, the likeliest explanation is that we were made for another world. The Bible says God \"has put eternity into man's heart\" (Ecclesiastes 3:11).",
+        text: "We long for meaning, love, justice and a home that lasts, and nothing in this world quite satisfies. C.S. Lewis observed that if we find in ourselves a desire no experience in this world can satisfy, the likeliest explanation is that we were made for another world. The Bible says God \"has put eternity into man's heart\" (Ecclesiastes 3:11).",
       },
 
       { t: "h2", text: "5. Jesus" },
       {
         t: "p",
-        text: "This is the centre of the Christian answer. Christianity doesn't only argue that a God exists; it claims that God stepped into history as a man. Jesus lived, taught, healed, was crucified under Pontius Pilate, and — His followers testified — rose from the dead. If the resurrection happened, the question of God is settled.",
+        text: "This is the centre of the Christian answer. Christianity doesn't only argue that a God exists; it claims that God stepped into history as a man. Jesus lived, taught, healed, was crucified under Pontius Pilate, and (His followers testified) rose from the dead. If the resurrection happened, the question of God is settled.",
       },
       {
         t: "scripture",
@@ -6433,13 +6433,13 @@ export const POSTS: Post[] = [
       { t: "h2", text: "6. Changed lives" },
       {
         t: "p",
-        text: "Experience isn't proof on its own, but it matters. Across every culture and century, people have found that when they turned to Jesus, He met them: addictions broken, shame lifted, enemies reconciled, hope restored. Ask a Christian you trust for their story — see <a href=\"/blog/how-to-share-your-testimony\">why testimonies matter</a>.",
+        text: "Experience isn't proof on its own, but it matters. Across every culture and century, people have found that when they turned to Jesus, He met them: addictions broken, shame lifted, enemies reconciled, hope restored. Ask a Christian you trust for their story: see <a href=\"/blog/how-to-share-your-testimony\">why testimonies matter</a>.",
       },
 
       { t: "h2", text: "But what about…?" },
       {
         t: "p",
-        text: "Honest seekers have honest objections — suffering, other religions, the Bible, the failings of Christians. They deserve real answers, and you can read some of them in <a href=\"/blog/how-to-answer-hard-questions-about-faith\">answering hard questions about faith</a>. The Bible doesn't hide from doubt: whole psalms are honest complaints, and Thomas was invited to examine Jesus' wounds for himself (John 20:27).",
+        text: "Honest seekers have honest objections: suffering, other religions, the Bible, the failings of Christians. They deserve real answers, and you can read some of them in <a href=\"/blog/how-to-answer-hard-questions-about-faith\">answering hard questions about faith</a>. The Bible doesn't hide from doubt: whole psalms are honest complaints, and Thomas was invited to examine Jesus' wounds for himself (John 20:27).",
       },
 
       { t: "h2", text: "How to find out for yourself" },
@@ -6447,7 +6447,7 @@ export const POSTS: Post[] = [
         t: "steps",
         items: [
           { title: "Ask Him", text: "Pray something honest, even if you aren't sure anyone is listening: \"God, if You're real, show me.\"" },
-          { title: "Read about Jesus", text: "Read the Gospel of John — one chapter a day for 21 days — and ask who this person is." },
+          { title: "Read about Jesus", text: "Read the Gospel of John (one chapter a day for 21 days) and ask who this person is." },
           { title: "Talk it through", text: "Bring your questions to a Christian you trust, or visit a church and ask." },
           { title: "Be willing", text: "The most important question isn't only \"Is it true?\" but \"If it's true, will I follow?\"" },
         ],
@@ -6470,8 +6470,8 @@ export const POSTS: Post[] = [
     slug: "who-is-the-holy-spirit",
     title: "Who Is the Holy Spirit? A Simple Guide",
     description:
-      "Who is the Holy Spirit, and what does He do? A simple, biblical guide to the third person of the Trinity — not a force but a person — and how He helps Christians pray, understand the Bible, change and share their faith.",
-    tldr: "The Holy Spirit is God — the third person of the Trinity, alongside the Father and the Son. He isn't an impersonal force but a person who comforts, teaches, guides and can be grieved. He brings people to new birth, lives in every Christian, helps them pray and understand Scripture, makes them more like Jesus and gives them courage to share the Gospel.",
+      "Who is the Holy Spirit, and what does He do? A simple, biblical guide to the third person of the Trinity (not a force but a person) and how He helps Christians pray, understand the Bible, change and share their faith.",
+    tldr: "The Holy Spirit is God: the third person of the Trinity, alongside the Father and the Son. He isn't an impersonal force but a person who comforts, teaches, guides and can be grieved. He brings people to new birth, lives in every Christian, helps them pray and understand Scripture, makes them more like Jesus and gives them courage to share the Gospel.",
     date: "2026-11-17",
     category: "Discipleship",
     eyebrow: "The basics",
@@ -6487,7 +6487,7 @@ export const POSTS: Post[] = [
     faq: [
       {
         q: "Is the Holy Spirit a person or a force?",
-        a: "A person. The Bible describes the Holy Spirit teaching (John 14:26), speaking (Acts 13:2), praying for us (Romans 8:26) and being grieved (Ephesians 4:30) — things only a person does. He is God, equal with the Father and the Son.",
+        a: "A person. The Bible describes the Holy Spirit teaching (John 14:26), speaking (Acts 13:2), praying for us (Romans 8:26) and being grieved (Ephesians 4:30): things only a person does. He is God, equal with the Father and the Son.",
       },
       {
         q: "What does the Holy Spirit do?",
@@ -6495,7 +6495,7 @@ export const POSTS: Post[] = [
       },
       {
         q: "How do you receive the Holy Spirit?",
-        a: "Every person who turns from sin and trusts Jesus receives the Holy Spirit (Ephesians 1:13; Acts 2:38). The Bible also encourages believers to keep being filled with the Spirit (Ephesians 5:18) — by asking God, staying close to Jesus, and following where He leads.",
+        a: "Every person who turns from sin and trusts Jesus receives the Holy Spirit (Ephesians 1:13; Acts 2:38). The Bible also encourages believers to keep being filled with the Spirit (Ephesians 5:18) by asking God, staying close to Jesus, and following where He leads.",
       },
       {
         q: "What is the fruit of the Spirit?",
@@ -6505,13 +6505,13 @@ export const POSTS: Post[] = [
     body: [
       {
         t: "p",
-        text: "Many Christians can tell you plenty about God the Father and about Jesus — but go quiet when it comes to the Holy Spirit. Yet Jesus said it was good for His followers that He would go away, so that the Spirit would come (John 16:7). Who is He?",
+        text: "Many Christians can tell you plenty about God the Father and about Jesus, but go quiet when it comes to the Holy Spirit. Yet Jesus said it was good for His followers that He would go away, so that the Spirit would come (John 16:7). Who is He?",
       },
 
       { t: "h2", text: "The short answer" },
       {
         t: "p",
-        text: "<strong>The Holy Spirit is God.</strong> Christians believe in one God in three persons — Father, Son and Holy Spirit — each fully God, together one God. The Spirit is not a lesser being, a feeling or an energy. He is God present with and in His people.",
+        text: "<strong>The Holy Spirit is God.</strong> Christians believe in one God in three persons (Father, Son and Holy Spirit), each fully God, together one God. The Spirit is not a lesser being, a feeling or an energy. He is God present with and in His people.",
       },
       {
         t: "scripture",
@@ -6537,7 +6537,7 @@ export const POSTS: Post[] = [
           "<strong>Opens the Bible to us</strong> and guides us into truth (John 16:13)",
           "<strong>Makes us like Jesus</strong> over time (2 Corinthians 3:18)",
           "<strong>Gives gifts</strong> to every believer to serve others (1 Corinthians 12:7)",
-          "<strong>Gives courage to witness</strong> — the reason the first disciples went from hiding to preaching (Acts 1:8)",
+          "<strong>Gives courage to witness</strong>: the reason the first disciples went from hiding to preaching (Acts 1:8)",
         ],
       },
 
@@ -6580,7 +6580,7 @@ export const POSTS: Post[] = [
       {
         t: "callout",
         title: "New to following Jesus?",
-        text: "Your first 30 days as a Christian: simple, practical next steps for the start of your new life — including prayer, the Bible and finding a church.",
+        text: "Your first 30 days as a Christian: simple, practical next steps for the start of your new life, including prayer, the Bible and finding a church.",
         href: "/blog/i-just-became-a-christian-what-now",
         cta: "Read the guide",
       },
@@ -6607,7 +6607,7 @@ export const POSTS: Post[] = [
     faq: [
       {
         q: "When does Advent start?",
-        a: "Advent begins on the fourth Sunday before Christmas Day, so the date moves each year — between November 27 and December 3. In 2026 it begins on Sunday, November 29, and runs until Christmas Eve.",
+        a: "Advent begins on the fourth Sunday before Christmas Day, so the date moves each year, between November 27 and December 3. In 2026 it begins on Sunday, November 29, and runs until Christmas Eve.",
       },
       {
         q: "What do the Advent candles mean?",
@@ -6615,7 +6615,7 @@ export const POSTS: Post[] = [
       },
       {
         q: "How long should a family Advent time take?",
-        a: "Ten minutes is plenty — light a candle, read a few verses, ask one question, pray briefly. Consistency matters more than length. If you miss a night, just pick it up again the next.",
+        a: "Ten minutes is plenty: light a candle, read a few verses, ask one question, pray briefly. Consistency matters more than length. If you miss a night, just pick it up again the next.",
       },
       {
         q: "How can we make Advent meaningful for teenagers?",
@@ -6625,19 +6625,19 @@ export const POSTS: Post[] = [
     body: [
       {
         t: "p",
-        text: "December fills up fast: concerts, parties, shopping, travel. It's easy to arrive at Christmas exhausted and wonder where the wonder went. Advent is an old, simple gift for families — four weeks of slowing down to wait for Jesus together.",
+        text: "December fills up fast: concerts, parties, shopping, travel. It's easy to arrive at Christmas exhausted and wonder where the wonder went. Advent is an old, simple gift for families: four weeks of slowing down to wait for Jesus together.",
       },
 
       { t: "h2", text: "What Advent is, in one sentence" },
       {
         t: "p",
-        text: "<strong>Advent is the season of preparing for Christmas</strong> — remembering how God's people waited for the promised Saviour, celebrating that He came, and looking forward to His return. Read more in <a href=\"/blog/what-is-advent\">what is Advent?</a>",
+        text: "<strong>Advent is the season of preparing for Christmas</strong>: remembering how God's people waited for the promised Saviour, celebrating that He came, and looking forward to His return. Read more in <a href=\"/blog/what-is-advent\">what is Advent?</a>",
       },
 
       { t: "h2", text: "Start with an Advent wreath" },
       {
         t: "p",
-        text: "An Advent wreath is simply a ring of greenery with four candles, plus an optional fifth in the middle. It needn't be fancy — four candles on a plate works. Each Sunday, light one more:",
+        text: "An Advent wreath is simply a ring of greenery with four candles, plus an optional fifth in the middle. It needn't be fancy; four candles on a plate works. Each Sunday, light one more:",
       },
       {
         t: "steps",
@@ -6660,9 +6660,9 @@ export const POSTS: Post[] = [
         ordered: true,
         items: [
           "<strong>Light</strong> the candles for this week",
-          "<strong>Read</strong> a few verses — work through Luke 1–2 slowly across the month",
+          "<strong>Read</strong> a few verses: work through Luke 1–2 slowly across the month",
           "<strong>Ask</strong> one question: \"What do you notice?\" or \"How would you have felt?\"",
-          "<strong>Pray</strong> for one person by name — a neighbour, a friend, someone lonely",
+          "<strong>Pray</strong> for one person by name: a neighbour, a friend, someone lonely",
           "<strong>Blow out</strong> the candles (the children's favourite part)",
         ],
       },
@@ -6711,7 +6711,7 @@ export const POSTS: Post[] = [
       { t: "h2", text: "Keep it simple" },
       {
         t: "p",
-        text: "You'll miss nights. Someone will argue about who blows out the candle. That's fine. The point isn't a perfect routine; it's a family turning its attention, again and again, to Jesus. Years from now, your children won't remember every reading — but they'll remember that Christmas in your home was about Him.",
+        text: "You'll miss nights. Someone will argue about who blows out the candle. That's fine. The point isn't a perfect routine; it's a family turning its attention, again and again, to Jesus. Years from now, your children won't remember every reading, but they'll remember that Christmas in your home was about Him.",
       },
       {
         t: "callout",
@@ -6726,8 +6726,8 @@ export const POSTS: Post[] = [
     slug: "going-to-church-on-christmas-eve-for-the-first-time",
     title: "Going to Church on Christmas Eve for the First Time? What to Expect",
     description:
-      "Thinking of going to a Christmas Eve or Christmas service but haven't been to church in years — or ever? What actually happens, what to wear, whether you have to sing or give money, bringing children, and what the message is about.",
-    tldr: "Christmas services are one of the easiest times to visit a church: many people there will be first-timers too. Expect carols, Bible readings of the Christmas story, a short talk about why Jesus came, prayer and often candles. Wear whatever's comfortable, arrive 15 minutes early, and know that you won't be asked to do anything you don't want to — including singing or giving.",
+      "Thinking of going to a Christmas Eve or Christmas service but haven't been to church in years, or ever? What actually happens, what to wear, whether you have to sing or give money, bringing children, and what the message is about.",
+    tldr: "Christmas services are one of the easiest times to visit a church: many people there will be first-timers too. Expect carols, Bible readings of the Christmas story, a short talk about why Jesus came, prayer and often candles. Wear whatever's comfortable, arrive 15 minutes early, and know that you won't be asked to do anything you don't want to, including singing or giving.",
     date: "2026-11-28",
     category: "Outreach",
     eyebrow: "For first-time visitors",
@@ -6743,7 +6743,7 @@ export const POSTS: Post[] = [
     faq: [
       {
         q: "Do I have to be a Christian to go to a Christmas service?",
-        a: "No. Christmas services are open to everyone, and churches especially hope people who are curious, sceptical or returning after years away will come. You're a welcome guest — nobody expects you to know the words or the routine.",
+        a: "No. Christmas services are open to everyone, and churches especially hope people who are curious, sceptical or returning after years away will come. You're a welcome guest; nobody expects you to know the words or the routine.",
       },
       {
         q: "What should I wear to a Christmas Eve service?",
@@ -6755,13 +6755,13 @@ export const POSTS: Post[] = [
       },
       {
         q: "Can I bring my children?",
-        a: "Yes — Christmas services are often the most family-friendly of the year, and many include something for children. A little noise is normal. If you'd like, ask a welcome team member where families usually sit.",
+        a: "Yes, Christmas services are often the most family-friendly of the year, and many include something for children. A little noise is normal. If you'd like, ask a welcome team member where families usually sit.",
       },
     ],
     body: [
       {
         t: "p",
-        text: "Maybe a friend invited you. Maybe you went as a child and something's pulling you back. Maybe you're just curious. Whatever the reason, if you're thinking about going to church this Christmas, here's what to expect — honestly.",
+        text: "Maybe a friend invited you. Maybe you went as a child and something's pulling you back. Maybe you're just curious. Whatever the reason, if you're thinking about going to church this Christmas, here's what to expect, honestly.",
       },
 
       { t: "h2", text: "You won't be the only one" },
@@ -6778,12 +6778,12 @@ export const POSTS: Post[] = [
       {
         t: "list",
         items: [
-          "<strong>Carols</strong> — familiar songs like \"Silent Night\" and \"O Come, All Ye Faithful.\" Words are usually on a screen or in a printed sheet. Sing, hum or just listen",
+          "<strong>Carols</strong>: familiar songs like \"Silent Night\" and \"O Come, All Ye Faithful.\" Words are usually on a screen or in a printed sheet. Sing, hum or just listen",
           "<strong>Bible readings</strong> of the Christmas story from Luke and Matthew",
-          "<strong>A short talk</strong> about why Jesus' birth matters — often 15 to 25 minutes",
-          "<strong>Prayer</strong> — someone prays aloud; you can simply listen",
-          "<strong>Candles</strong> — at many Christmas Eve services, everyone holds a small candle during the last carol. It's beautiful",
-          "<strong>Children's moments</strong> — a nativity, a song, or a part of the service just for kids",
+          "<strong>A short talk</strong> about why Jesus' birth matters, often 15 to 25 minutes",
+          "<strong>Prayer</strong>: someone prays aloud; you can simply listen",
+          "<strong>Candles</strong>: at many Christmas Eve services, everyone holds a small candle during the last carol. It's beautiful",
+          "<strong>Children's moments</strong>: a nativity, a song, or a part of the service just for kids",
         ],
       },
       {
@@ -6798,7 +6798,7 @@ export const POSTS: Post[] = [
           { title: "Check the time online", text: "Many churches run several Christmas services. Earlier ones are often more family-focused; later ones quieter and candlelit." },
           { title: "Arrive 15 minutes early", text: "Christmas services fill up. Coming early means a seat, less stress and time to look around." },
           { title: "Go with someone", text: "If a friend invited you, ask to sit with them. It makes walking in much easier." },
-          { title: "Wear what's comfortable", text: "Dressed up or jeans and a sweater — both are completely normal." },
+          { title: "Wear what's comfortable", text: "Dressed up or jeans and a sweater: both are completely normal." },
           { title: "Ask the welcome team", text: "People at the door are there to help: where to sit, where the washrooms are, what's on for children." },
         ],
       },
@@ -6808,9 +6808,9 @@ export const POSTS: Post[] = [
         t: "list",
         items: [
           "You don't have to sing",
-          "You don't have to give money — let the plate pass",
+          "You don't have to give money; let the plate pass",
           "You don't have to fill in a card or give your details",
-          "You don't have to take communion if it's offered — it's fine to stay seated",
+          "You don't have to take communion if it's offered; it's fine to stay seated",
           "You don't have to believe anything to be welcome",
         ],
       },
@@ -6818,18 +6818,18 @@ export const POSTS: Post[] = [
       { t: "h2", text: "What the message is about" },
       {
         t: "p",
-        text: "At its heart, the Christmas message is this: God didn't stay distant. Jesus, the Son of God, was born into our world to bring us back to God — to forgive, to heal, and to give a hope that lasts. The angels called it \"good news of great joy that will be for all the people\" (Luke 2:10). That includes you. Read more in <a href=\"/blog/the-true-meaning-of-christmas\">the true meaning of Christmas</a>.",
+        text: "At its heart, the Christmas message is this: God didn't stay distant. Jesus, the Son of God, was born into our world to bring us back to God: to forgive, to heal, and to give a hope that lasts. The angels called it \"good news of great joy that will be for all the people\" (Luke 2:10). That includes you. Read more in <a href=\"/blog/the-true-meaning-of-christmas\">the true meaning of Christmas</a>.",
       },
 
       { t: "h2", text: "If something stirs in you" },
       {
         t: "p",
-        text: "Sometimes people find something moving in them during a carol or a reading. If that happens, don't brush it off. Talk to the friend who invited you, or to someone at the church — or explore it in your own time. <a href=\"/know-jesus\">Know Jesus</a> explains the good news simply, and our <a href=\"/resources/gospel-of-john-reading-plan\">21-day Gospel of John plan</a> is a great next step.",
+        text: "Sometimes people find something moving in them during a carol or a reading. If that happens, don't brush it off. Talk to the friend who invited you, or to someone at the church, or explore it in your own time. <a href=\"/know-jesus\">Know Jesus</a> explains the good news simply, and our <a href=\"/resources/gospel-of-john-reading-plan\">21-day Gospel of John plan</a> is a great next step.",
       },
       {
         t: "callout",
         title: "Questions about faith?",
-        text: "Honest answers to honest questions — about God, Jesus, the Bible and what it means to follow Him.",
+        text: "Honest answers to honest questions about God, Jesus, the Bible and what it means to follow Him.",
         href: "/know-jesus",
         cta: "Know Jesus",
       },
@@ -6839,8 +6839,8 @@ export const POSTS: Post[] = [
     slug: "how-to-talk-about-jesus-at-christmas-dinner",
     title: "How to Talk About Jesus at Christmas Dinner (Without Making It Awkward)",
     description:
-      "Christmas is the one day of the year Jesus is already on the table — on the cards, in the carols, in the name of the holiday. How to bring Him into family conversations naturally, handle pushback with grace, and let love do the talking.",
-    tldr: "You don't need a speech. Christmas already raises the subject — so pray beforehand, ask good questions, listen more than you talk, and share in a sentence or two what Jesus means to you personally. If someone pushes back, stay warm and curious rather than winning the argument. Love shown at the table often opens doors that words can't.",
+      "Christmas is the one day of the year Jesus is already on the table: on the cards, in the carols, in the name of the holiday. How to bring Him into family conversations naturally, handle pushback with grace, and let love do the talking.",
+    tldr: "You don't need a speech. Christmas already raises the subject, so pray beforehand, ask good questions, listen more than you talk, and share in a sentence or two what Jesus means to you personally. If someone pushes back, stay warm and curious rather than winning the argument. Love shown at the table often opens doors that words can't.",
     date: "2026-12-08",
     category: "Evangelism",
     eyebrow: "Christmas conversations",
@@ -6860,7 +6860,7 @@ export const POSTS: Post[] = [
       },
       {
         q: "What if my family doesn't want to talk about faith?",
-        a: "Respect it. Don't force the topic or bring it up again and again. Keep loving them well — helping with dishes, asking about their lives, being patient. Pray for them by name. Many people later remember who was kind to them long before they remember any argument.",
+        a: "Respect it. Don't force the topic or bring it up again and again. Keep loving them well: helping with dishes, asking about their lives, being patient. Pray for them by name. Many people later remember who was kind to them long before they remember any argument.",
       },
       {
         q: "What should I do if someone gets angry or argues?",
@@ -6870,19 +6870,19 @@ export const POSTS: Post[] = [
     body: [
       {
         t: "p",
-        text: "For a lot of Christians, Christmas dinner is when it hurts most. The people we love most are all in one room, and many of them don't know Jesus. We want to say something — but we don't want to ruin the turkey, start a fight or be \"that relative.\" Here's some good news: you don't have to choose between faithfulness and kindness.",
+        text: "For a lot of Christians, Christmas dinner is when it hurts most. The people we love most are all in one room, and many of them don't know Jesus. We want to say something, but we don't want to ruin the turkey, start a fight or be \"that relative.\" Here's some good news: you don't have to choose between faithfulness and kindness.",
       },
 
       { t: "h2", text: "Christmas has already brought it up" },
       {
         t: "p",
-        text: "Think about it: the holiday is named after Christ. Carols on the radio sing about a Saviour. Cards show a manger. Christmas is the one day of the year when talking about Jesus isn't changing the subject — it <em>is</em> the subject. You aren't dragging faith into the conversation; you're simply noticing it's already there.",
+        text: "Think about it: the holiday is named after Christ. Carols on the radio sing about a Saviour. Cards show a manger. Christmas is the one day of the year when talking about Jesus isn't changing the subject. It <em>is</em> the subject. You aren't dragging faith into the conversation; you're simply noticing it's already there.",
       },
 
       { t: "h2", text: "Pray before you pass the potatoes" },
       {
         t: "p",
-        text: "Before the day, write down the names of the family members you'll see and pray for each one. Ask God for openings, for the right words, and for a gentle spirit. Ask Him to help you love them well whether or not faith ever comes up. Prayer changes the conversation before it starts — and it changes you.",
+        text: "Before the day, write down the names of the family members you'll see and pray for each one. Ask God for openings, for the right words, and for a gentle spirit. Ask Him to help you love them well whether or not faith ever comes up. Prayer changes the conversation before it starts, and it changes you.",
       },
       {
         t: "scripture",
@@ -6909,7 +6909,7 @@ export const POSTS: Post[] = [
       { t: "h2", text: "Share your story in a sentence" },
       {
         t: "p",
-        text: "If a door opens, you don't need a sermon. Share one honest sentence about what Jesus means to you. For example: \"Honestly, Christmas means more to me since I started following Jesus — knowing God came close gives me hope when things are hard.\" Then stop and let them respond. Short and personal beats long and theological every time. For help putting your story into words, read <a href=\"/blog/how-to-share-your-testimony\">how to share your testimony</a>.",
+        text: "If a door opens, you don't need a sermon. Share one honest sentence about what Jesus means to you. For example: \"Honestly, Christmas means more to me since I started following Jesus. Knowing God came close gives me hope when things are hard.\" Then stop and let them respond. Short and personal beats long and theological every time. For help putting your story into words, read <a href=\"/blog/how-to-share-your-testimony\">how to share your testimony</a>.",
       },
 
       { t: "h2", text: "When someone pushes back" },
@@ -6917,7 +6917,7 @@ export const POSTS: Post[] = [
         t: "steps",
         items: [
           { title: "Stay warm", text: "Your tone matters more than your argument. Smile, relax and keep your voice gentle." },
-          { title: "Get curious", text: "Ask: \"What makes you see it that way?\" Many objections come from real hurts — a bad church experience, a loss, an unanswered prayer." },
+          { title: "Get curious", text: "Ask: \"What makes you see it that way?\" Many objections come from real hurts: a bad church experience, a loss, an unanswered prayer." },
           { title: "Admit what you don't know", text: "\"That's a good question. I don't know, but I'd love to look into it\" is honest and disarming." },
           { title: "Know when to stop", text: "If the mood is turning, change the subject kindly. You can always pick it up another day, one on one." },
         ],
@@ -6930,7 +6930,7 @@ export const POSTS: Post[] = [
       { t: "h2", text: "Let love do the talking" },
       {
         t: "p",
-        text: "Sometimes the most powerful witness at Christmas has no words at all. Be first to help in the kitchen. Put your phone away. Ask the relative nobody talks to about their life. Forgive the comment that would usually set you off. Pray a short, sincere grace before the meal if your family is open to it. People notice when someone is different in a good way — and that's often what makes them ask.",
+        text: "Sometimes the most powerful witness at Christmas has no words at all. Be first to help in the kitchen. Put your phone away. Ask the relative nobody talks to about their life. Forgive the comment that would usually set you off. Pray a short, sincere grace before the meal if your family is open to it. People notice when someone is different in a good way, and that's often what makes them ask.",
       },
 
       { t: "h2", text: "Invite, don't push" },
@@ -6951,8 +6951,8 @@ export const POSTS: Post[] = [
     slug: "where-is-the-christmas-story-in-the-bible",
     title: "Where Is the Christmas Story in the Bible? Every Passage, Explained",
     description:
-      "The Christmas story is told in Matthew 1–2 and Luke 1–2, with John 1 and Isaiah's prophecies filling in the big picture. Where to find each part — the angel, Mary and Joseph, Bethlehem, the shepherds, the wise men — and what each Gospel emphasises.",
-    tldr: "The Christmas story is found in two Gospels: Matthew 1–2 (Joseph, the wise men, the escape to Egypt) and Luke 1–2 (Zechariah, Mary, the birth in Bethlehem, the shepherds, Simeon and Anna). John 1:1–14 explains its meaning — \"the Word became flesh\" — and prophets like Isaiah (7:14, 9:6–7) and Micah (5:2) foretold it centuries earlier.",
+      "The Christmas story is told in Matthew 1–2 and Luke 1–2, with John 1 and Isaiah's prophecies filling in the big picture. Where to find each part (the angel, Mary and Joseph, Bethlehem, the shepherds, the wise men) and what each Gospel emphasises.",
+    tldr: "The Christmas story is found in two Gospels: Matthew 1–2 (Joseph, the wise men, the escape to Egypt) and Luke 1–2 (Zechariah, Mary, the birth in Bethlehem, the shepherds, Simeon and Anna). John 1:1–14 explains its meaning (\"the Word became flesh\"), and prophets like Isaiah (7:14, 9:6–7) and Micah (5:2) foretold it centuries earlier.",
     date: "2026-12-08",
     category: "Discipleship",
     eyebrow: "Bible basics",
@@ -6976,17 +6976,17 @@ export const POSTS: Post[] = [
       },
       {
         q: "Were the wise men at the manger?",
-        a: "Probably not. Matthew 2:11 says the wise men came to \"the house\" and found \"the child\" with Mary. Most scholars think they arrived some time after the birth — possibly months later — even though nativity scenes usually show everyone together.",
+        a: "Probably not. Matthew 2:11 says the wise men came to \"the house\" and found \"the child\" with Mary. Most scholars think they arrived some time after the birth (possibly months later), even though nativity scenes usually show everyone together.",
       },
       {
         q: "Why don't Mark and John tell the birth of Jesus?",
-        a: "Each Gospel writer chose a starting point for his purpose. Mark begins with Jesus' adult ministry. John begins before creation — \"In the beginning was the Word\" — showing that the baby of Bethlehem is the eternal Son of God who \"became flesh and made his dwelling among us\" (John 1:14).",
+        a: "Each Gospel writer chose a starting point for his purpose. Mark begins with Jesus' adult ministry. John begins before creation (\"In the beginning was the Word\"), showing that the baby of Bethlehem is the eternal Son of God who \"became flesh and made his dwelling among us\" (John 1:14).",
       },
     ],
     body: [
       {
         t: "p",
-        text: "Most of us know the Christmas story from nativity plays and carols — but where is it actually written? Here is every part of the story, where to find it in the Bible, and why it matters. Keep it open beside you, or follow it day by day with our <a href=\"/resources/christmas-story-reading-plan\">12-day Christmas story reading plan</a>.",
+        text: "Most of us know the Christmas story from nativity plays and carols, but where is it actually written? Here is every part of the story, where to find it in the Bible, and why it matters. Keep it open beside you, or follow it day by day with our <a href=\"/resources/christmas-story-reading-plan\">12-day Christmas story reading plan</a>.",
       },
 
       { t: "h2", text: "The short answer" },
@@ -6999,9 +6999,9 @@ export const POSTS: Post[] = [
       {
         t: "list",
         items: [
-          "<strong>Isaiah 7:14</strong> — a virgin will give birth to a son called Immanuel, \"God with us\"",
-          "<strong>Isaiah 9:2–7</strong> — \"For to us a child is born\" — Wonderful Counsellor, Mighty God, Everlasting Father, Prince of Peace",
-          "<strong>Micah 5:2</strong> — a ruler will come from little Bethlehem",
+          "<strong>Isaiah 7:14</strong>: a virgin will give birth to a son called Immanuel, \"God with us\"",
+          "<strong>Isaiah 9:2–7</strong>: \"For to us a child is born\", Wonderful Counsellor, Mighty God, Everlasting Father, Prince of Peace",
+          "<strong>Micah 5:2</strong>: a ruler will come from little Bethlehem",
         ],
       },
       {
@@ -7013,18 +7013,18 @@ export const POSTS: Post[] = [
       {
         t: "list",
         items: [
-          "<strong>Luke 1:5–25</strong> — the angel Gabriel promises old Zechariah and Elizabeth a son: John the Baptist",
-          "<strong>Luke 1:26–38</strong> — Gabriel visits Mary: \"You will conceive and give birth to a son, and you are to call him Jesus\"",
-          "<strong>Luke 1:39–56</strong> — Mary visits Elizabeth and sings her song of praise (the Magnificat)",
-          "<strong>Luke 1:57–80</strong> — John the Baptist is born; Zechariah prophesies",
-          "<strong>Luke 2:1–7</strong> — the census, the journey to Bethlehem, and the baby laid in a manger",
-          "<strong>Luke 2:8–20</strong> — angels appear to shepherds; the shepherds find the baby and spread the news",
-          "<strong>Luke 2:21–40</strong> — Jesus is presented at the temple; Simeon and Anna recognise Him",
+          "<strong>Luke 1:5–25</strong>: the angel Gabriel promises old Zechariah and Elizabeth a son: John the Baptist",
+          "<strong>Luke 1:26–38</strong>: Gabriel visits Mary: \"You will conceive and give birth to a son, and you are to call him Jesus\"",
+          "<strong>Luke 1:39–56</strong>: Mary visits Elizabeth and sings her song of praise (the Magnificat)",
+          "<strong>Luke 1:57–80</strong>: John the Baptist is born; Zechariah prophesies",
+          "<strong>Luke 2:1–7</strong>: the census, the journey to Bethlehem, and the baby laid in a manger",
+          "<strong>Luke 2:8–20</strong>: angels appear to shepherds; the shepherds find the baby and spread the news",
+          "<strong>Luke 2:21–40</strong>: Jesus is presented at the temple; Simeon and Anna recognise Him",
         ],
       },
       {
         t: "p",
-        text: "Luke, a careful historian (Luke 1:1–4), tells much of the story from Mary's side. He shows that the good news is for ordinary, overlooked people — like shepherds working the night shift.",
+        text: "Luke, a careful historian (Luke 1:1–4), tells much of the story from Mary's side. He shows that the good news is for ordinary, overlooked people, like shepherds working the night shift.",
       },
       {
         t: "scripture",
@@ -7036,15 +7036,15 @@ export const POSTS: Post[] = [
       {
         t: "list",
         items: [
-          "<strong>Matthew 1:1–17</strong> — Jesus' family tree, from Abraham through King David",
-          "<strong>Matthew 1:18–25</strong> — an angel speaks to Joseph in a dream; Jesus is called Immanuel",
-          "<strong>Matthew 2:1–12</strong> — wise men (Magi) from the east follow a star and bring gold, frankincense and myrrh",
-          "<strong>Matthew 2:13–23</strong> — the family escapes to Egypt from King Herod, then settles in Nazareth",
+          "<strong>Matthew 1:1–17</strong>: Jesus' family tree, from Abraham through King David",
+          "<strong>Matthew 1:18–25</strong>: an angel speaks to Joseph in a dream; Jesus is called Immanuel",
+          "<strong>Matthew 2:1–12</strong>: wise men (Magi) from the east follow a star and bring gold, frankincense and myrrh",
+          "<strong>Matthew 2:13–23</strong>: the family escapes to Egypt from King Herod, then settles in Nazareth",
         ],
       },
       {
         t: "p",
-        text: "Matthew tells much of the story from Joseph's side and shows again and again how Jesus fulfils the Old Testament. The wise men — foreigners from far away — show that Jesus came for every nation.",
+        text: "Matthew tells much of the story from Joseph's side and shows again and again how Jesus fulfils the Old Testament. The wise men (foreigners from far away) show that Jesus came for every nation.",
       },
 
       { t: "h2", text: "John's account: what it all means" },
@@ -7062,10 +7062,10 @@ export const POSTS: Post[] = [
       {
         t: "list",
         items: [
-          "<strong>The wise men</strong> probably arrived later — Matthew says they came to a house and found a child (Matthew 2:11)",
-          "<strong>The Bible never says there were three</strong> wise men — three gifts are listed, so tradition settled on three",
-          "<strong>The innkeeper</strong> isn't actually mentioned — only that \"there was no guest room available\" (Luke 2:7)",
-          "<strong>The date</strong> — the Bible doesn't give one. Christians chose December 25 to celebrate the birth, not to record it",
+          "<strong>The wise men</strong> probably arrived later: Matthew says they came to a house and found a child (Matthew 2:11)",
+          "<strong>The Bible never says there were three</strong> wise men; three gifts are listed, so tradition settled on three",
+          "<strong>The innkeeper</strong> isn't actually mentioned, only that \"there was no guest room available\" (Luke 2:7)",
+          "<strong>The date</strong>: the Bible doesn't give one. Christians chose December 25 to celebrate the birth, not to record it",
         ],
       },
       {
@@ -7081,7 +7081,7 @@ export const POSTS: Post[] = [
       {
         t: "callout",
         title: "Read it in 12 days",
-        text: "Twelve short readings from Isaiah to John, with a key verse and one question each day — finishing on Christmas Eve.",
+        text: "Twelve short readings from Isaiah to John, with a key verse and one question each day, finishing on Christmas Eve.",
         href: "/resources/christmas-story-reading-plan",
         cta: "Start the plan",
       },
@@ -7089,10 +7089,10 @@ export const POSTS: Post[] = [
   },
   {
     slug: "lonely-at-christmas",
-    title: "Lonely at Christmas? You're Not Alone — and You're Not Forgotten",
+    title: "Lonely at Christmas? You're Not Alone, and You're Not Forgotten",
     description:
-      "Christmas can be the loneliest time of year — after a loss, a breakup, a move or a long season on your own. Honest encouragement, practical steps for getting through the day, and what the Christmas story says to people who feel left out.",
-    tldr: "If you're lonely this Christmas, you are far from the only one, and it doesn't mean something is wrong with you. Plan your day ahead, reach out to one person, find a church service or community meal, and be gentle with yourself. The first Christmas happened among outsiders — God came near to the lonely. If you're in crisis in Canada or the US, call or text 988.",
+      "Christmas can be the loneliest time of year: after a loss, a breakup, a move or a long season on your own. Honest encouragement, practical steps for getting through the day, and what the Christmas story says to people who feel left out.",
+    tldr: "If you're lonely this Christmas, you are far from the only one, and it doesn't mean something is wrong with you. Plan your day ahead, reach out to one person, find a church service or community meal, and be gentle with yourself. The first Christmas happened among outsiders. God came near to the lonely. If you're in crisis in Canada or the US, call or text 988.",
     date: "2026-12-08",
     category: "Outreach",
     eyebrow: "When Christmas is hard",
@@ -7108,11 +7108,11 @@ export const POSTS: Post[] = [
     faq: [
       {
         q: "Is it normal to feel lonely at Christmas?",
-        a: "Yes, very. Christmas highlights who is missing — a loved one who has died, family who are far away or estranged, a relationship that ended. Seeing everyone else's celebrations can make it sharper. Feeling lonely doesn't mean something is wrong with you; it means you're human and you were made for connection.",
+        a: "Yes, very. Christmas highlights who is missing: a loved one who has died, family who are far away or estranged, a relationship that ended. Seeing everyone else's celebrations can make it sharper. Feeling lonely doesn't mean something is wrong with you; it means you're human and you were made for connection.",
       },
       {
         q: "What can I do if I'm alone on Christmas Day?",
-        a: "Plan the day in advance so it doesn't stretch out empty: go to a Christmas service, volunteer at or attend a community meal, arrange a video call, take a walk, and line up something you enjoy. Reach out to one person ahead of time — many people would be glad to include you if they knew.",
+        a: "Plan the day in advance so it doesn't stretch out empty: go to a Christmas service, volunteer at or attend a community meal, arrange a video call, take a walk, and line up something you enjoy. Reach out to one person ahead of time; many people would be glad to include you if they knew.",
       },
       {
         q: "Where can I get help if I'm struggling to cope?",
@@ -7133,13 +7133,13 @@ export const POSTS: Post[] = [
       { t: "h2", text: "You're not the only one" },
       {
         t: "p",
-        text: "Loneliness at Christmas is very common, even if social media makes it look like everyone else is surrounded by family and laughter. Many people around you — neighbours, co-workers, people at the grocery store — are carrying grief or loneliness quietly this season. Being lonely doesn't mean you're unlovable. It means you were made for connection, and right now you're missing it.",
+        text: "Loneliness at Christmas is very common, even if social media makes it look like everyone else is surrounded by family and laughter. Many people around you (neighbours, co-workers, people at the grocery store) are carrying grief or loneliness quietly this season. Being lonely doesn't mean you're unlovable. It means you were made for connection, and right now you're missing it.",
       },
 
       { t: "h2", text: "Christmas started with outsiders" },
       {
         t: "p",
-        text: "The first Christmas wasn't cozy. A young couple far from home, no room for them, a baby laid in a feeding trough. The first people to hear the news were shepherds — workers on the night shift, out on the edge of town. God chose to come near to people on the outside first.",
+        text: "The first Christmas wasn't cozy. A young couple far from home, no room for them, a baby laid in a feeding trough. The first people to hear the news were shepherds, workers on the night shift, out on the edge of town. God chose to come near to people on the outside first.",
       },
       {
         t: "scripture",
@@ -7148,17 +7148,17 @@ export const POSTS: Post[] = [
       },
       {
         t: "p",
-        text: "Jesus is called Immanuel, which means \"God with us\" (Matthew 1:23). Not God watching from far away, but God with you — in your empty apartment, in the hospital, at the graveside, in the quiet after everyone else has gone home.",
+        text: "Jesus is called Immanuel, which means \"God with us\" (Matthew 1:23). Not God watching from far away, but God with you: in your empty apartment, in the hospital, at the graveside, in the quiet after everyone else has gone home.",
       },
 
       { t: "h2", text: "Practical ways to get through the day" },
       {
         t: "steps",
         items: [
-          { title: "Plan it ahead", text: "An unplanned day feels endless. Write out a simple plan: morning, afternoon, evening. Even small things — a walk, a film, a favourite meal — give the day shape." },
-          { title: "Reach out to one person", text: "Text a friend, a neighbour or a relative before Christmas and say honestly that you'll be on your own. Many people would gladly include you or call — they just don't know." },
+          { title: "Plan it ahead", text: "An unplanned day feels endless. Write out a simple plan: morning, afternoon, evening. Even small things (a walk, a film, a favourite meal) give the day shape." },
+          { title: "Reach out to one person", text: "Text a friend, a neighbour or a relative before Christmas and say honestly that you'll be on your own. Many people would gladly include you or call; they just don't know." },
           { title: "Go to a Christmas service", text: "Churches welcome everyone at Christmas, and many hold services on Christmas Eve and Christmas morning. You can sit at the back and simply listen. Read <a href=\"/blog/going-to-church-on-christmas-eve-for-the-first-time\">what to expect</a>." },
-          { title: "Look for a community meal", text: "Many churches and charities serve free Christmas meals. Call local churches or your community centre and ask. You can go as a guest — or as a volunteer." },
+          { title: "Look for a community meal", text: "Many churches and charities serve free Christmas meals. Call local churches or your community centre and ask. You can go as a guest, or as a volunteer." },
           { title: "Serve someone else", text: "Helping others is one of the best cures for loneliness. Drop a card through a neighbour's door, call an older relative, or volunteer." },
           { title: "Be gentle with yourself", text: "Limit time scrolling other people's celebrations. Rest. Let yourself feel sad without judging it. It's okay if this year isn't merry." },
         ],
@@ -7167,26 +7167,140 @@ export const POSTS: Post[] = [
       { t: "h2", text: "If you're grieving" },
       {
         t: "p",
-        text: "The first Christmas after losing someone is especially hard. It's okay to keep traditions or change them; to light a candle, set out a photo, or say their name aloud. Tell people what would help. Grief isn't a problem to fix — it's love with nowhere to go. And Christians hold onto a real hope: Jesus, who wept at His friend's grave (John 11:35), also said, \"I am the resurrection and the life\" (John 11:25).",
+        text: "The first Christmas after losing someone is especially hard. It's okay to keep traditions or change them; to light a candle, set out a photo, or say their name aloud. Tell people what would help. Grief isn't a problem to fix; it's love with nowhere to go. And Christians hold onto a real hope: Jesus, who wept at His friend's grave (John 11:35), also said, \"I am the resurrection and the life\" (John 11:25).",
       },
 
       { t: "h2", text: "For churches and Christians: look around" },
       {
         t: "p",
-        text: "If you're not lonely this Christmas, someone near you probably is. Invite them to your table. Offer a ride to a service. Visit the widow on your street. Pray during Advent for people who will be alone — our <a href=\"/resources/advent-prayer-guide\">Advent prayer guide</a> includes exactly that. For more ideas, see <a href=\"/blog/christmas-outreach-ideas-for-churches\">Christmas outreach ideas for churches</a>.",
+        text: "If you're not lonely this Christmas, someone near you probably is. Invite them to your table. Offer a ride to a service. Visit the widow on your street. Pray during Advent for people who will be alone; our <a href=\"/resources/advent-prayer-guide\">Advent prayer guide</a> includes exactly that. For more ideas, see <a href=\"/blog/christmas-outreach-ideas-for-churches\">Christmas outreach ideas for churches</a>.",
       },
 
       { t: "h2", text: "You are not forgotten" },
       {
         t: "p",
-        text: "Whatever this Christmas looks like for you, God has not forgotten you. Jesus came for the lonely, the grieving and the left-out — and He still does. If you'd like to know Him, <a href=\"/know-jesus\">start here</a>. You can talk to Him tonight, just as you are.",
+        text: "Whatever this Christmas looks like for you, God has not forgotten you. Jesus came for the lonely, the grieving and the left-out, and He still does. If you'd like to know Him, <a href=\"/know-jesus\">start here</a>. You can talk to Him tonight, just as you are.",
       },
       {
         t: "callout",
         title: "Know Jesus",
-        text: "The God of Christmas came near — to you. Find out what that means and how to respond.",
+        text: "The God of Christmas came near to you. Find out what that means and how to respond.",
         href: "/know-jesus",
         cta: "Know Jesus",
+      },
+    ],
+  },
+  {
+    slug: "how-to-start-the-new-year-with-god",
+    title: "How to Start the New Year with God: A Simple Plan for January",
+    description:
+      "Want this to be the year you grow closer to God? A simple, realistic plan for starting the new year with Jesus: a short daily rhythm, a Bible reading plan, prayer, church, and one person to reach, without resolutions you'll drop by February.",
+    tldr: "Start small and start with Jesus. Pick one daily time to read a short passage of the Bible and pray for five to ten minutes, join a church and a small group, choose one or two people to pray for and reach, and plan for missed days instead of quitting. A new habit grows from a small, repeated step, not a big resolution.",
+    date: "2026-12-12",
+    category: "Discipleship",
+    eyebrow: "New year",
+    keywords: [
+      "how to start the new year with god",
+      "new year spiritual goals",
+      "christian new year resolutions",
+      "how to grow closer to god this year",
+      "new year bible reading plan",
+      "new year prayer",
+    ],
+    related: ["reborn", "lotw", "kd"],
+    faq: [
+      {
+        q: "What are good Christian new year's resolutions?",
+        a: "Choose a few small, specific habits rather than big goals: read one chapter of the Bible a day, pray for five minutes each morning, go to church every week, join a small group, and pray for two people who don't yet know Jesus. Small, repeated steps last far longer than dramatic resolutions.",
+      },
+      {
+        q: "Which book of the Bible should I read first in the new year?",
+        a: "The Gospel of John is a great place to start. It's about Jesus, it's written so that you may believe (John 20:31), and you can read it in 21 days at one chapter a day. After that, try Mark, then Acts, then Psalms alongside them.",
+      },
+      {
+        q: "What if I miss a day?",
+        a: "Just pick it up again the next day. Don't try to catch up on everything you missed, and don't quit. God's love for you doesn't depend on a perfect streak. The goal is a relationship with Him, not a record.",
+      },
+    ],
+    body: [
+      {
+        t: "p",
+        text: "Every January, millions of people promise themselves this will be the year: more exercise, less screen time, more reading. Most of those promises fade by February. If you want this year to be the year you grow closer to God, the good news is that it doesn't depend on willpower. It starts with a small, daily step toward a God who has already stepped toward you.",
+      },
+
+      { t: "h2", text: "Start with grace, not guilt" },
+      {
+        t: "p",
+        text: "You don't start the year trying to earn God's attention. You already have it. Jesus said, \"Come to me, all you who are weary and burdened, and I will give you rest\" (Matthew 11:28). Spiritual habits aren't a way of getting God to love you. They're a way of spending time with the One who already does.",
+      },
+      {
+        t: "p",
+        text: "And if you've never actually started a relationship with Jesus, that's the place to begin. <a href=\"/know-jesus\">Know Jesus</a> explains what that means and how to take that first step.",
+      },
+
+      { t: "h2", text: "A simple daily rhythm" },
+      {
+        t: "p",
+        text: "Ten to fifteen minutes a day is enough to change a year. Pick the same time and place each day, such as before work, at lunch or before bed, and try this:",
+      },
+      {
+        t: "steps",
+        items: [
+          { title: "Read", text: "One short passage or chapter. Start with the Gospel of John: our <a href=\"/resources/gospel-of-john-reading-plan\">21-day John plan</a> gives you a key verse and one question for each day." },
+          { title: "Reflect", text: "Ask: what does this show me about God? Is there something to thank Him for, or something to do? Write one sentence in a notebook or on your phone." },
+          { title: "Pray", text: "Talk to God about what you read and about your day. Thank Him, tell Him honestly how you are, and ask for what you and others need." },
+          { title: "Carry one thing", text: "Take one verse or thought with you into the day. Read it again at lunch. Text it to a friend." },
+        ],
+      },
+
+      { t: "h2", text: "Choose a reading plan you'll actually finish" },
+      {
+        t: "p",
+        text: "Many people start the year planning to read the whole Bible and give up in Leviticus. There's nothing wrong with a read-through-the-Bible plan, but if you're new to it, start smaller and finish strong:",
+      },
+      {
+        t: "list",
+        items: [
+          "<strong>January:</strong> the Gospel of John, one chapter a day for 21 days",
+          "<strong>Then:</strong> the Gospel of Mark, the shortest and fastest-moving account of Jesus' life",
+          "<strong>Then:</strong> Acts, to see what happened when the first Christians took the message to their cities",
+          "<strong>Alongside:</strong> one Psalm a day, to learn how to pray honestly",
+        ],
+      },
+      {
+        t: "p",
+        text: "New to reading the Bible? Start with <a href=\"/blog/how-to-read-the-bible-for-the-first-time\">how to read the Bible for the first time</a>.",
+      },
+
+      { t: "h2", text: "Don't do it alone" },
+      {
+        t: "p",
+        text: "Christians were never meant to grow in isolation. The first believers \"devoted themselves to the apostles' teaching and to fellowship, to the breaking of bread and to prayer\" (Acts 2:42). This year, commit to a local church every week, and if your church has small groups, join one. It's far easier to keep going with a friend who asks how your reading is going.",
+      },
+
+      { t: "h2", text: "Pray for one or two people by name" },
+      {
+        t: "p",
+        text: "Growing closer to God always turns us outward. Write down the names of one or two people in your life who don't yet know Jesus: a neighbour, a co-worker, a family member. Pray for them every day this year. Ask God for opportunities to love them, serve them and, when the moment is right, share what Jesus means to you. Our guide to <a href=\"/blog/share-the-gospel-with-someone-you-already-know\">sharing the gospel with someone you already know</a> will help when it does.",
+      },
+
+      { t: "h2", text: "Plan for the days you miss" },
+      {
+        t: "p",
+        text: "You will miss days. Everyone does. The difference between people who grow and people who give up isn't a perfect streak; it's what they do the day after they miss. Don't try to catch up on a week of readings. Just start again today. God's mercies \"are new every morning\" (Lamentations 3:23), including the morning after you slept in.",
+      },
+
+      { t: "h2", text: "A prayer for the new year" },
+      {
+        t: "quote",
+        text: "Lord Jesus, thank You for this new year and for Your love that never changes. I want to know You more. Help me to read Your Word, to talk with You every day, and to follow You wherever You lead. Make me a light to the people around me. I give this year to You. Amen.",
+      },
+      {
+        t: "callout",
+        title: "Start on January 1",
+        text: "Read the Gospel of John in 21 days: one chapter, one key verse and one question a day. Tick it off as you go, or print it.",
+        href: "/resources/gospel-of-john-reading-plan",
+        cta: "Start the John plan",
       },
     ],
   },

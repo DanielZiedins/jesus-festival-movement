@@ -15,9 +15,9 @@ import AdventNow from "@/components/AdventNow";
 export const revalidate = 3600;
 
 export const metadata: Metadata = {
-  title: "The Journal — Evangelism, Unity & Reaching Your City",
+  title: "The Journal: Evangelism, Unity & Reaching Your City",
   description:
-    "Practical, biblical writing on evangelism, church unity, follow-up and reaching your city — from the team behind the Jesus Festival Movement.",
+    "Practical, biblical writing on evangelism, church unity, follow-up and reaching your city, from the team behind the Jesus Festival Movement.",
   keywords: [
     "evangelism blog",
     "how to reach your city for Christ",
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: `${SITE.url}/blog`,
-    title: "The Journal — Jesus Festival Movement",
+    title: "The Journal | Jesus Festival Movement",
     description:
       "Practical, biblical writing on evangelism, unity, and reaching your city.",
   },
@@ -61,7 +61,7 @@ export default function BlogIndex() {
     "@context": "https://schema.org",
     "@type": "Blog",
     "@id": `${SITE.url}/blog#blog`,
-    name: "The Journal — Jesus Festival Movement",
+    name: "The Journal | Jesus Festival Movement",
     url: `${SITE.url}/blog`,
     publisher: { "@id": `${SITE.url}/#organization` },
     blogPost: SORTED_POSTS.map((p) => ({
@@ -101,7 +101,7 @@ export default function BlogIndex() {
               <Reveal immediate delay={0.1}>
                 <p className="mx-auto mt-7 max-w-2xl text-lg leading-relaxed text-white/75">
                   Practical and biblical, written by people actually doing this.
-                  No filler, no clickbait — just what we&apos;ve learned and
+                  No filler, no clickbait, just what we&apos;ve learned and
                   what we&apos;re still learning.
                 </p>
               </Reveal>
@@ -216,7 +216,7 @@ export default function BlogIndex() {
               ))}
             </div>
 
-            {/* Browse by topic — every post again, grouped, for readers and crawlers */}
+            {/* Browse by topic: every post again, grouped, for readers and crawlers */}
             <section aria-labelledby="topics-heading" className="mt-16 rounded-3xl border border-white/10 bg-white/[.025] p-7 sm:p-10">
               <h2 id="topics-heading" className="font-display text-2xl font-bold text-white sm:text-3xl">
                 Browse by topic

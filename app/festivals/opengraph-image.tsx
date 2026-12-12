@@ -1,6 +1,6 @@
 import { socialCard, socialCardSize } from "@/lib/social-card";
 
-export const alt = "Jesus Festivals — where they are, and how to bring one to your city";
+export const alt = "Jesus Festivals: where they are, and how to bring one to your city";
 export const size = socialCardSize;
 export const contentType = "image/png";
 

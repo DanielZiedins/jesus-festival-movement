@@ -9,7 +9,7 @@ const baseMarkerCopy: Record<string, string> = {
   Hamilton: "Where a local step of faith became a movement.",
   Niagara: "The vision expanding across a region.",
   // Fallback only — the page passes date-aware copy for event pins.
-  Akuse: "Ghana — the next festival, 3–4 September 2026.",
+  Akuse: "Ghana: the next festival, 3–4 September 2026.",
   "Your city": "A team praying, gathering, and saying yes.",
   "The nations": "Local expressions multiplying around the world.",
 };

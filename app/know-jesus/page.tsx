@@ -14,11 +14,11 @@ const DEEPER = [
   { title: "Who is Jesus?", text: "The Jesus of history, and who He said He was.", href: "/blog/who-is-jesus" },
   { title: "Why did Jesus die?", text: "The meaning of the cross, in plain words.", href: "/blog/why-did-jesus-die" },
   { title: "What is the Gospel?", text: "The good news, and how to respond to it.", href: "/blog/what-is-the-gospel" },
-  { title: "What is grace?", text: "Why you can't earn it — and don't have to.", href: "/blog/what-is-grace" },
+  { title: "What is grace?", text: "Why you can't earn it, and don't have to.", href: "/blog/what-is-grace" },
 ] as const;
 
 export const metadata: Metadata = {
-  title: "Know Jesus — How To Be Saved & Start Following Him Today",
+  title: "Know Jesus: How To Be Saved & Start Following Him Today",
   description:
     "The good news of Jesus Christ explained simply: God loves you, sin separates us, Jesus made a way, and you can respond in faith today. A prayer to pray and next steps to take.",
   keywords: [
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "article",
     url: `${SITE.url}/know-jesus`,
-    title: "Know Jesus — The Good News, Explained Simply",
+    title: "Know Jesus: The Good News, Explained Simply",
     description:
       "God loves you. Sin separates us. Jesus made a way. You can respond today.",
   },
@@ -46,7 +46,7 @@ type Step = { title: string; text: string; href?: string; cta?: string };
 const NEXT_STEPS: Step[] = [
   {
     title: "Tell someone",
-    text: "Faith grows when it's spoken. Tell a Christian friend, a pastor, or tell us — we would love to celebrate with you.",
+    text: "Faith grows when it's spoken. Tell a Christian friend, a pastor, or tell us. We would love to celebrate with you.",
     href: `mailto:${SITE.email}?subject=I%20just%20decided%20to%20follow%20Jesus`,
     cta: "Tell us",
   },
@@ -58,7 +58,7 @@ const NEXT_STEPS: Step[] = [
   },
   {
     title: "Find a church family",
-    text: "You were never meant to follow Jesus alone. Find a local church that loves Jesus and teaches the Bible — and if you're not sure where to start, ask us and we'll help.",
+    text: "You were never meant to follow Jesus alone. Find a local church that loves Jesus and teaches the Bible, and if you're not sure where to start, ask us and we'll help.",
     href: "https://www.loveontheworld.com/cities",
     cta: "Find a Love on The World group near you",
   },
@@ -87,19 +87,19 @@ const QUESTIONS = [
   },
   {
     q: "Do I need to clean up my life first?",
-    a: "No. You come as you are, and He does the changing. Jesus didn't wait for anyone to become good enough before He died for them — and He isn't waiting for you to either.",
+    a: "No. You come as you are, and He does the changing. Jesus didn't wait for anyone to become good enough before He died for them, and He isn't waiting for you to either.",
     ref: "Romans 5:8",
     verse: "But God shows his love for us in that while we were still sinners, Christ died for us.",
   },
   {
     q: "Isn't Jesus just one way among many?",
-    a: "Jesus didn't leave that option open. He claimed to be the only way to God, which means He was either telling the truth or He wasn't. Don't take our word for it — read His own words in the Gospel of John and decide for yourself.",
+    a: "Jesus didn't leave that option open. He claimed to be the only way to God, which means He was either telling the truth or He wasn't. Don't take our word for it. Read His own words in the Gospel of John and decide for yourself.",
     ref: "John 14:6",
     verse: "Jesus said to him, \"I am the way, and the truth, and the life. No one comes to the Father except through me.\"",
   },
   {
     q: "If God is good, why is there so much suffering?",
-    a: "There's no tidy answer, and we won't pretend there is. But God is not distant from pain. In Jesus He stepped into it — rejected, beaten and crucified — and He promises a day when every tear is wiped away.",
+    a: "There's no tidy answer, and we won't pretend there is. But God is not distant from pain. In Jesus He stepped into it (rejected, beaten and crucified) and He promises a day when every tear is wiped away.",
     ref: "Revelation 21:4",
     verse: "He will wipe away every tear from their eyes, and death shall be no more, neither shall there be mourning, nor crying, nor pain anymore.",
   },
@@ -111,7 +111,7 @@ const QUESTIONS = [
   },
   {
     q: "Do I have to go to church?",
-    a: "Following Jesus was never meant to be a solo journey. A church is a family that helps you grow, carries you when it's hard, and lets you help others. Start anywhere that loves Jesus and teaches the Bible — we'll gladly help you find one.",
+    a: "Following Jesus was never meant to be a solo journey. A church is a family that helps you grow, carries you when it's hard, and lets you help others. Start anywhere that loves Jesus and teaches the Bible. We'll gladly help you find one.",
     ref: "Hebrews 10:24–25",
     verse: "And let us consider how to stir up one another to love and good works, not neglecting to meet together.",
   },
@@ -130,14 +130,14 @@ const jsonLd = {
       "@id": `${SITE.url}/know-jesus#howto`,
       name: "How to become a Christian and start following Jesus",
       description:
-        "The good news in four steps — God loves you, sin separates us, Jesus made a way, and you can respond in faith today — with a prayer to pray and next steps to take.",
+        "The good news in four steps (God loves you, sin separates us, Jesus made a way, and you can respond in faith today) with a prayer to pray and next steps to take.",
       totalTime: "PT5M",
       step: [
         {
           "@type": "HowToStep",
           position: 1,
           name: "God loves you",
-          text: "You were created on purpose, for a purpose — to know God. He loves you more than you can imagine. (John 3:16)",
+          text: "You were created on purpose, for a purpose: to know God. He loves you more than you can imagine. (John 3:16)",
         },
         {
           "@type": "HowToStep",
@@ -149,7 +149,7 @@ const jsonLd = {
           "@type": "HowToStep",
           position: 3,
           name: "Jesus made a way",
-          text: "Jesus Christ — God's Son — died on the cross for your sins and rose from the dead. He paid the price you couldn't pay. (Romans 5:8)",
+          text: "Jesus Christ, God's Son, died on the cross for your sins and rose from the dead. He paid the price you couldn't pay. (Romans 5:8)",
         },
         {
           "@type": "HowToStep",
@@ -197,7 +197,7 @@ export default function KnowJesusPage() {
       <ScrollProgress />
       <Nav />
       <main id="main">
-        {/* Hero — carries the page h1 */}
+        {/* Hero: carries the page h1 */}
         <section className="relative overflow-hidden pb-10 pt-36 sm:pt-44">
           <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_50%_-20%,#1a1140_0%,#080a1f_50%,#05060f_100%)]" />
           <div className="aurora opacity-60" />
@@ -216,7 +216,7 @@ export default function KnowJesusPage() {
               <Reveal immediate delay={0.1}>
                 <p className="mx-auto mt-7 max-w-2xl text-lg leading-relaxed text-white/75 sm:text-xl">
                   God loves you. Sin separates us from Him. Jesus made a way. And
-                  you can respond today — right where you are, in the next two
+                  you can respond today, right where you are, in the next two
                   minutes.
                 </p>
               </Reveal>
@@ -244,7 +244,7 @@ export default function KnowJesusPage() {
               <Reveal delay={0.05}>
                 <p className="mx-auto mt-6 max-w-2xl text-lg text-white/70">
                   Salvation is a gift, not a graduation. Here are five simple
-                  next steps to help you grow — and a fuller guide to{" "}
+                  next steps to help you grow, and a fuller guide to{" "}
                   <a
                     href="/blog/i-just-became-a-christian-what-now"
                     className="font-semibold text-gold underline decoration-gold/50 underline-offset-4 hover:decoration-gold"
@@ -299,7 +299,7 @@ export default function KnowJesusPage() {
               </Reveal>
               <Reveal delay={0.05}>
                 <p className="mx-auto mt-6 max-w-2xl text-lg text-white/70">
-                  The things that hold people back — answered plainly, with
+                  The things that hold people back, answered plainly, with
                   what the Bible actually says.
                 </p>
               </Reveal>
@@ -355,7 +355,7 @@ export default function KnowJesusPage() {
               <Reveal delay={0.05}>
                 <p className="mx-auto mt-6 max-w-2xl text-lg text-white/70">
                   You don&apos;t need to have it all figured out to reach out.
-                  Ask us anything — no pressure, no judgment.
+                  Ask us anything: no pressure, no judgment.
                 </p>
               </Reveal>
               <Reveal delay={0.1}>

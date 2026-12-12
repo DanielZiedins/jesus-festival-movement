@@ -32,7 +32,7 @@ export const TOPICS: { key: TopicKey; title: string; blurb: string }[] = [
   {
     key: "attending",
     title: "Coming To A Festival",
-    blurb: "For anyone thinking of turning up — including if you're not religious.",
+    blurb: "For anyone thinking of turning up, including if you're not religious.",
   },
   {
     key: "planning",
@@ -58,7 +58,7 @@ export const ANSWERS: Answer[] = [
     q: "What is a Jesus Festival?",
     topic: "basics",
     short:
-      "A Jesus Festival is a free, public, outdoor Gospel event that brings churches across a city together for worship, testimonies, clear Gospel preaching, prayer ministry and often baptisms. It is evangelistic rather than internal — designed for people who don't attend church — and aims to leave ongoing outreach behind in the city.",
+      "A Jesus Festival is a free, public, outdoor Gospel event that brings churches across a city together for worship, testimonies, clear Gospel preaching, prayer ministry and often baptisms. It is evangelistic rather than internal (designed for people who don't attend church) and aims to leave ongoing outreach behind in the city.",
     detail: [
       "The format is deliberately simple: live worship led by musicians from several local churches, real people telling how their lives changed, a clear and unhurried Gospel message, and trained volunteers ready to pray with anyone who responds.",
       "What separates it from a concert or a conference is the goal. The event is a spark, not the point. Every festival is planned backwards from the question <em>what will still be running here in six months?</em>",
@@ -75,7 +75,7 @@ export const ANSWERS: Answer[] = [
     short:
       "Anyone God is calling to it. You do not need to be a pastor, run a large ministry, or have a budget. Most festivals begin with one person praying, a small core team of three to six committed believers, and local church partnership built one conversation at a time.",
     detail: [
-      "The first Jesus Festival in Hamilton, Ontario started exactly that way — no platform, no guarantee it would work, and a lot of unanswered questions.",
+      "The first Jesus Festival in Hamilton, Ontario started exactly that way: no platform, no guarantee it would work, and a lot of unanswered questions.",
       "The full 13-step playbook is free and public precisely so that no one has to be credentialed to use it.",
     ],
     links: [{ label: "Open the free playbook", href: "/start-a-jesus-festival/playbook" }],
@@ -85,10 +85,10 @@ export const ANSWERS: Answer[] = [
     q: "Is the Jesus Festival Movement tied to one denomination?",
     topic: "basics",
     short:
-      "No. Jesus Festivals are intentionally interdenominational. Churches partner around the essentials — Jesus Christ crucified and risen, salvation by grace through faith, the authority of Scripture, and the Great Commission — while differing convictions on secondary matters are respected rather than flattened.",
+      "No. Jesus Festivals are intentionally interdenominational. Churches partner around the essentials (Jesus Christ crucified and risen, salvation by grace through faith, the authority of Scripture, and the Great Commission) while differing convictions on secondary matters are respected rather than flattened.",
     detail: [
       "In practice we work in three tiers: essentials we agree on, convictions we differ on and don't make the price of admission, and preferences we let go of on purpose.",
-      "Most unity dies over preferences — whose sound system, whose logo, who prays first — rather than over doctrine.",
+      "Most unity dies over preferences (whose sound system, whose logo, who prays first) rather than over doctrine.",
     ],
     links: [
       { label: "Why city-wide unity is worth it", href: "/blog/why-city-wide-church-unity-is-worth-it" },
@@ -104,7 +104,7 @@ export const ANSWERS: Answer[] = [
       "Work through four phases: Foundation (pray, gather a core team, clarify the vision), Preparation (build church unity, secure a location, plan the structure, sort permits), the Festival itself (train evangelism volunteers, promote, host), and the Movement (follow up, plant ongoing outreach, help other cities do the same).",
     detail: [
       "That is the shape of our free 13-step playbook. Each step carries a realistic timeline, a practical checklist, and the specific mistake most teams make at that stage.",
-      "The order matters more than people expect. Church unity takes far longer than logistics, so it belongs early — everything downstream leans on it.",
+      "The order matters more than people expect. Church unity takes far longer than logistics, so it belongs early: everything downstream leans on it.",
     ],
     links: [{ label: "The 13-step playbook", href: "/start-a-jesus-festival/playbook" }],
   },
@@ -131,7 +131,7 @@ export const ANSWERS: Answer[] = [
       "The honest guidance: get three quotes for sound and stage, ask your municipality for the actual permit schedule rather than guessing, and never skip insurance to save money. In many cities, Kingdom-minded business owners are the reason free public Gospel events are financially possible at all.",
     ],
     links: [
-      { label: "Budget and logistics — step 7", href: "/start-a-jesus-festival/playbook" },
+      { label: "Budget and logistics: step 7", href: "/start-a-jesus-festival/playbook" },
       { label: "Kingdom work outside of Sunday", href: "/blog/kingdom-work-outside-of-sunday" },
     ],
   },
@@ -142,12 +142,12 @@ export const ANSWERS: Answer[] = [
     q: "Do you need a permit for an outdoor church event?",
     topic: "practical",
     short:
-      "In most cities, yes. Public parks and streets typically require an event permit, and amplified sound, temporary structures, food service and road closures often need separate approvals. Requirements differ by municipality, so contact your local council directly rather than assuming — and apply earlier than you think you need to.",
+      "In most cities, yes. Public parks and streets typically require an event permit, and amplified sound, temporary structures, food service and road closures often need separate approvals. Requirements differ by municipality, so contact your local council directly rather than assuming, and apply earlier than you think you need to.",
     detail: [
       "Ask specifically about noise bylaws and amplification limits. In our experience that is the single most common late surprise, and it can quietly reshape your whole run sheet.",
       "You will usually also be asked for proof of public liability insurance, a site plan, and an emergency or crowd-safety plan. Preparing those in advance makes the application dramatically smoother.",
     ],
-    links: [{ label: "Permits and logistics — step 7", href: "/start-a-jesus-festival/playbook" }],
+    links: [{ label: "Permits and logistics: step 7", href: "/start-a-jesus-festival/playbook" }],
   },
   {
     id: "volunteers",
@@ -161,7 +161,7 @@ export const ANSWERS: Answer[] = [
     ],
     links: [
       { label: "Sharing the Gospel with someone you know", href: "/blog/share-the-gospel-with-someone-you-already-know" },
-      { label: "Mobilizing evangelism — step 8", href: "/start-a-jesus-festival/playbook" },
+      { label: "Mobilizing evangelism: step 8", href: "/start-a-jesus-festival/playbook" },
       { label: "Recruiting and training volunteers", href: "/blog/how-to-recruit-and-train-volunteers-for-an-outreach-event" },
       { label: "Run an evangelism training night", href: "/blog/how-to-run-an-evangelism-training-night" },
     ],
@@ -187,7 +187,7 @@ export const ANSWERS: Answer[] = [
     short:
       "Go in person rather than emailing, ask what each church is already doing and offer to serve that, be explicit that you are not recruiting their people, and give partners real ownership rather than a logo on a poster. Start these conversations first, because unity takes longer than logistics.",
     detail: [
-      "Expect some no's, including a few that sting. Bless them, keep the door open, and don't make it public — the pastor who declines this year has watched how you handled it by the time you ask again.",
+      "Expect some no's, including a few that sting. Bless them, keep the door open, and don't make it public. The pastor who declines this year has watched how you handled it by the time you ask again.",
       "The relationships built while planning tend to outlast the event itself, which is the quiet compounding return on all the awkward coffees.",
     ],
     links: [
@@ -201,9 +201,9 @@ export const ANSWERS: Answer[] = [
     q: "What is evangelism?",
     topic: "faith",
     short:
-      "Evangelism is sharing the good news of Jesus — that God loves us, that Jesus died for our sins and rose again, and that anyone who turns from sin and trusts Him as Lord is forgiven and made new — and inviting people to respond. It isn't arguing or pressuring. Every Christian is called to it, and it usually starts with people you already know.",
+      "Evangelism is sharing the good news of Jesus (that God loves us, that Jesus died for our sins and rose again, and that anyone who turns from sin and trusts Him as Lord is forgiven and made new) and inviting people to respond. It isn't arguing or pressuring. Every Christian is called to it, and it usually starts with people you already know.",
     detail: [
-      "The word comes from the Greek <em>euangelion</em>, meaning good news. Evangelism is the doorway; discipleship — helping people follow Jesus day by day — is the house, and the Great Commission includes both.",
+      "The word comes from the Greek <em>euangelion</em>, meaning good news. Evangelism is the doorway; discipleship (helping people follow Jesus day by day) is the house, and the Great Commission includes both.",
     ],
     links: [
       { label: "What is evangelism? The full guide", href: "/blog/what-is-evangelism" },
@@ -215,9 +215,9 @@ export const ANSWERS: Answer[] = [
     q: "What is revival?",
     topic: "faith",
     short:
-      "Revival is a season when God renews the spiritual life of His people by His Spirit — deep repentance, fresh love for Jesus and Scripture, earnest prayer and holy living — which often overflows into many unbelievers coming to faith. It can't be manufactured by events or hype; Scripture's pattern is that it begins with God's people humbling themselves and praying.",
+      "Revival is a season when God renews the spiritual life of His people by His Spirit (deep repentance, fresh love for Jesus and Scripture, earnest prayer and holy living), which often overflows into many unbelievers coming to faith. It can't be manufactured by events or hype; Scripture's pattern is that it begins with God's people humbling themselves and praying.",
     detail: [
-      "History's best-known revivals — the First Great Awakening, the Welsh Revival of 1904–05, Azusa Street in 1906, the Hebrides in 1949–52 — were preceded by prayer, marked by repentance, and spilled out into evangelism.",
+      "History's best-known revivals (the First Great Awakening, the Welsh Revival of 1904–05, Azusa Street in 1906, the Hebrides in 1949–52) were preceded by prayer, marked by repentance, and spilled out into evangelism.",
     ],
     links: [
       { label: "What is revival? The full guide", href: "/blog/what-is-revival" },
@@ -231,7 +231,7 @@ export const ANSWERS: Answer[] = [
     short:
       "The Great Commission is Jesus' instruction to His followers in Matthew 28:18–20 to go and make disciples of all nations, baptizing them and teaching them to obey everything He commanded. It is given to the whole Church rather than to a professional class, and it is the mandate behind evangelistic work like Jesus Festivals.",
     detail: [
-      "Roughly 2.3 billion people today still have essentially no access to the Gospel — not that they have heard and declined, but that they have no realistic way of hearing at all.",
+      "Roughly 2.3 billion people today still have essentially no access to the Gospel: not that they have heard and declined, but that they have no realistic way of hearing at all.",
       "We hold that number as a frontier rather than a fear. There are around 2.6 billion Christians alive; the labour force is not small, it is largely dormant.",
     ],
     links: [
@@ -244,10 +244,10 @@ export const ANSWERS: Answer[] = [
     q: "How do I become a Christian?",
     topic: "faith",
     short:
-      "Turn from sin, believe that Jesus Christ died for you and rose again, and confess Him as Lord. You can do this in prayer wherever you are — no building, ritual or qualification is required. Then tell another believer, find a local church, read the Gospel of John, and ask about baptism.",
+      "Turn from sin, believe that Jesus Christ died for you and rose again, and confess Him as Lord. You can do this in prayer wherever you are. No building, ritual or qualification is required. Then tell another believer, find a local church, read the Gospel of John, and ask about baptism.",
     detail: [
       "A prayer as simple as this is enough: <em>&ldquo;Jesus, I believe You died for me and rose again. Forgive my sins. I turn to You. Be my Lord and Savior. Fill me with Your Spirit. Amen.&rdquo;</em>",
-      "Salvation is a gift received by faith, not a reward for cleaning yourself up first. If you prayed that and meant it, you are not on probation — you are family.",
+      "Salvation is a gift received by faith, not a reward for cleaning yourself up first. If you prayed that and meant it, you are not on probation. You are family.",
     ],
     links: [
       { label: "The Gospel, explained simply", href: "/know-jesus" },
@@ -261,7 +261,7 @@ export const ANSWERS: Answer[] = [
     q: "Does public evangelism still work?",
     topic: "faith",
     short:
-      "Public proclamation works best when it is paired with relationship. Most people come to faith through someone they already know, so the festivals that bear lasting fruit are the ones where believers personally invite friends, family and neighbours — and where trained volunteers follow up afterwards rather than leaving people alone.",
+      "Public proclamation works best when it is paired with relationship. Most people come to faith through someone they already know, so the festivals that bear lasting fruit are the ones where believers personally invite friends, family and neighbours, and where trained volunteers follow up afterwards rather than leaving people alone.",
     detail: [
       "A public event on its own tends to produce a spike. A public event surrounded by praying, inviting, following-up believers tends to produce a movement.",
       "That is why we put evangelism training before promotion in the playbook, and follow-up before celebration.",
@@ -290,22 +290,22 @@ export const ANSWERS: Answer[] = [
     q: "Can I bring my children to a Jesus Festival?",
     topic: "attending",
     short:
-      "Yes — festivals are planned to be family-friendly, with elements running alongside the main programme so parents can actually stay and listen. They're outdoor events, so bring water, sun protection and something to sit on, and check the specific festival page for that venue's facilities.",
+      "Yes, festivals are planned to be family-friendly, with elements running alongside the main programme so parents can actually stay and listen. They're outdoor events, so bring water, sun protection and something to sit on, and check the specific festival page for that venue's facilities.",
     detail: [
-      "Because it's outdoors and public, children stay your responsibility throughout — there's no drop-off childcare.",
+      "Because it's outdoors and public, children stay your responsibility throughout. There's no drop-off childcare.",
       "Practical details like washrooms, parking and accessibility vary by venue, so the page for each individual festival is the place to check.",
     ],
-    links: [{ label: "Jesus Festival Akuse — details", href: "/akuse" }],
+    links: [{ label: "Jesus Festival Akuse: details", href: "/akuse" }],
   },
   {
     id: "will-i-be-pressured",
     q: "Will I be pressured into anything?",
     topic: "attending",
     short:
-      "No. There is no collection, no sign-up sheet, and no pressure to sing, raise a hand or come forward. If there's an invitation to respond, taking it is entirely your choice — and choosing not to is completely fine. You can leave at any point without anyone stopping you.",
+      "No. There is no collection, no sign-up sheet, and no pressure to sing, raise a hand or come forward. If there's an invitation to respond, taking it is entirely your choice, and choosing not to is completely fine. You can leave at any point without anyone stopping you.",
     detail: [
       "We take this seriously, because good news that has to be forced on someone isn't being treated as good news.",
-      "If you do want to talk or be prayed for, there are trained people ready — but you have to come to them.",
+      "If you do want to talk or be prayed for, there are trained people ready, but you have to come to them.",
     ],
   },
   {
@@ -315,10 +315,10 @@ export const ANSWERS: Answer[] = [
     short:
       "Most festivals are streamed live so you can watch from anywhere. Each festival's page lists the platforms and the start times converted into several time zones. You can also read the Gospel message and pray at any time without waiting for an event.",
     detail: [
-      "If distance or health keeps you away, the invitation is exactly the same — you don't need to be in a field to meet Jesus.",
+      "If distance or health keeps you away, the invitation is exactly the same. You don't need to be in a field to meet Jesus.",
     ],
     links: [
-      { label: "Jesus Festival Akuse — stream & details", href: "/akuse" },
+      { label: "Jesus Festival Akuse: stream & details", href: "/akuse" },
       { label: "The Gospel, explained simply", href: "/know-jesus" },
     ],
   },
@@ -329,12 +329,12 @@ export const ANSWERS: Answer[] = [
     q: "Do you need insurance for a church event?",
     topic: "practical",
     short:
-      "Yes — public liability insurance is essential for any public gathering, and most municipalities require proof of it before granting a permit. Check whether your church's existing policy covers off-site events; many don't, and a separate event policy is needed. Never skip this to save money.",
+      "Yes, public liability insurance is essential for any public gathering, and most municipalities require proof of it before granting a permit. Check whether your church's existing policy covers off-site events; many don't, and a separate event policy is needed. Never skip this to save money.",
     detail: [
       "Ask your insurer specifically about amplified sound, temporary structures, water baptisms and volunteer stewards, since those are the items commonly excluded.",
-      "Get the certificate in writing well before the permit deadline — it is frequently the document that holds an application up.",
+      "Get the certificate in writing well before the permit deadline. It is frequently the document that holds an application up.",
     ],
-    links: [{ label: "Permits and logistics — step 7", href: "/start-a-jesus-festival/playbook" }],
+    links: [{ label: "Permits and logistics: step 7", href: "/start-a-jesus-festival/playbook" }],
   },
   {
     id: "how-many-volunteers",
@@ -347,7 +347,7 @@ export const ANSWERS: Answer[] = [
       "Roster in shifts so nobody serves for eight hours straight, and brief everyone before doors open.",
     ],
     links: [
-      { label: "Mobilizing evangelism — step 8", href: "/start-a-jesus-festival/playbook" },
+      { label: "Mobilizing evangelism: step 8", href: "/start-a-jesus-festival/playbook" },
       { label: "Every role, explained", href: "/blog/how-to-recruit-and-train-volunteers-for-an-outreach-event" },
     ],
   },
@@ -373,7 +373,7 @@ export const ANSWERS: Answer[] = [
       "Local radio, community noticeboards and shop windows are often free and still remarkably effective.",
     ],
     links: [
-      { label: "Promotion — step 9", href: "/start-a-jesus-festival/playbook" },
+      { label: "Promotion: step 9", href: "/start-a-jesus-festival/playbook" },
       { label: "Sharing your faith on social media", href: "/blog/how-to-share-your-faith-on-social-media" },
     ],
   },
@@ -384,7 +384,7 @@ export const ANSWERS: Answer[] = [
     q: "Isn't public evangelism just pushy?",
     topic: "faith",
     short:
-      "It can be, and when it is, it's wrong. The distinction is between announcing something publicly and coercing someone privately. A festival makes an open invitation in a public space that people are free to walk past, listen to, or ignore — with no pressure, no collection, and no one singled out.",
+      "It can be, and when it is, it's wrong. The distinction is between announcing something publicly and coercing someone privately. A festival makes an open invitation in a public space that people are free to walk past, listen to, or ignore, with no pressure, no collection, and no one singled out.",
     detail: [
       "Christians have a genuinely good reason to speak: we believe the news is true and that it matters. What we don't have is a licence to manipulate, shame or corner anyone.",
       "If you've experienced pushy evangelism, we're sorry. That isn't what this is meant to be, and where we've got it wrong we'd want to know.",
@@ -412,7 +412,7 @@ export const ANSWERS: Answer[] = [
     q: "What is baptism, and do I need to be baptized?",
     topic: "faith",
     short:
-      "Baptism is being immersed in water as a public declaration that you have died to your old life and been raised to new life in Jesus. It doesn't save you — faith in Christ does — but Jesus commanded it of His followers, and it's the normal first step of obedience after believing.",
+      "Baptism is being immersed in water as a public declaration that you have died to your old life and been raised to new life in Jesus. It doesn't save you (faith in Christ does), but Jesus commanded it of His followers, and it's the normal first step of obedience after believing.",
     detail: [
       "Festivals sometimes include baptisms on the day where a venue allows it. If not, any local church will gladly help you.",
       "You don't need to have your life sorted out first. Baptism marks a beginning, not a graduation.",
@@ -445,7 +445,7 @@ export const ANSWERS: Answer[] = [
     short:
       "Preach the Gospel clearly first, then invite people plainly and without pressure, telling them exactly what will happen if they come forward. Have a trained response team from your partner churches waiting at the front or a signed prayer tent: in pairs, wearing lanyards, never alone with a child. They listen, explain the Gospel simply, pray with each person, offer an optional connect card, and a local church follows up within 48 hours.",
     detail: [
-      "Name more than one response — giving your life to Jesus, coming back to Him, prayer for healing, or asking about baptism — and give people time to come. No tricks such as asking for raised hands with every head bowed and then asking those people to stand.",
+      "Name more than one response (giving your life to Jesus, coming back to Him, prayer for healing, or asking about baptism) and give people time to come. No tricks such as asking for raised hands with every head bowed and then asking those people to stand.",
       "When praying for healing, ask before touching anyone, make no promises God hasn't made, and never tell anyone to stop medication or medical care.",
     ],
     links: [
@@ -462,13 +462,13 @@ export const ANSWERS: Answer[] = [
       "Make contact within 48 hours, as a person rather than an organisation. Ask how they are, answer their actual questions, help them read a first Gospel for themselves, and introduce them face-to-face to one healthy local church. One real relationship beats any automated sequence.",
     detail: [
       "The window matters. Someone who responded on Saturday and has heard nothing by Wednesday has usually concluded, quietly, that it did not mean much to anyone. A short message the next morning changes that.",
-      "Introduce, don't refer. \"Here's a church you could try\" mostly fails. \"I'll meet you at the door on Sunday and sit with you\" mostly works — because the barrier was never information, it was walking into a room alone.",
+      "Introduce, don't refer. \"Here's a church you could try\" mostly fails. \"I'll meet you at the door on Sunday and sit with you\" mostly works, because the barrier was never information, it was walking into a room alone.",
       "Expect the questions to be practical, not theological: what do I do about my friends, my habits, my family, my Sunday mornings. Answer those honestly, including when the answer is that you're still working it out too.",
-      "Track it, or you will lose people to good intentions. A shared list of names, who is following up, and what happened is not bureaucracy — it is the difference between a number reported and a person discipled.",
+      "Track it, or you will lose people to good intentions. A shared list of names, who is following up, and what happened is not bureaucracy. It is the difference between a number reported and a person discipled.",
     ],
     links: [
-      { label: "The first 48 hours — the full guide", href: "/blog/how-to-follow-up-with-a-new-believer" },
-      { label: "Kingdom Base — free follow-up tool", href: "https://KingdomBase.App" },
+      { label: "The first 48 hours: the full guide", href: "/blog/how-to-follow-up-with-a-new-believer" },
+      { label: "Kingdom Base: free follow-up tool", href: "https://KingdomBase.App" },
       { label: "The Gospel, explained simply", href: "/know-jesus" },
       { label: "What is discipleship?", href: "/blog/what-is-discipleship" },
       { label: "How to read the Bible for the first time", href: "/blog/how-to-read-the-bible-for-the-first-time" },
@@ -484,7 +484,7 @@ export const ANSWERS: Answer[] = [
     short:
       "Dates for Jesus Festival Hamilton 2027 have not been announced yet. The most recent festival ran September 4–5, 2026 at Gage Park in Hamilton, Ontario. The official place to get the 2027 dates first is JesusFestival.ca/2027.",
     detail: [
-      "Every Jesus Festival is free and open to everyone. While you wait, you can pray, serve, or <a href=\"/start-a-jesus-festival\">start one in your own city</a> — every festival so far began with a handful of local believers praying.",
+      "Every Jesus Festival is free and open to everyone. While you wait, you can pray, serve, or <a href=\"/start-a-jesus-festival\">start one in your own city</a>. Every festival so far began with a handful of local believers praying.",
     ],
     links: [
       { label: "Jesus Festival 2027 updates", href: "https://www.jesusfestival.ca/2027" },
@@ -512,7 +512,7 @@ export const ANSWERS: Answer[] = [
     q: "How can I support the work of Jesus Festival Movement?",
     topic: "basics",
     short:
-      "Pray first — for boldness, for the people being reached, and for the outreach groups being raised up. If the Lord prompts you, give: Daniel and Katie Ziedins, who lead the work, are supported through e3 Canada's own secure giving page. And go yourself — learn to share your faith and start where you live.",
+      "Pray first: for boldness, for the people being reached, and for the outreach groups being raised up. If the Lord prompts you, give: Daniel and Katie Ziedins, who lead the work, are supported through e3 Canada's own secure giving page. And go yourself: learn to share your faith and start where you live.",
     detail: [
       "Daniel and Katie began weekly street evangelism in Hamilton in 2014 and now serve with e3 Canada and I Am Second, equipping believers to evangelize and helping establish multiplying churches.",
       "Their own updates and the full story of the ministry are at KD-Ziedins.com.",
@@ -529,7 +529,7 @@ export const ANSWERS: Answer[] = [
     q: "What are good outreach ideas for a church?",
     topic: "planning",
     short:
-      "The outreach that reaches people is repeatable, relational and has a clear next step. Start with things anyone can do this week — prayer walking, praying by name for the people you already know, learning to share your story — then build something weekly as a small team, and gather across churches once a year. Plan follow-up before any of it.",
+      "The outreach that reaches people is repeatable, relational and has a clear next step. Start with things anyone can do this week (prayer walking, praying by name for the people you already know, learning to share your story), then build something weekly as a small team, and gather across churches once a year. Plan follow-up before any of it.",
     detail: [
       "Weekly street outreach with practical care, testimony nights people can bring friends to, and serving alongside ministries already working in your city all tend to out-reach one-off events.",
       "Whatever you choose, decide in advance who follows up with anyone who responds, and how quickly.",
@@ -562,7 +562,7 @@ export const ANSWERS: Answer[] = [
     q: "Do you need a music licence for a worship event?",
     topic: "practical",
     short:
-      "Usually yes, and it is easy to miss. Most churches hold a licence that covers their own premises only — an outdoor or public venue typically needs separate event coverage for performing copyrighted songs, and streaming the event needs its own permission again. Check before you publish a set list.",
+      "Usually yes, and it is easy to miss. Most churches hold a licence that covers their own premises only. An outdoor or public venue typically needs separate event coverage for performing copyrighted songs, and streaming the event needs its own permission again. Check before you publish a set list.",
     detail: [
       "The three permissions people confuse: performing songs live, reproducing lyrics on a screen, and streaming or recording them. They are not the same licence, and a streamed festival needs all three.",
       "Requirements differ by country and by venue, so confirm with your own licensing body and with the venue itself rather than assuming your church's existing cover travels.",
@@ -596,17 +596,17 @@ export const ANSWERS: Answer[] = [
     q: "How do you fund a Jesus Festival, and should you take an offering?",
     topic: "planning",
     short:
-      "Most festivals are funded by partner churches sharing the cost, plus local businesses and individuals who want to give. Keep the event itself free with no offering taken — the moment a stranger suspects the invitation has a price, the Gospel gets heard as a pitch instead of a gift.",
+      "Most festivals are funded by partner churches sharing the cost, plus local businesses and individuals who want to give. Keep the event itself free with no offering taken. The moment a stranger suspects the invitation has a price, the Gospel gets heard as a pitch instead of a gift.",
     detail: [
       "Split the budget across partnering churches early, in writing. Money is the single most common thing that quietly damages unity between congregations afterwards.",
       "Give people a way to give that a visitor never sees: a link, a giving page, a conversation with people already committed. Generosity is not the problem; a bucket passed in front of someone hearing about Jesus for the first time is.",
-      "Businesses in your city will often cover a specific line item — the sound system, the water, the printing — when they will not write a general cheque. Ask for the thing, not the amount.",
+      "Businesses in your city will often cover a specific line item (the sound system, the water, the printing) when they will not write a general cheque. Ask for the thing, not the amount.",
       "Publish what you spent to the churches who gave. Nothing builds the confidence to do it again like an honest number.",
     ],
     links: [
       { label: "How much does it cost?", href: "/answers#cost" },
       { label: "Getting churches working together", href: "/answers#church-unity" },
-      { label: "Lions Den Alliance — Kingdom businesses", href: "https://LionsDenAlliance.com" },
+      { label: "Lions Den Alliance: Kingdom businesses", href: "https://LionsDenAlliance.com" },
     ],
   },
   {
@@ -618,7 +618,7 @@ export const ANSWERS: Answer[] = [
     detail: [
       "Check the city's own calendar before you fix a date. Clashing with a major sports fixture, a civic festival or a public holiday weekend can quietly halve your attendance and your volunteer pool at the same time.",
       "Daylight is a real constraint for evening sessions, and it is the thing teams forget when they pick a date in the dark of winter.",
-      "Weekends carry more people, but a two-day festival that includes a weekday evening can reach a completely different crowd — shift workers, students, people who are never free on Saturdays.",
+      "Weekends carry more people, but a two-day festival that includes a weekday evening can reach a completely different crowd: shift workers, students, people who are never free on Saturdays.",
     ],
     links: [
       { label: "How far in advance should you plan?", href: "/answers#how-far-in-advance" },
@@ -630,12 +630,12 @@ export const ANSWERS: Answer[] = [
     q: "How do you know if an evangelistic event actually worked?",
     topic: "practical",
     short:
-      "Count what you can honestly count — people who came, people who asked to be contacted, people who were connected to a church, people still walking with Jesus six months later. The last number is the only one that really matters, and it is the one almost nobody goes back to measure.",
+      "Count what you can honestly count: people who came, people who asked to be contacted, people who were connected to a church, people still walking with Jesus six months later. The last number is the only one that really matters, and it is the one almost nobody goes back to measure.",
     detail: [
       "Attendance is the easiest number and the least meaningful. Response cards are better. Actual church connections made in the following month are better still.",
       "Set the six-month review before the event, and put it in someone's calendar. A team that has already agreed to look honestly at the fruit plans a very different follow-up process.",
       "Resist inflating figures, even gently. Reported numbers travel, get repeated, and eventually someone builds a plan on them. An honest small number is worth more to the next city than an impressive vague one.",
-      "Some fruit is genuinely uncountable — a reconciled family, a believer who found their courage, a church that will now work with the church down the road. Note those too, or your review will undervalue the day.",
+      "Some fruit is genuinely uncountable: a reconciled family, a believer who found their courage, a church that will now work with the church down the road. Note those too, or your review will undervalue the day.",
     ],
     links: [
       { label: "What happens after the festival", href: "/blog/what-happens-after-the-festival" },
@@ -654,7 +654,7 @@ export const ANSWERS: Answer[] = [
     ],
     links: [
       { label: "The full three-minute guide", href: "/blog/how-to-share-your-testimony" },
-      { label: "I Am Reborn — real testimonies", href: "https://IAmReborn.net" },
+      { label: "I Am Reborn: real testimonies", href: "https://IAmReborn.net" },
     ],
   },
   {
@@ -662,11 +662,11 @@ export const ANSWERS: Answer[] = [
     q: "What if we do all this and nobody responds?",
     topic: "faith",
     short:
-      "Then you have still obeyed, and the Gospel has still been preached in your city — which is the part you were actually asked to do. Response is not the measure of faithfulness. Seed goes into ground you cannot see into, and some of it comes up years after the people who sowed it have stopped watching.",
+      "Then you have still obeyed, and the Gospel has still been preached in your city, which is the part you were actually asked to do. Response is not the measure of faithfulness. Seed goes into ground you cannot see into, and some of it comes up years after the people who sowed it have stopped watching.",
     detail: [
       "Plenty of faithful gatherings have had quiet altar calls and loud fruit a decade later. You are rarely in a position to judge your own harvest on the day.",
       "There is also a real, unglamorous benefit that shows up immediately: churches that had never spoken now know each other, and believers who had never said anything out loud have now done it once.",
-      "If it genuinely did not work, review it honestly and go again wiser. The alternative — never gathering the city because it might be disappointing — is not the safer option it feels like.",
+      "If it genuinely did not work, review it honestly and go again wiser. The alternative (never gathering the city because it might be disappointing) is not the safer option it feels like.",
       "Paul planted, Apollos watered, God gave the growth. Two of those three jobs are yours, and neither of them is growth.",
     ],
     links: [
@@ -683,7 +683,7 @@ export const ANSWERS: Answer[] = [
       "The Gospel is the good news that God, who made us and loves us, sent His Son Jesus to rescue us. We have all turned away from God, and sin separates us from Him. Jesus died on the cross in our place and rose again, and anyone who turns from sin and trusts Him as Lord is forgiven and given new, eternal life as a gift.",
     detail: [
       "Paul summarises it as of first importance: &ldquo;that Christ died for our sins in accordance with the Scriptures, that he was buried, that he was raised on the third day&rdquo; (1 Corinthians 15:3–4).",
-      "It is good news, not good advice — an announcement of what God has done, not a list of what we must do to earn His approval.",
+      "It is good news, not good advice: an announcement of what God has done, not a list of what we must do to earn His approval.",
     ],
     links: [
       { label: "What is the Gospel? The full guide", href: "/blog/what-is-the-gospel" },
@@ -695,10 +695,10 @@ export const ANSWERS: Answer[] = [
     q: "What is the true meaning of Christmas?",
     topic: "faith",
     short:
-      "Christmas celebrates the birth of Jesus Christ — Christians believe God the Son became a human being to save people from their sins and bring them back to God. The Bible calls Him Immanuel, which means God with us. Gifts, lights and gatherings point to that greater gift.",
+      "Christmas celebrates the birth of Jesus Christ. Christians believe God the Son became a human being to save people from their sins and bring them back to God. The Bible calls Him Immanuel, which means God with us. Gifts, lights and gatherings point to that greater gift.",
     detail: [
-      "The angels announced it as &ldquo;good news of great joy that will be for all the people&rdquo; (Luke 2:10) — first to shepherds on a night shift, not to the powerful.",
-      "The four weeks before Christmas, Advent, are a season of preparing for it — and one of the easiest times of year to invite someone to church.",
+      "The angels announced it as &ldquo;good news of great joy that will be for all the people&rdquo; (Luke 2:10), first to shepherds on a night shift, not to the powerful.",
+      "The four weeks before Christmas, Advent, are a season of preparing for it, and one of the easiest times of year to invite someone to church.",
     ],
     links: [
       { label: "The true meaning of Christmas", href: "/blog/the-true-meaning-of-christmas" },
@@ -710,9 +710,9 @@ export const ANSWERS: Answer[] = [
     q: "How should I answer hard questions about my faith?",
     topic: "faith",
     short:
-      "Listen first and ask what is behind the question. Answer honestly, admit what you don't know and offer to find out, and keep pointing to Jesus — His life, death and resurrection. The Bible asks Christians to give a reason for their hope with gentleness and respect (1 Peter 3:15). The goal is to help the person, not win the argument.",
+      "Listen first and ask what is behind the question. Answer honestly, admit what you don't know and offer to find out, and keep pointing to Jesus: His life, death and resurrection. The Bible asks Christians to give a reason for their hope with gentleness and respect (1 Peter 3:15). The goal is to help the person, not win the argument.",
     detail: [
-      "Many hard questions — especially about suffering — come from personal pain. Grieve with people before you explain anything.",
+      "Many hard questions, especially about suffering, come from personal pain. Grieve with people before you explain anything.",
       "Your own story of what Jesus has done is something nobody can argue with; have a short version ready.",
     ],
     links: [
@@ -725,10 +725,10 @@ export const ANSWERS: Answer[] = [
     q: "Who is Jesus?",
     topic: "faith",
     short:
-      "Jesus of Nazareth was a Jewish teacher from first-century Galilee, crucified under the Roman governor Pontius Pilate around AD 30–33. Christians believe He is the Son of God — fully God and fully human — who died for the sins of the world, rose from the dead, and invites everyone to follow Him.",
+      "Jesus of Nazareth was a Jewish teacher from first-century Galilee, crucified under the Roman governor Pontius Pilate around AD 30–33. Christians believe He is the Son of God, fully God and fully human, who died for the sins of the world, rose from the dead, and invites everyone to follow Him.",
     detail: [
       "Almost all historians accept that He lived and was crucified; the Roman historian Tacitus and the Jewish historian Josephus both mention Him.",
-      "He claimed to forgive sins, accepted worship and said &ldquo;I and the Father are one&rdquo; (John 10:30) — claims no ordinary teacher makes.",
+      "He claimed to forgive sins, accepted worship and said &ldquo;I and the Father are one&rdquo; (John 10:30), claims no ordinary teacher makes.",
     ],
     links: [
       { label: "Who is Jesus? A clear introduction", href: "/blog/who-is-jesus" },
@@ -770,9 +770,9 @@ export const ANSWERS: Answer[] = [
     q: "Who is the Holy Spirit?",
     topic: "faith",
     short:
-      "The Holy Spirit is God — the third person of the Trinity with the Father and the Son. He is a person, not a force: He gives new birth, lives in every Christian, helps them pray and understand the Bible, makes them more like Jesus, and gives courage to share the Gospel (Acts 1:8).",
+      "The Holy Spirit is God: the third person of the Trinity with the Father and the Son. He is a person, not a force: He gives new birth, lives in every Christian, helps them pray and understand the Bible, makes them more like Jesus, and gives courage to share the Gospel (Acts 1:8).",
     detail: [
-      "The Bible describes Him teaching, speaking, praying for believers and being grieved — things only a person does.",
+      "The Bible describes Him teaching, speaking, praying for believers and being grieved: things only a person does.",
       "His character grown in a Christian is called the fruit of the Spirit: love, joy, peace, patience, kindness, goodness, faithfulness, gentleness and self-control (Galatians 5:22–23).",
     ],
     links: [
@@ -784,7 +784,7 @@ export const ANSWERS: Answer[] = [
     q: "When does Advent start?",
     topic: "faith",
     short:
-      "Advent begins on the fourth Sunday before Christmas Day, so its date moves each year — always between November 27 and December 3. In 2026 Advent begins on Sunday, November 29; in 2027 on Sunday, November 28. It runs until Christmas Eve, and many churches mark its four Sundays with hope, peace, joy and love.",
+      "Advent begins on the fourth Sunday before Christmas Day, so its date moves each year, always between November 27 and December 3. In 2026 Advent begins on Sunday, November 29; in 2027 on Sunday, November 28. It runs until Christmas Eve, and many churches mark its four Sundays with hope, peace, joy and love.",
     detail: [
       "Advent comes from the Latin adventus, meaning coming or arrival: it looks back to Jesus' birth and forward to His return.",
       "Our free Advent prayer guide gives one week for each theme, with Scripture, prayers for your city and a simple action.",
@@ -802,7 +802,7 @@ export const ANSWERS: Answer[] = [
     short:
       "Most Christmas Eve services last about an hour and include familiar carols, Bible readings of the Christmas story, a short talk about why Jesus came, prayer, and often candles during the final carol. Visitors are especially welcome: wear whatever is comfortable, and you won't be expected to sing, give money or share your details.",
     detail: [
-      "Arrive about 15 minutes early — Christmas services fill up — and ask the welcome team anything.",
+      "Arrive about 15 minutes early (Christmas services fill up) and ask the welcome team anything.",
       "Earlier services are often more family-focused; later ones are usually quieter and candlelit.",
     ],
     links: [
@@ -843,13 +843,27 @@ export const ANSWERS: Answer[] = [
     q: "What can I do if I'm lonely at Christmas?",
     topic: "faith",
     short:
-      "You're far from alone in feeling this way. Plan Christmas Day ahead so it has shape, tell one person you'll be on your own, and look for a Christmas service or community meal — churches welcome everyone. Serving others helps too. If you're in crisis in Canada or the US, call or text 988 any time; in an emergency call 911.",
+      "You're far from alone in feeling this way. Plan Christmas Day ahead so it has shape, tell one person you'll be on your own, and look for a Christmas service or community meal. Churches welcome everyone. Serving others helps too. If you're in crisis in Canada or the US, call or text 988 any time; in an emergency call 911.",
     detail: [
-      "The first Christmas happened among outsiders: a family with no room and shepherds on the night shift. Jesus is called Immanuel, \"God with us\" — near to the lonely and the grieving.",
+      "The first Christmas happened among outsiders: a family with no room and shepherds on the night shift. Jesus is called Immanuel, \"God with us\", near to the lonely and the grieving.",
     ],
     links: [
       { label: "Lonely at Christmas? You're not alone", href: "/blog/lonely-at-christmas" },
       { label: "Going to church on Christmas Eve for the first time", href: "/blog/going-to-church-on-christmas-eve-for-the-first-time" },
+    ],
+  },
+  {
+    id: "new-year-with-god",
+    q: "How do I start the new year with God?",
+    topic: "faith",
+    short:
+      "Start small and start with Jesus. Choose one daily time to read a short Bible passage and pray for ten minutes, join a church and a small group, and pray every day for one or two people who don't yet know Him. When you miss a day, just start again the next. Small, repeated steps last longer than big resolutions.",
+    detail: [
+      "A good first reading plan is the Gospel of John: one chapter a day for 21 days, with a key verse and one question for each.",
+    ],
+    links: [
+      { label: "How to start the new year with God", href: "/blog/how-to-start-the-new-year-with-god" },
+      { label: "21 days in the Gospel of John", href: "/resources/gospel-of-john-reading-plan" },
     ],
   },
 ];

@@ -77,7 +77,7 @@ const homeStructuredData = () => ({
       "@type": "WebPage",
       "@id": `${SITE.url}/#webpage`,
       url: SITE.url,
-      name: "Jesus Festival Movement — Gospel Festivals for Cities & Nations",
+      name: "Jesus Festival Movement: Gospel Festivals for Cities & Nations",
       description: SITE.description,
       isPartOf: { "@id": `${SITE.url}/#website` },
       about: { "@id": `${SITE.url}/#organization` },

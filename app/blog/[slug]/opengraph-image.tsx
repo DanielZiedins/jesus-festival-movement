@@ -8,7 +8,7 @@ export function generateStaticParams() {
   return POSTS.map((p) => ({ slug: p.slug }));
 }
 
-export const alt = "Jesus Festival Movement — The Journal";
+export const alt = "Jesus Festival Movement | The Journal";
 
 // Next 15+ delivers route params as a Promise; without awaiting it every
 // post's card silently fell back to the generic "The Journal" title.

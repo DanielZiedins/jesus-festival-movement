@@ -36,7 +36,7 @@ export const CATEGORIES: {
     key: "festivals",
     title: "The Festivals",
     blurb:
-      "Where the movement gathers — the events themselves and the app that runs them.",
+      "Where the movement gathers: the events themselves and the app that runs them.",
   },
   {
     key: "tools",
@@ -59,7 +59,7 @@ export const CATEGORIES: {
     key: "marketplace",
     title: "Kingdom In The Marketplace",
     blurb:
-      "Business, creativity and work done as worship — because ministry isn't only what happens on a stage.",
+      "Business, creativity and work done as worship, because ministry isn't only what happens on a stage.",
   },
 ];
 
@@ -77,7 +77,7 @@ export const NETWORK: NetworkSite[] = [
     key: "jf-ca",
     name: "JesusFestival.ca",
     url: "https://JesusFestival.ca",
-    tagline: "Jesus Festival Hamilton — where the vision began",
+    tagline: "Jesus Festival Hamilton: where the vision began",
     why: "The original festival. See what an actual event looks like before you plan your own.",
     category: "festivals",
   },
@@ -85,7 +85,7 @@ export const NETWORK: NetworkSite[] = [
     key: "jf-niagara",
     name: "JesusFestivalNiagara.com",
     url: "https://JesusFestivalNiagara.com",
-    tagline: "Jesus Festival Niagara — the expansion",
+    tagline: "Jesus Festival Niagara: the expansion",
     why: "Proof the model travels. A second region, the same Gospel.",
     category: "festivals",
   },
@@ -94,7 +94,7 @@ export const NETWORK: NetworkSite[] = [
     name: "JesusFestival.app",
     url: "https://JesusFestival.app",
     tagline: "The festival companion app",
-    why: "Schedule, map, and next steps in your pocket on the day — and a way to stay connected after.",
+    why: "Schedule, map, and next steps in your pocket on the day, and a way to stay connected after.",
     category: "festivals",
   },
 
@@ -104,7 +104,7 @@ export const NETWORK: NetworkSite[] = [
     name: "OikosMap.com",
     url: "https://OikosMap.com",
     tagline: "Map the people God has already placed around you",
-    why: "The single most useful free tool we point people to. Most people meet Jesus through someone they already know — this helps you see who that is and pray for them by name.",
+    why: "The single most useful free tool we point people to. Most people meet Jesus through someone they already know. This helps you see who that is and pray for them by name.",
     category: "tools",
   },
   {
@@ -153,7 +153,7 @@ export const NETWORK: NetworkSite[] = [
     key: "seekfirst",
     name: "SeekFirst.World",
     url: "https://www.seekfirst.world",
-    tagline: "Seek first the Kingdom — a movement of surrendered lives",
+    tagline: "Seek first the Kingdom: a movement of surrendered lives",
     why: "The heart posture underneath all of this. Read it when your motives need re-centring.",
     category: "mission",
   },
@@ -171,7 +171,7 @@ export const NETWORK: NetworkSite[] = [
     key: "tkn",
     name: "ThyKingdom.net",
     url: "https://ThyKingdom.net",
-    tagline: "Thy Kingdom Network — the wider family",
+    tagline: "Thy Kingdom Network: the wider family",
     why: "The network all of these initiatives belong to, and where the team lives.",
     category: "people",
   },
@@ -179,7 +179,7 @@ export const NETWORK: NetworkSite[] = [
     key: "kd",
     name: "KD-Ziedins.com",
     url: "https://KD-Ziedins.com",
-    tagline: "Daniel & Katie — Love Overflow",
+    tagline: "Daniel & Katie: Love Overflow",
     why: "The marriage and family behind the movement. Ministry starts at home.",
     category: "people",
   },

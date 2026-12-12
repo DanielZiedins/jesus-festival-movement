@@ -13,18 +13,18 @@ const RESOURCES: { group: string; items: Resource[] }[] = [
   {
     group: "Printables",
     items: [
-      { title: "Christmas invitation card maker", text: "Add your church's details, preview it live, and print four invitation cards per page — free, no sign-up.", href: "/resources/christmas-invitation" },
-      { title: "Advent prayer guide for your city", text: "Four printable weeks of Hope, Peace, Joy and Love — Scripture, prayers for your city and one action each week.", href: "/resources/advent-prayer-guide" },
+      { title: "Christmas invitation card maker", text: "Add your church's details, preview it live, and print four invitation cards per page, free, no sign-up.", href: "/resources/christmas-invitation" },
+      { title: "Advent prayer guide for your city", text: "Four printable weeks of Hope, Peace, Joy and Love: Scripture, prayers for your city and one action each week.", href: "/resources/advent-prayer-guide" },
       { title: "Response team training card", text: "What your altar call and prayer team does when someone comes forward, on two printable pages.", href: "/resources/response-team" },
       { title: "Prayer walk guide", text: "A short, practical way to pray for your city one street at a time.", href: "/resources/prayer-walk" },
-      { title: "Starter guide (PDF)", text: "The basics of how to start a Jesus Festival — a free 10-page guide to download and share with your team.", href: "/resources/basics-how-to-start-a-jesus-festival.pdf", download: true },
+      { title: "Starter guide (PDF)", text: "The basics of how to start a Jesus Festival: a free 10-page guide to download and share with your team.", href: "/resources/basics-how-to-start-a-jesus-festival.pdf", download: true },
     ],
   },
   {
     group: "Planning",
     items: [
       { title: "The 13-step festival playbook", text: "Timelines, checklists and the mistake most teams make at every stage.", href: "/start-a-jesus-festival/playbook" },
-      { title: "Start a Jesus Festival", text: "The prayerful, practical front door — plus every free tool for your team.", href: "/start-a-jesus-festival" },
+      { title: "Start a Jesus Festival", text: "The prayerful, practical front door, plus every free tool for your team.", href: "/start-a-jesus-festival" },
       { title: "Plan an outdoor worship night", text: "A simpler first step toward a festival.", href: "/blog/how-to-plan-an-outdoor-worship-night" },
     ],
   },
@@ -49,7 +49,7 @@ const RESOURCES: { group: string; items: Resource[] }[] = [
 ];
 
 export const metadata: Metadata = {
-  title: "Free Resources — Printables, Guides & Tools For Evangelism",
+  title: "Free Resources: Printables, Guides & Tools For Evangelism",
   description:
     "Free printable resources and tools for churches and believers: an Advent prayer guide, a response team training card, a prayer walk guide, a festival starter PDF, the 13-step playbook, and more.",
   keywords: [
@@ -63,8 +63,8 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: `${SITE.url}/resources`,
-    title: "Free Resources — Jesus Festival Movement",
-    description: "Printables, guides and tools for reaching your city — all free.",
+    title: "Free Resources | Jesus Festival Movement",
+    description: "Printables, guides and tools for reaching your city, all free.",
   },
 };
 

@@ -1,7 +1,7 @@
 import { ImageResponse } from "next/og";
 
 export const alt =
-  "Jesus Festival Akuse — 3–4 September 2026, Akuse Taxi Station, Ghana";
+  "Jesus Festival Akuse: 3–4 September 2026, Akuse Taxi Station, Ghana";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 

@@ -32,7 +32,7 @@ const WEEKS = [
     scripture: "The people who walked in darkness have seen a great light; those who dwelt in a land of deep darkness, on them has light shone.",
     ref: "Isaiah 9:2",
     prayer: "Jesus, Light of the world, shine into the dark places of our city. Where people feel hopeless this season, let them find hope in You.",
-    pray: ["People who are lonely or grieving this Christmas", "Anyone facing the season without enough", "Your city by name — its streets, homes and leaders"],
+    pray: ["People who are lonely or grieving this Christmas", "Anyone facing the season without enough", "Your city by name: its streets, homes and leaders"],
     act: "Write down three people you'll invite to a Christmas service, and pray for them by name every day this week.",
   },
   {
@@ -41,7 +41,7 @@ const WEEKS = [
     ref: "Isaiah 9:6",
     prayer: "Prince of Peace, bring Your peace to troubled homes, divided families and anxious hearts in our city. Make Your church peacemakers.",
     pray: ["Families under strain this season", "Neighbourhoods and communities in conflict", "Churches across the city to work together in unity"],
-    act: "Reach out to someone you've drifted from or disagreed with — a message, a card or a coffee.",
+    act: "Reach out to someone you've drifted from or disagreed with: a message, a card or a coffee.",
   },
   {
     theme: "Joy",
@@ -57,14 +57,14 @@ const WEEKS = [
     ref: "John 3:16",
     prayer: "Father, thank You for the gift of Your Son. Fill us with Your love for the people around us, and let many receive that gift this Christmas.",
     pray: ["Anyone who will hear the Gospel at a Christmas service", "People who will be alone on Christmas Day", "Those who serve: shelters, hospitals, emergency workers"],
-    act: "Serve someone who will be alone — a meal, a visit or a seat at your table.",
+    act: "Serve someone who will be alone: a meal, a visit or a seat at your table.",
   },
 ] as const;
 
 export const metadata: Metadata = {
   title: "Advent Prayer Guide For Your City (Free & Printable)",
   description:
-    "A free, printable four-week Advent prayer guide — Hope, Peace, Joy and Love — with Scripture, prayers for your city, people to pray for, and one simple action each week, leading to Christmas Day.",
+    "A free, printable four-week Advent prayer guide (Hope, Peace, Joy and Love) with Scripture, prayers for your city, people to pray for, and one simple action each week, leading to Christmas Day.",
   keywords: [
     "advent prayer guide",
     "advent prayers for the city",
@@ -77,7 +77,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: `${SITE.url}/resources/advent-prayer-guide`,
-    title: "Advent Prayer Guide For Your City — Jesus Festival Movement",
+    title: "Advent Prayer Guide For Your City | Jesus Festival Movement",
     description: "Four weeks of praying for your city: Hope, Peace, Joy and Love.",
   },
 };
@@ -92,7 +92,7 @@ export default function AdventGuidePage() {
         "@type": "HowTo",
         "@id": `${url}#guide`,
         name: "How to pray for your city through Advent",
-        description: "Four weeks of Advent prayer for your city — Hope, Peace, Joy and Love — leading to Christmas Day.",
+        description: "Four weeks of Advent prayer for your city (Hope, Peace, Joy and Love) leading to Christmas Day.",
         step: WEEKS.map((w, i) => ({
           "@type": "HowToStep",
           position: i + 1,
@@ -127,7 +127,7 @@ export default function AdventGuidePage() {
                 <span className="block text-gradient-gold">for your city.</span>
               </h1>
               <p className="mt-7 max-w-3xl text-xl leading-relaxed text-white/75">
-                Four weeks of Hope, Peace, Joy and Love — praying for the people
+                Four weeks of Hope, Peace, Joy and Love, praying for the people
                 and streets around you as Christmas draws near. Use it alone, as
                 a family, or as a church.
               </p>
@@ -149,7 +149,7 @@ export default function AdventGuidePage() {
                 <p className="mt-4 leading-relaxed text-white/75">
                   Each Sunday, read the Scripture and pray the prayer. During the
                   week, pray for the people listed and say your city&apos;s name
-                  to God. Then do the one action. Five minutes a day is plenty —
+                  to God. Then do the one action. Five minutes a day is plenty:
                   and it goes further with a few friends praying the same thing.
                   If you can, take it on a{" "}
                   <Link href="/resources/prayer-walk" className="font-semibold text-gold underline decoration-gold/50 underline-offset-4 hover:decoration-gold">
@@ -199,7 +199,7 @@ export default function AdventGuidePage() {
                 </blockquote>
                 <p className="mt-5 font-display text-lg leading-snug text-white">
                   Jesus, You came near. Thank You. Let everyone who heard the good
-                  news this season come to know You — and keep our city in Your
+                  news this season come to know You, and keep our city in Your
                   light all year long.
                 </p>
               </article>

@@ -79,7 +79,7 @@ export default function Footer() {
                 Privacy
               </Link>
             </p>
-            {/* Deliberately quiet — for people who are sent here. */}
+            {/* Deliberately quiet: for people who are sent here. */}
             <p className="mt-2 text-[0.72rem] text-white/50">
               <Link
                 href="/partner"

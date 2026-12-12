@@ -57,20 +57,20 @@ export const metadata: Metadata = {
     locale: "en_CA",
     url: SITE.url,
     siteName: SITE.name,
-    title: "Jesus Festival Movement — Gospel Festivals for Cities & Nations",
+    title: "Jesus Festival Movement: Gospel Festivals for Cities & Nations",
     description: SITE.tagline,
     images: [
       {
         url: "/opengraph-image",
         width: 1200,
         height: 630,
-        alt: "Jesus Festival Movement — From Hamilton, Ontario to the nations",
+        alt: "Jesus Festival Movement | From Hamilton, Ontario to the nations",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Jesus Festival Movement — Gospel Festivals for Cities & Nations",
+    title: "Jesus Festival Movement: Gospel Festivals for Cities & Nations",
     description: SITE.tagline,
     images: ["/opengraph-image"],
   },

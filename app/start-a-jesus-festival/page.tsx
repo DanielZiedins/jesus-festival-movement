@@ -87,7 +87,7 @@ export default function StartJesusFestivalPage() {
               <Link href="/" className="inline-flex items-center gap-2 text-sm font-semibold text-white/60 transition hover:text-gold"><span aria-hidden="true">←</span> Back to the movement</Link>
               <p className="mt-12 text-xs font-bold uppercase tracking-[.3em] text-gold">Free practical field guide</p>
               <h1 className="mt-5 font-display text-[clamp(3.8rem,8vw,7.5rem)] font-bold uppercase leading-[.8] tracking-[-.07em] text-white">How to start a <span className="text-gradient-gold">Jesus Festival.</span></h1>
-              <p className="mt-8 max-w-2xl text-xl leading-relaxed text-white/70">Start with a faithful first step—not a perfect plan. Here is a prayerful, practical way to gather people, serve your city, and build for fruit that remains.</p>
+              <p className="mt-8 max-w-2xl text-xl leading-relaxed text-white/70">Start with a faithful first step, not a perfect plan. Here is a prayerful, practical way to gather people, serve your city, and build for fruit that remains.</p>
               <div className="mt-9 flex flex-col gap-3 sm:flex-row">
                 <a href={guidePath} download className="button-primary">Download the free guide <Icon name="download" className="h-5 w-5" /></a>
                 <Link href="/#contact" className="button-secondary">Talk with our team</Link>
@@ -121,7 +121,7 @@ export default function StartJesusFestivalPage() {
 
       <section className="border-y border-white/10 bg-[#0b1122]/75 py-20 sm:py-28"><div className="container-x grid gap-12 lg:grid-cols-[.72fr_1.28fr] lg:gap-20"><div><p className="text-xs font-bold uppercase tracking-[.28em] text-ember-400">Build with wisdom</p><h2 className="mt-5 font-display text-4xl font-bold uppercase leading-[.9] tracking-[-.055em] text-white sm:text-6xl">Four things to hold together.</h2></div><div className="grid gap-4 sm:grid-cols-2">{[["Prayer", "Ask God for His heart, timing, and the people who should carry the work."],["Local unity", "Build relationships with healthy churches and ministries already serving the city."],["Practical care", "Think through permits, accessibility, volunteers, safety, and real hospitality."],["Lasting follow-up", "Prepare a gracious connection and discipleship path before the public gathering begins."]].map(([title, text], index) => <article key={title} className="rounded-[1.6rem] border border-white/10 bg-white/[.035] p-6"><span className="font-display text-sm font-bold text-gold">0{index + 1}</span><h3 className="mt-5 font-display text-xl font-bold text-white">{title}</h3><p className="mt-3 text-sm leading-relaxed text-white/56">{text}</p></article>)}</div></div></section>
 
-      {/* Free tools — every practical guide on the site, one click from the front door */}
+      {/* Free tools: every practical guide on the site, one click from the front door */}
       <section className="section-pad" aria-labelledby="tools-heading">
         <div className="container-x">
           <div className="max-w-3xl">

@@ -1,6 +1,6 @@
 import { socialCard, socialCardSize } from "@/lib/social-card";
 
-export const alt = "Prayer Walk Guide — Jesus Festival Movement";
+export const alt = "Prayer Walk Guide | Jesus Festival Movement";
 export const size = socialCardSize;
 export const contentType = "image/png";
 

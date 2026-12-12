@@ -19,7 +19,7 @@ const BEFORE = [
   "At the team training, and you know who your safeguarding lead and first-aider are",
   "Wearing your lanyard or team shirt, with a partner you will stay with",
   "Carrying Bibles or Gospels of John, connect cards and a pen",
-  "Prayed up — for the people who will come forward, by name, though you don't know them yet",
+  "Prayed up: for the people who will come forward, by name, though you don't know them yet",
 ] as const;
 
 const STEPS = [
@@ -29,14 +29,14 @@ const STEPS = [
   ["Pray together", "Invite them to pray in their own words, or to repeat a short prayer after you if they'd like. Pray with them, not at them."],
   ["Give a first step", "A Bible or Gospel of John, and one simple habit: read a chapter a day, starting with John."],
   ["Offer the connect card", "Explain it's so a local church can help with next steps. Make it clearly optional, and fill it in with them."],
-  ["Hand over well", "Walk them to the next thing — the baptism tent, a pastor, their friends — rather than leaving them standing alone."],
+  ["Hand over well", "Walk them to the next thing (the baptism tent, a pastor, their friends) rather than leaving them standing alone."],
 ] as const;
 
 const PRAYER =
   "Jesus, I believe You are the Son of God, that You died for my sins and rose again. I turn from my sin and trust You as my Lord. Thank You for forgiving me and making me new. Help me follow You. Amen.";
 
 const SAFEGUARDING = [
-  "Always in pairs — never alone with anyone",
+  "Always in pairs, never alone with anyone",
   "Never take a child aside; talk with them with their parent or guardian present",
   "Ask before laying a hand on anyone, and keep it to a shoulder or hand",
   "Where you can, men pray with men and women with women",
@@ -60,7 +60,7 @@ const CARD = [
   "What they responded for",
   "Any church they already attend",
   "Cards go to one named person, not a loose pile; entered securely that night",
-  "Shared only with the church that will follow up — within 48 hours",
+  "Shared only with the church that will follow up, within 48 hours",
 ] as const;
 
 export const metadata: Metadata = {
@@ -78,7 +78,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: `${SITE.url}/resources/response-team`,
-    title: "Response Team Training Card — Jesus Festival Movement",
+    title: "Response Team Training Card | Jesus Festival Movement",
     description: "Everything your altar team needs on one printable page.",
   },
 };

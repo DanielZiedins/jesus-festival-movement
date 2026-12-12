@@ -4,7 +4,7 @@ import Icon from "@/components/ui/Icon";
 
 const POPULAR = [
   { href: "/festivals", title: "Every festival", blurb: "Where Jesus Festivals have been held and where they are heading." },
-  { href: "/answers", title: "Answers", blurb: "Straight answers to the questions people actually ask — searchable." },
+  { href: "/answers", title: "Answers", blurb: "Straight answers to the questions people actually ask, searchable." },
   { href: "/blog", title: "The Journal", blurb: "Practical guides on evangelism, prayer and serving your city." },
   { href: "/know-jesus", title: "Know Jesus", blurb: "The Gospel, explained simply." },
   { href: "/start-a-jesus-festival/playbook", title: "The 13-step playbook", blurb: "Everything it takes to run one, free and printable." },
@@ -29,7 +29,7 @@ export default function NotFound() {
           <p className="mt-6 max-w-xl text-lg leading-relaxed text-white/62">The movement is still here. Find the story, the first steps, or the way to bring Jesus Festival to your city.</p>
           <div className="mt-10 flex flex-col gap-3 sm:flex-row"><Link href="/" className="button-primary">Return home <Icon name="arrow" className="h-4 w-4" /></Link><Link href="/start-a-jesus-festival" className="button-secondary">Start in your city</Link></div><form action="/search" method="get" role="search" className="mt-8 flex max-w-xl gap-2"><label htmlFor="nf-search" className="sr-only">Search the site</label><input id="nf-search" name="q" type="search" placeholder="Search guides and answers" className="min-w-0 flex-1 rounded-full border border-white/15 bg-white/[.04] px-5 py-3 text-white placeholder:text-white/55 focus:border-gold/50 focus:outline-none focus:ring-2 focus:ring-gold/30" /><button type="submit" className="button-secondary">Search</button></form>
 
-          {/* Someone here usually followed an old or mistyped link — give them
+          {/* Someone here usually followed an old or mistyped link, so give them
               the main places to land rather than only the front door. */}
           <nav aria-label="Popular pages" className="mt-14 w-full max-w-3xl text-left">
             <p className="text-center text-xs font-bold uppercase tracking-[.24em] text-white/55">Or head somewhere useful</p>

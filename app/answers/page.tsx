@@ -10,7 +10,7 @@ import { ANSWERS, TOPICS, answersIn, haystack } from "@/lib/answers";
 import { SITE } from "@/lib/content";
 
 export const metadata: Metadata = {
-  title: "Answers — Straight Answers On Festivals, Evangelism & Faith",
+  title: "Answers: Straight Answers On Festivals, Evangelism & Faith",
   description:
     "Direct answers to the real questions: what a Jesus Festival is, how to start one, permits and costs, training volunteers, follow-up, the Great Commission, and how to become a Christian.",
   keywords: [
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: `${SITE.url}/answers`,
-    title: "Answers — Jesus Festival Movement",
+    title: "Answers | Jesus Festival Movement",
     description:
       "Straight answers on running Gospel festivals, evangelism, and faith.",
   },
@@ -84,7 +84,7 @@ export default function AnswersPage() {
               </Reveal>
               <Reveal immediate delay={0.1}>
                 <p className="mx-auto mt-7 max-w-2xl text-lg leading-relaxed text-white/75">
-                  The questions people actually ask us — about running Gospel
+                  The questions people actually ask us, about running Gospel
                   festivals, about evangelism, and about faith itself. Answered
                   plainly, with the detail underneath if you want it.
                 </p>
@@ -99,7 +99,7 @@ export default function AnswersPage() {
             */}
             <AnswerSearch total={ANSWERS.length} />
 
-            {/* Jump nav — also gives crawlers a clean question index */}
+            {/* Jump nav: also gives crawlers a clean question index */}
             <Reveal immediate delay={0.15}>
               <nav
                 aria-label="Questions"

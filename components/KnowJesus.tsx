@@ -5,7 +5,7 @@ import { SITE } from "@/lib/content";
 const GOSPEL = [
   {
     title: "God Loves You",
-    text: "You were created on purpose, for a purpose — to know God. He loves you more than you can imagine.",
+    text: "You were created on purpose, for a purpose: to know God. He loves you more than you can imagine.",
     ref: "John 3:16",
   },
   {
@@ -15,7 +15,7 @@ const GOSPEL = [
   },
   {
     title: "Jesus Made A Way",
-    text: "Jesus Christ — God's Son — died on the cross for your sins and rose from the dead. He paid the price you couldn't pay.",
+    text: "Jesus Christ, God's Son, died on the cross for your sins and rose from the dead. He paid the price you couldn't pay.",
     ref: "Romans 5:8",
   },
   {
@@ -45,7 +45,7 @@ export default function KnowJesus() {
           </Reveal>
           <Reveal delay={0.1}>
             <p className="mx-auto mt-6 max-w-2xl text-lg text-white/70">
-              Before it&apos;s a festival, before it&apos;s a movement — it&apos;s
+              Before it&apos;s a festival, before it&apos;s a movement, it&apos;s
               an invitation. Here is the good news in four simple steps.
             </p>
           </Reveal>
@@ -86,7 +86,7 @@ export default function KnowJesus() {
               </span>
             </p>
             <p className="mt-4 text-white/70">
-              If you prayed that and meant it — welcome to the family. Tell us,
+              If you prayed that and meant it, welcome to the family. Tell us,
               so we can celebrate with you and help you take your next steps.
             </p>
             <div className="mt-7 flex flex-col items-center justify-center gap-4 sm:flex-row">
@@ -94,7 +94,7 @@ export default function KnowJesus() {
                 href={`mailto:${SITE.email}?subject=I%20just%20decided%20to%20follow%20Jesus`}
                 className="w-full rounded-full bg-gradient-to-r from-gold-500 to-ember-500 px-8 py-4 text-base font-bold text-ink shadow-glow-ember transition-transform hover:scale-105 sm:w-auto"
               >
-                I Just Followed Jesus — Tell Us!
+                I Just Followed Jesus: Tell Us!
               </a>
               <a
                 href="/know-jesus"

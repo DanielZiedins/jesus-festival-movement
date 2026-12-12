@@ -71,7 +71,7 @@ export default function AboutPage() {
               <span className="block text-gradient-gold">the name of Jesus.</span>
             </h1>
             <p className="mt-9 max-w-3xl text-xl leading-relaxed text-white/70 sm:text-2xl">
-              Jesus Festival Movement exists to help local churches, ministries, and believers gather their city around Jesus—then keep walking together when the gathering is over.
+              Jesus Festival Movement exists to help local churches, ministries, and believers gather their city around Jesus, then keep walking together when the gathering is over.
             </p>
           </div>
         </div>
@@ -91,7 +91,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* Who's behind it — entity clarity for readers and answer engines alike. */}
+      {/* Who's behind it: entity clarity for readers and answer engines alike. */}
       <section id="who" className="section-pad !pt-0 scroll-mt-28">
         <div className="container-x">
           <div className="max-w-3xl">
@@ -100,7 +100,7 @@ export default function AboutPage() {
               A family that said yes.
             </h2>
             <p className="mt-6 text-lg leading-relaxed text-white/70">
-              Jesus Festival Movement grew out of the ministry of Daniel and Katie Ziedins in Hamilton, Ontario. In 2014 they began Love on Hamilton — weekly street evangelism and practical care for the city&apos;s homeless community. That outreach grew into Love on The World, the Overflow gatherings, and the Jesus Festival in Hamilton. Today they serve with e3 Canada and I Am Second, equipping believers to share Jesus and helping establish multiplying churches.
+              Jesus Festival Movement grew out of the ministry of Daniel and Katie Ziedins in Hamilton, Ontario. In 2014 they began Love on Hamilton: weekly street evangelism and practical care for the city&apos;s homeless community. That outreach grew into Love on The World, the Overflow gatherings, and the Jesus Festival in Hamilton. Today they serve with e3 Canada and I Am Second, equipping believers to share Jesus and helping establish multiplying churches.
             </p>
           </div>
 
@@ -180,7 +180,7 @@ export default function AboutPage() {
             <Icon name="spark" className="mx-auto h-9 w-9 text-gold" />
             <p className="mt-6 text-xs font-bold uppercase tracking-[.28em] text-gold">Your city can begin small</p>
             <h2 className="mt-4 font-display text-3xl font-bold uppercase tracking-[-.04em] text-white sm:text-5xl">Learn the first faithful steps.</h2>
-            <p className="mx-auto mt-5 max-w-2xl text-lg leading-relaxed text-white/62">A practical, prayerful starter guide for people carrying a burden for their city—before the first big meeting or public announcement.</p>
+            <p className="mx-auto mt-5 max-w-2xl text-lg leading-relaxed text-white/62">A practical, prayerful starter guide for people carrying a burden for their city, before the first big meeting or public announcement.</p>
             <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
               <Link href="/start-a-jesus-festival" className="button-primary">How to start <Icon name="arrow" className="h-4 w-4" /></Link>
               <Link href="/#contact" className="button-secondary">Start a conversation</Link>

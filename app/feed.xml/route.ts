@@ -27,7 +27,7 @@ export function GET() {
   // Upcoming festivals first — announced as of their listing.
   for (const e of upcomingEvents()) {
     entries.push({
-      title: `${e.name} — ${e.dateLabel}`,
+      title: `${e.name}: ${e.dateLabel}`,
       path: `/${e.slug}`,
       description: `${e.theme}. ${e.venue}, ${e.city}, ${e.country}. Sessions at ${e.sessions.map((s) => s.time).join(" and ")} each day with ${e.speaker.name}. Free and open to all.`,
       pubDate: sitePagesPublishedAt,

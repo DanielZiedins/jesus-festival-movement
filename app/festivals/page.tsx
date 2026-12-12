@@ -16,7 +16,7 @@ const PAGE_URL = `${SITE.url}/festivals`;
 export const revalidate = 86400;
 
 export const metadata: Metadata = {
-  title: "Jesus Festivals — Where They Are, And How To Bring One To Your City",
+  title: "Jesus Festivals: Where They Are, And How To Bring One To Your City",
   description:
     "Every Jesus Festival in one place: where the next gatherings are happening, the festivals already held, and how to start one in your own city. Free, open to all, and streamed live.",
   keywords: [
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: PAGE_URL,
-    title: "Jesus Festivals — Where They Are",
+    title: "Jesus Festivals: Where They Are",
     description:
       "Where the next Jesus Festivals are happening, the ones already held, and how to bring one to your city.",
   },
@@ -246,7 +246,7 @@ export default function FestivalsPage() {
           </div>
         </section>
 
-        {/* TL;DR — the direct answer, for people and for AI engines. */}
+        {/* TL;DR: the direct answer, for people and for AI engines. */}
         <section className="section-pad !py-10">
           <div className="container-x">
             <Reveal>
@@ -269,7 +269,7 @@ export default function FestivalsPage() {
                       {held.length > 0
                         ? `, and in ${held.map((e) => e.city).join(", ")}`
                         : ""}
-                      . Any city can host one — the movement exists to help local
+                      . Any city can host one: the movement exists to help local
                       believers do exactly that.
                     </>
                   ) : (
@@ -282,11 +282,11 @@ export default function FestivalsPage() {
                             .join("; ")}`
                         : ""}
                       . Every one of them started with a handful of local believers
-                      praying — which means the next one could be in your city.{" "}
+                      praying, which means the next one could be in your city.{" "}
                       <Link href="/start-a-jesus-festival" className="font-semibold text-gold underline underline-offset-4">
                         Here is how to begin.
                       </Link>{" "}
-                      {NEXT_ANNOUNCEMENT.status} for {NEXT_ANNOUNCEMENT.name} — get them first at{" "}
+                      {NEXT_ANNOUNCEMENT.status} for {NEXT_ANNOUNCEMENT.name}: get them first at{" "}
                       <a href={NEXT_ANNOUNCEMENT.href} target="_blank" rel="noopener noreferrer" className="font-semibold text-gold underline underline-offset-4">
                         {NEXT_ANNOUNCEMENT.label}
                       </a>
@@ -336,7 +336,7 @@ export default function FestivalsPage() {
                     Already held
                   </h2>
                   <p className="text-white/55">
-                    The record stays up — these cities said yes.
+                    The record stays up. These cities said yes.
                   </p>
                 </div>
               </Reveal>
@@ -355,7 +355,7 @@ export default function FestivalsPage() {
           </section>
         )}
 
-        {/* Where it began — the two festivals that predate the events data. */}
+        {/* Where it began: the two festivals that predate the events data. */}
         <section className="section-pad !py-14">
           <div className="container-x">
             <Reveal>
@@ -372,7 +372,7 @@ export default function FestivalsPage() {
                   city: "Hamilton",
                   region: "Ontario, Canada",
                   blurb:
-                    "The first Jesus Festival. A step of faith became a public celebration of Jesus — worship, the Gospel preached plainly, baptisms in the middle of the city, and churches standing together.",
+                    "The first Jesus Festival. A step of faith became a public celebration of Jesus: worship, the Gospel preached plainly, baptisms in the middle of the city, and churches standing together.",
                   href: "https://JesusFestival.ca",
                   label: "JesusFestival.ca",
                   fruit:
@@ -382,7 +382,7 @@ export default function FestivalsPage() {
                   city: "Niagara",
                   region: "Ontario, Canada",
                   blurb:
-                    "Worship in the Wild carried the same heart into Niagara Falls — two free days of worship, Gospel proclamation, testimony and church unity at the Fallsview Event Grounds on June 19–20, 2026, in one of the most visited places on earth.",
+                    "Worship in the Wild carried the same heart into Niagara Falls: two free days of worship, Gospel proclamation, testimony and church unity at the Fallsview Event Grounds on June 19–20, 2026, in one of the most visited places on earth.",
                   href: "https://JesusFestivalNiagara.com",
                   label: "JesusFestivalNiagara.com",
                   fruit:
@@ -440,7 +440,7 @@ export default function FestivalsPage() {
                 <p className="mx-auto mt-5 max-w-2xl text-lg leading-relaxed text-white/70">
                   Every festival here started the same way: a few local believers
                   praying, then taking one honest step. You do not need a budget, a
-                  platform, or a finished plan to begin — and the full playbook is
+                  platform, or a finished plan to begin, and the full playbook is
                   free.
                 </p>
                 <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
@@ -471,7 +471,7 @@ export default function FestivalsPage() {
                 </h2>
                 <p className="mx-auto mt-4 max-w-xl text-lg leading-relaxed text-white/70">
                   New festivals, testimonies from the ones already held, and what
-                  the Lord is doing across the network — sent as it happens, never
+                  the Lord is doing across the network, sent as it happens, never
                   spam.
                 </p>
               </Reveal>

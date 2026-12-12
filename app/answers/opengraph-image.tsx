@@ -10,6 +10,6 @@ export default function OpenGraphImage() {
     title: "Straight answers,",
     accent: "no runaround.",
     description:
-      "What a Jesus Festival is, how to start one, permits and costs, training volunteers, follow-up — and how to know Jesus.",
+      "What a Jesus Festival is, how to start one, permits and costs, training volunteers, follow-up, and how to know Jesus.",
   });
 }

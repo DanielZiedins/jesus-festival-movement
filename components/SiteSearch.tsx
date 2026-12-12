@@ -78,7 +78,7 @@ export default function SiteSearch({ total }: { total: number }) {
       <p className="mt-3 text-center text-sm text-white/65" role="status" aria-live="polite">
         {query.trim()
           ? count === 0
-            ? "No results — try a simpler word, or browse the answers."
+            ? "No results. Try a simpler word, or browse the answers."
             : `${count} result${count === 1 ? "" : "s"}`
           : `${total} guides, answers, terms and pages`}
       </p>

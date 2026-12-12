@@ -1,6 +1,6 @@
 import { socialCard, socialCardSize } from "@/lib/social-card";
 
-export const alt = "The Christmas Story in 12 Days — Jesus Festival Movement";
+export const alt = "The Christmas Story in 12 Days | Jesus Festival Movement";
 export const size = socialCardSize;
 export const contentType = "image/png";
 

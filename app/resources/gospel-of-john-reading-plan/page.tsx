@@ -16,13 +16,13 @@ const HOW = [
   ["Read one chapter", "Most chapters of John take five to ten minutes. Same time and place each day helps."],
   ["Ask the question", "Each day has one question. Write a sentence in reply, or talk it over with someone."],
   ["Pray what you read", "Turn it into a short prayer: thank God, ask Him, or tell Him honestly where you are."],
-  ["Read with a friend", "It's far easier to keep going together — and far more fun to talk about."],
+  ["Read with a friend", "It's far easier to keep going together, and far more fun to talk about."],
 ] as const;
 
 export const metadata: Metadata = {
   title: "Gospel of John Reading Plan: 21 Days (Free, Printable)",
   description:
-    "A free 21-day reading plan through the Gospel of John — one chapter a day, a key verse and one question for each day. Tick off your progress or print it. Perfect for new believers and anyone exploring Jesus.",
+    "A free 21-day reading plan through the Gospel of John: one chapter a day, a key verse and one question for each day. Tick off your progress or print it. Perfect for new believers and anyone exploring Jesus.",
   keywords: [
     "gospel of john reading plan",
     "21 day bible reading plan",
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: URL,
-    title: "21 Days in the Gospel of John — Jesus Festival Movement",
+    title: "21 Days in the Gospel of John | Jesus Festival Movement",
     description: "One chapter a day, a key verse and one question. Tick it off or print it.",
   },
 };
@@ -52,7 +52,7 @@ const ld = {
       step: JOHN_PLAN.map((d) => ({
         "@type": "HowToStep",
         position: d.day,
-        name: `Day ${d.day}: John ${d.day} — ${d.title}`,
+        name: `Day ${d.day}: John ${d.day}: ${d.title}`,
         text: `Read John ${d.day}. Key verse: ${d.key}. ${d.ask}`,
       })),
     },
@@ -119,7 +119,7 @@ export default function JohnPlanPage() {
               <h2 className="mt-5 font-display text-3xl font-bold uppercase tracking-[-.04em] text-white sm:text-5xl">Meet the Jesus of John.</h2>
               <p className="mx-auto mt-5 max-w-2xl text-lg leading-relaxed text-white/70">
                 Reading John with questions about faith? Start with who Jesus
-                is — and if you&apos;re ready to respond, Know Jesus explains how.
+                is, and if you&apos;re ready to respond, Know Jesus explains how.
               </p>
               <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
                 <Link href="/know-jesus" className="button-primary">

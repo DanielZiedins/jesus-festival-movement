@@ -39,7 +39,7 @@ export type FestivalEvent = {
 export const EVENTS: FestivalEvent[] = [
   {
     slug: "akuse",
-    name: "The Jesus Festival — Akuse",
+    name: "The Jesus Festival: Akuse",
     city: "Akuse",
     region: "Eastern Region",
     country: "Ghana",
@@ -128,7 +128,7 @@ export function eventStageCopy(e: FestivalEvent, now = new Date()) {
       label: "Happening now",
       kicker: `${e.city}, ${e.country} · Live now`,
       linkLabel: "Watch the live stream",
-      mapCopy: `${e.country} — happening right now. Sessions at ${e.sessions.map((s) => s.time).join(" and ")} ${e.timezone}, streaming live.`,
+      mapCopy: `${e.country}: happening right now. Sessions at ${e.sessions.map((s) => s.time).join(" and ")} ${e.timezone}, streaming live.`,
     };
   }
   if (phase === "ended") {
@@ -137,7 +137,7 @@ export function eventStageCopy(e: FestivalEvent, now = new Date()) {
       label: `Held · ${month}`,
       kicker: `${e.city}, ${e.country} · ${month}`,
       linkLabel: "Relive the festival",
-      mapCopy: `${e.country} — two days of worship and the Gospel at ${e.venue}, held ${e.dateLabel}.`,
+      mapCopy: `${e.country}: two days of worship and the Gospel at ${e.venue}, held ${e.dateLabel}.`,
     };
   }
   return {
@@ -145,7 +145,7 @@ export function eventStageCopy(e: FestivalEvent, now = new Date()) {
     label: `Happening next · ${shortDates} ${e.startDate.slice(0, 4)}`,
     kicker: `${e.city}, ${e.country} · ${shortDates}`,
     linkLabel: "Festival details & live stream",
-    mapCopy: `${e.country} — the next festival, ${e.dateLabel}.`,
+    mapCopy: `${e.country}: the next festival, ${e.dateLabel}.`,
   };
 }
 

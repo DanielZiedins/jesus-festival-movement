@@ -13,16 +13,16 @@ const PATH = "/resources/christmas-story-reading-plan";
 const URL = `${SITE.url}${PATH}`;
 
 const HOW = [
-  ["Start December 13", "Twelve short readings finish on Christmas Eve — or start any day and go at your own pace."],
+  ["Start December 13", "Twelve short readings finish on Christmas Eve, or start any day and go at your own pace."],
   ["Ask the question", "Each day has one question. Write a sentence in reply, or talk it over with someone."],
   ["Pray what you read", "Turn it into a short prayer: thank God, ask Him, or tell Him honestly where you are."],
-  ["Read it together", "Each reading takes about five minutes — perfect around the dinner table or at bedtime with children."],
+  ["Read it together", "Each reading takes about five minutes, perfect around the dinner table or at bedtime with children."],
 ] as const;
 
 export const metadata: Metadata = {
   title: "The Christmas Story Reading Plan: 12 Days to Christmas (Free)",
   description:
-    "A free 12-day Advent reading plan through the Christmas story — from Isaiah's promise to the birth of Jesus in Luke and Matthew. A short reading, key verse and one question each day, December 13 to Christmas Eve. Tick it off or print it.",
+    "A free 12-day Advent reading plan through the Christmas story, from Isaiah's promise to the birth of Jesus in Luke and Matthew. A short reading, key verse and one question each day, December 13 to Christmas Eve. Tick it off or print it.",
   keywords: [
     "christmas story reading plan",
     "advent bible reading plan",
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: URL,
-    title: "The Christmas Story in 12 Days — Jesus Festival Movement",
+    title: "The Christmas Story in 12 Days | Jesus Festival Movement",
     description: "Twelve short readings from Isaiah, Luke, Matthew and John, finishing on Christmas Eve.",
   },
 };
@@ -52,7 +52,7 @@ const ld = {
       step: CHRISTMAS_PLAN.map((d) => ({
         "@type": "HowToStep",
         position: d.day,
-        name: `Day ${d.day}: ${d.ref} — ${d.title}`,
+        name: `Day ${d.day}: ${d.ref}: ${d.title}`,
         text: `Read ${d.ref}. Key verse: ${d.key}. ${d.ask}`,
       })),
     },
@@ -84,7 +84,7 @@ export default function ChristmasPlanPage() {
                 <span className="block text-gradient-gold">in 12 days.</span>
               </h1>
               <p className="mt-7 max-w-3xl text-xl leading-relaxed text-white/75">
-                From Isaiah&apos;s promise to the manger and the wise men — twelve
+                From Isaiah&apos;s promise to the manger and the wise men, twelve
                 short readings that finish on Christmas Eve. &ldquo;Good news of
                 great joy that will be for all the people&rdquo; (Luke 2:10).
               </p>

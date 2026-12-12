@@ -16,7 +16,7 @@ export default function Hero() {
       <div className="grain" />
 
       <div className="container-x relative z-10 grid items-center gap-14 lg:grid-cols-[1.02fr_.98fr] lg:gap-10">
-        {/* Parallax drift is a CSS scroll-driven animation — see globals.css. */}
+        {/* Parallax drift is a CSS scroll-driven animation; see globals.css. */}
         <div className="hero-drift-copy">
           <div className="inline-flex items-center gap-3 rounded-full border border-white/10 bg-white/[0.045] px-4 py-2 backdrop-blur-xl">
             <span className="relative flex h-2 w-2">
@@ -35,7 +35,7 @@ export default function Hero() {
           </h1>
 
           <p className="mt-8 max-w-2xl text-balance text-lg leading-relaxed text-white/70 sm:text-xl">
-            Helping cities lift up Jesus, preach the Gospel, and spark movements that last — from Hamilton, Ontario to the nations.
+            Helping cities lift up Jesus, preach the Gospel, and spark movements that last, from Hamilton, Ontario to the nations.
           </p>
 
           <div className="mt-9 flex flex-col gap-3 sm:flex-row">

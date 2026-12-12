@@ -46,18 +46,18 @@ export const FLOWS: Flow[] = [
   {
     key: "welcome",
     dayOffset: 0,
-    label: "Welcome — you already have a role",
+    label: "Welcome: you already have a role",
     build: (name) => ({
-      subject: "You're in — and you already have a role in this",
+      subject: "You're in, and you already have a role in this",
       preheader:
         "Welcome to the Jesus Festival Movement. Here's what you've just joined, and why you matter to it.",
       eyebrow: "Welcome To The Movement",
       heading: "You're in, and you already<br>have a role in this.",
       intro: [
-        `Hi ${greet(name)} — thank you for joining us.`,
+        `Hi ${greet(name)}, thank you for joining us.`,
         `You didn't just sign up for a newsletter. You stepped into something God is doing across cities and nations, and you have a genuine part in it.`,
-        `Here's what we believe: <strong>the Great Commission was never given to a handful of professionals.</strong> It was given to the Church — to ordinary people who say yes. Some preach. Some pray. Some set up chairs, run sound, hand out water, or walk a nervous new believer to their first conversation about Jesus. Every one of those is Kingdom work. Every one of those matters.`,
-        `Over the next few weeks we'll send you a short series of letters — the story of how this started, what God has actually done, where we're going, and the specific ways you can play your part. No noise. No pressure. Just the vision, and an open door.`,
+        `Here's what we believe: <strong>the Great Commission was never given to a handful of professionals.</strong> It was given to the Church: to ordinary people who say yes. Some preach. Some pray. Some set up chairs, run sound, hand out water, or walk a nervous new believer to their first conversation about Jesus. Every one of those is Kingdom work. Every one of those matters.`,
+        `Over the next few weeks we'll send you a short series of letters: the story of how this started, what God has actually done, where we're going, and the specific ways you can play your part. No noise. No pressure. Just the vision, and an open door.`,
       ],
       scripture: {
         text: "Now you are the body of Christ, and each one of you is a part of it.",
@@ -70,14 +70,14 @@ export const FLOWS: Flow[] = [
               <div style="font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#ff8a5b;font-weight:700;">Start Here</div>
               <div style="font-size:15px;line-height:1.7;color:#e8ebf7;padding-top:8px;">
                 If you only do one thing today, do this: <strong>pray for your city by name.</strong>
-                Ask God what He wants to do there — and whether He's inviting you into it.
+                Ask God what He wants to do there, and whether He's inviting you into it.
                 Every festival we've ever held started exactly that way.
               </div>
             </td>
           </tr>
         </table>`,
       cta: { label: "See The Vision", url: `${SITE_URL}/#movement` },
-      ps: `<strong>P.S.</strong> If you're reading this and you don't yet know Jesus personally — that's the most important thing on our whole website. <a href="${SITE_URL}/know-jesus" style="color:#f5c451;">Start here</a>, no pressure at all.`,
+      ps: `<strong>P.S.</strong> If you're reading this and you don't yet know Jesus personally, that's the most important thing on our whole website. <a href="${SITE_URL}/know-jesus" style="color:#f5c451;">Start here</a>, no pressure at all.`,
     }),
   },
 
@@ -85,7 +85,7 @@ export const FLOWS: Flow[] = [
   {
     key: "story",
     dayOffset: 2,
-    label: "The story — one step of faith in Hamilton",
+    label: "The story: one step of faith in Hamilton",
     build: (name) => ({
       subject: "It started with one step of faith in Hamilton",
       preheader:
@@ -97,7 +97,7 @@ export const FLOWS: Flow[] = [
         `There was no big budget. No platform. No guarantee any of it would work.`,
         `What there was: a conviction that Jesus should be lifted up publicly in our city, and a small group of people willing to find out what God would do if we actually tried.`,
         `So we prayed. We gathered a team. We knocked on doors and asked pastors who had never worked together to stand on one stage. We filled out permit forms. We trained volunteers who had never shared their faith out loud before. And on the day, we preached the Gospel in the open air of Hamilton, Ontario.`,
-        `<strong>God showed up.</strong> People met Jesus. People were baptized. Churches that had operated in separate lanes for years worshipped shoulder to shoulder. And the thing we didn't expect — it didn't stop when the stage came down.`,
+        `<strong>God showed up.</strong> People met Jesus. People were baptized. Churches that had operated in separate lanes for years worshipped shoulder to shoulder. And the thing we didn't expect: it didn't stop when the stage came down.`,
         `That's the part that turned an event into a movement. And it's the reason we now give the entire model away for free to anyone who asks.`,
       ],
       scripture: {
@@ -105,7 +105,7 @@ export const FLOWS: Flow[] = [
         reference: "Zechariah 4:10",
       },
       cta: { label: "Read The Full Story", url: `${SITE_URL}/about` },
-      ps: `<strong>P.S.</strong> Whatever you're praying about for your own city right now — the first Jesus Festival was once exactly that. An unanswered prayer and an unreasonable idea.`,
+      ps: `<strong>P.S.</strong> Whatever you're praying about for your own city right now, the first Jesus Festival was once exactly that. An unanswered prayer and an unreasonable idea.`,
     }),
   },
 
@@ -113,7 +113,7 @@ export const FLOWS: Flow[] = [
   {
     key: "impact",
     dayOffset: 5,
-    label: "The impact — what God has actually done",
+    label: "The impact: what God has actually done",
     build: (name) => ({
       subject: "The fruit is real (here's what God has done)",
       preheader:
@@ -128,7 +128,7 @@ export const FLOWS: Flow[] = [
       list: [
         {
           title: "People have met Jesus",
-          body: "At Jesus Festival Hamilton 2026, early reports counted 70+ people giving their lives to Jesus, with altar calls on both nights. Not statistics — actual people, with names, whose lives changed direction.",
+          body: "At Jesus Festival Hamilton 2026, early reports counted 70+ people giving their lives to Jesus, with altar calls on both nights. Not statistics: actual people, with names, whose lives changed direction.",
         },
         {
           title: "New believers have been baptized",
@@ -136,7 +136,7 @@ export const FLOWS: Flow[] = [
         },
         {
           title: "Churches have stood together",
-          body: "Congregations from across the city shared one stage to lift up one name — no one church's brand, just Jesus.",
+          body: "Congregations from across the city shared one stage to lift up one name: no one church's brand, just Jesus.",
         },
         {
           title: "Outreach has kept going",
@@ -153,7 +153,7 @@ export const FLOWS: Flow[] = [
           <strong>God saved people.</strong> Every bit of fruit belongs to Him.
         </p>`,
       cta: { label: "See What God Did", url: `${SITE_URL}/blog/the-harvest-is-real-kingdom-impact` },
-      ps: `<strong>P.S.</strong> Have a testimony from a Jesus Festival — yours or someone else's? Just reply to this email. We'd love to celebrate it with you.`,
+      ps: `<strong>P.S.</strong> Have a testimony from a Jesus Festival, yours or someone else's? Just reply to this email. We'd love to celebrate it with you.`,
     }),
   },
 
@@ -161,7 +161,7 @@ export const FLOWS: Flow[] = [
   {
     key: "toolkit",
     dayOffset: 7,
-    label: "The toolkit — free things that actually help",
+    label: "The toolkit: free things that actually help",
     build: (name) => ({
       subject: "Three free tools that will help you reach people",
       preheader:
@@ -171,12 +171,12 @@ export const FLOWS: Flow[] = [
       intro: [
         `Hi ${greet(name)},`,
         `Most people don't need more motivation to share their faith. They need somewhere concrete to start, and a way to not drop the ball afterwards.`,
-        `So here are three things we've built or lean on constantly. All free, all genuinely useful today — no festival required.`,
+        `So here are three things we've built or lean on constantly. All free, all genuinely useful today, no festival required.`,
       ],
       list: [
         {
           title: "1. Map the people already around you",
-          body: `Most people meet Jesus through someone they already know. <a href="https://OikosMap.com" style="color:#f5c451;">OikosMap</a> walks you through listing your relational world — family, friends, workmates, neighbours — so you can pray for them by name. Ten minutes, and most people are surprised how many names appear.`,
+          body: `Most people meet Jesus through someone they already know. <a href="https://OikosMap.com" style="color:#f5c451;">OikosMap</a> walks you through listing your relational world (family, friends, workmates, neighbours) so you can pray for them by name. Ten minutes, and most people are surprised how many names appear.`,
         },
         {
           title: "2. Don't lose the people who respond",
@@ -191,7 +191,7 @@ export const FLOWS: Flow[] = [
         <p style="margin:16px 0 0;font-size:16px;line-height:1.7;color:#e8ebf7;">
           And if you want the thinking behind all of it, we wrote up
           <a href="${SITE_URL}/blog/share-the-gospel-with-someone-you-already-know" style="color:#f5c451;">how to share the Gospel with someone you already know</a>
-          — the version that doesn't require being weird about it.
+          (the version that doesn't require being weird about it).
         </p>`,
       scripture: {
         text: "He first found his own brother Simon and said to him, 'We have found the Messiah.'",
@@ -206,13 +206,13 @@ export const FLOWS: Flow[] = [
   {
     key: "mission",
     dayOffset: 9,
-    label: "The mission — 2.3 billion and the map",
+    label: "The mission: 2.3 billion and the map",
     build: (name) => ({
-      subject: "2.3 billion people — and why we're not discouraged",
+      subject: "2.3 billion people, and why we're not discouraged",
       preheader:
         "The Great Commission is still before us, and we believe it can be fulfilled in our generation.",
       eyebrow: "The Great Commission",
-      heading: "2.3 billion people —<br>and why we're not discouraged.",
+      heading: "2.3 billion people,<br>and why we're not discouraged.",
       intro: [
         `Hi ${greet(name)},`,
         `Here is the picture we keep in front of us:`,
@@ -229,7 +229,7 @@ export const FLOWS: Flow[] = [
       list: [
         {
           title: "Our goal isn't more events",
-          body: "It's <strong>movements</strong>. Every festival is designed to leave behind ongoing evangelism, discipleship, and unity in that city — so the work continues without us.",
+          body: "It's <strong>movements</strong>. Every festival is designed to leave behind ongoing evangelism, discipleship, and unity in that city, so the work continues without us.",
         },
         {
           title: "Our goal is a map that keeps filling in",
@@ -243,11 +243,11 @@ export const FLOWS: Flow[] = [
       extra: `
         <p style="margin:16px 0 0;font-size:16px;line-height:1.7;color:#e8ebf7;">
           2.3 billion is not a number to fear. <strong>It's a frontier to cross.</strong>
-          And it will not be crossed by a few famous preachers — it will be crossed by
+          And it will not be crossed by a few famous preachers; it will be crossed by
           an awakened Church full of ordinary people who decided their city was worth it.
         </p>`,
       cta: { label: "See The Global Map", url: `${SITE_URL}/#map` },
-      ps: `<strong>P.S.</strong> Is your city on the map yet? Reply and tell us its name — we'll pray for it this week. If seeing the gaps helps you pray, <a href="https://LoveOnMission.world" style="color:#f5c451;">Love on Mission</a> maps the whole thing.`,
+      ps: `<strong>P.S.</strong> Is your city on the map yet? Reply and tell us its name, and we'll pray for it this week. If seeing the gaps helps you pray, <a href="https://LoveOnMission.world" style="color:#f5c451;">Love on Mission</a> maps the whole thing.`,
     }),
   },
 
@@ -255,7 +255,7 @@ export const FLOWS: Flow[] = [
   {
     key: "initiatives",
     dayOffset: 14,
-    label: "Our initiatives — where the work is happening",
+    label: "Our initiatives: where the work is happening",
     build: (name) => ({
       subject: "Where the work is actually happening right now",
       preheader:
@@ -264,7 +264,7 @@ export const FLOWS: Flow[] = [
       heading: "Where the work is<br>actually happening.",
       intro: [
         `Hi ${greet(name)},`,
-        `People often ask what "the movement" actually consists of day to day. Here it is — the initiatives your prayers and partnership go into.`,
+        `People often ask what "the movement" actually consists of day to day. Here it is: the initiatives your prayers and partnership go into.`,
       ],
       list: [
         {
@@ -273,7 +273,7 @@ export const FLOWS: Flow[] = [
         },
         {
           title: "Jesus Festival: Niagara",
-          body: `The expansion — another step of faith to see a whole region impacted. <a href="https://JesusFestivalNiagara.com" style="color:#f5c451;">JesusFestivalNiagara.com</a>`,
+          body: `The expansion: another step of faith to see a whole region impacted. <a href="https://JesusFestivalNiagara.com" style="color:#f5c451;">JesusFestivalNiagara.com</a>`,
         },
         {
           title: "Love on The World",
@@ -281,7 +281,7 @@ export const FLOWS: Flow[] = [
         },
         {
           title: "Ongoing city outreach",
-          body: `The unglamorous, week-in week-out part. <a href="https://LoveOnHamilton.com" style="color:#f5c451;">Love on Hamilton</a> is what that looks like in our own city — teams on the streets between festivals, still going years later.`,
+          body: `The unglamorous, week-in week-out part. <a href="https://LoveOnHamilton.com" style="color:#f5c451;">Love on Hamilton</a> is what that looks like in our own city: teams on the streets between festivals, still going years later.`,
         },
         {
           title: "On the day itself",
@@ -293,7 +293,7 @@ export const FLOWS: Flow[] = [
         },
         {
           title: "The free playbook",
-          body: `Our 13-step guide for any leader anywhere who wants to start a festival in their own city — checklists, timelines and hard-won warnings, given away free. <a href="${SITE_URL}/start-a-jesus-festival/playbook" style="color:#f5c451;">Read it here</a>`,
+          body: `Our 13-step guide for any leader anywhere who wants to start a festival in their own city: checklists, timelines and hard-won warnings, given away free. <a href="${SITE_URL}/start-a-jesus-festival/playbook" style="color:#f5c451;">Read it here</a>`,
         },
       ],
       extra: `
@@ -309,7 +309,7 @@ export const FLOWS: Flow[] = [
           <strong>That's who this movement is made of.</strong>
         </p>`,
       cta: { label: "See The Whole Network", url: `${SITE_URL}/network` },
-      ps: `<strong>P.S.</strong> Next letter is the practical one — the specific ways you can step in, whatever your season or capacity looks like.`,
+      ps: `<strong>P.S.</strong> Next letter is the practical one: the specific ways you can step in, whatever your season or capacity looks like.`,
     }),
   },
 
@@ -317,9 +317,9 @@ export const FLOWS: Flow[] = [
   {
     key: "your-role",
     dayOffset: 21,
-    label: "Your role — five ways to step in",
+    label: "Your role: five ways to step in",
     build: (name) => ({
-      subject: "We all play a role — here's yours",
+      subject: "We all play a role: here's yours",
       preheader:
         "Five real ways to step in, whatever your season or capacity looks like right now.",
       eyebrow: "Your Part In This",
@@ -327,7 +327,7 @@ export const FLOWS: Flow[] = [
       intro: [
         `Hi ${greet(name)},`,
         `We've told you the story, the fruit, the mission and the initiatives. Now the honest ask.`,
-        `<strong>No one does this alone, and no one is exempt.</strong> The body of Christ works precisely because different people carry different parts. Here are five real ways to step in — pick the one that fits the season you're actually in, not the one you feel guilty about.`,
+        `<strong>No one does this alone, and no one is exempt.</strong> The body of Christ works precisely because different people carry different parts. Here are five real ways to step in. Pick the one that fits the season you're actually in, not the one you feel guilty about.`,
       ],
       list: [
         {
@@ -336,7 +336,7 @@ export const FLOWS: Flow[] = [
         },
         {
           title: "2. Go",
-          body: "Join an outreach. Serve at a festival. Learn to share your faith — most of our volunteers had never done it before their first day, and they'll tell you it changed them as much as anyone they spoke to.",
+          body: "Join an outreach. Serve at a festival. Learn to share your faith. Most of our volunteers had never done it before their first day, and they'll tell you it changed them as much as anyone they spoke to.",
         },
         {
           title: "3. Host",
@@ -357,12 +357,12 @@ export const FLOWS: Flow[] = [
       },
       extra: `
         <p style="margin:16px 0 0;font-size:16px;line-height:1.7;color:#e8ebf7;">
-          If you read that list and thought <em>"I can only pray right now"</em> — then pray,
+          If you read that list and thought <em>"I can only pray right now"</em>, then pray,
           and know that you are doing the thing everything else depends on.
           <strong>There are no small parts in this.</strong>
         </p>`,
       cta: { label: "Tell Us How You'd Like To Help", url: `${SITE_URL}/#contact` },
-      ps: `<strong>P.S.</strong> Genuinely — just reply to this email. A real person reads every one.`,
+      ps: `<strong>P.S.</strong> Genuinely, just reply to this email. A real person reads every one.`,
     }),
   },
 
@@ -370,7 +370,7 @@ export const FLOWS: Flow[] = [
   {
     key: "everyday",
     dayOffset: 24,
-    label: "Everyday faith — Monday matters",
+    label: "Everyday faith: Monday matters",
     build: (name) => ({
       subject: "Your Monday counts as much as your Sunday",
       preheader:
@@ -389,7 +389,7 @@ export const FLOWS: Flow[] = [
       extra: `
         <p style="margin:0 0 16px;font-size:16px;line-height:1.7;color:#e8ebf7;">
           Consider the arithmetic. A committed churchgoer might spend three hours a week
-          in a church building — and forty at work. And the people at that workplace are
+          in a church building, and forty at work. And the people at that workplace are
           far less likely to walk into a church than the people already in one.
           <strong>Your colleagues are a mission field no evangelist can reach as naturally as you can.</strong>
         </p>`,
@@ -408,7 +408,7 @@ export const FLOWS: Flow[] = [
         },
         {
           title: "Let your work fund the harvest",
-          body: `Stages, sound, permits and insurance cost real money. Festivals often happen because business owners decided their profit had a purpose — the conviction behind <a href="https://LionsDenAlliance.com" style="color:#f5c451;">Lions Den Alliance</a>.`,
+          body: `Stages, sound, permits and insurance cost real money. Festivals often happen because business owners decided their profit had a purpose: the conviction behind <a href="https://LionsDenAlliance.com" style="color:#f5c451;">Lions Den Alliance</a>.`,
         },
         {
           title: "Use what you make",
@@ -419,7 +419,7 @@ export const FLOWS: Flow[] = [
         label: "Read: Kingdom Work Outside Of Sunday",
         url: `${SITE_URL}/blog/kingdom-work-outside-of-sunday`,
       },
-      ps: `<strong>P.S.</strong> Before any of the public work there's the private version nobody applauds — a marriage served well, children discipled patiently, a home genuinely open. <a href="https://KD-Ziedins.com" style="color:#f5c451;">Daniel &amp; Katie</a> write about that side of it, and there's longer-form thinking at <a href="https://DanielZiedins.com" style="color:#f5c451;">DanielZiedins.com</a>.`,
+      ps: `<strong>P.S.</strong> Before any of the public work there's the private version nobody applauds: a marriage served well, children discipled patiently, a home genuinely open. <a href="https://KD-Ziedins.com" style="color:#f5c451;">Daniel &amp; Katie</a> write about that side of it, and there's longer-form thinking at <a href="https://DanielZiedins.com" style="color:#f5c451;">DanielZiedins.com</a>.`,
     }),
   },
 
@@ -427,20 +427,20 @@ export const FLOWS: Flow[] = [
   {
     key: "invitation",
     dayOffset: 30,
-    label: "The invitation — imagine your city",
+    label: "The invitation: imagine your city",
     build: (name) => ({
       subject: "Imagine your city on the map",
       preheader:
-        "The last letter in the series — and an open invitation that doesn't expire.",
+        "The last letter in the series, and an open invitation that doesn't expire.",
       eyebrow: "The Invitation",
       heading: "Imagine your city<br>on the map.",
       intro: [
         `Hi ${greet(name)},`,
-        `This is the last letter in the welcome series. From here you'll just hear from us occasionally with real updates — what God is doing, where the movement is going, and how to pray.`,
+        `This is the last letter in the welcome series. From here you'll just hear from us occasionally with real updates: what God is doing, where the movement is going, and how to pray.`,
         `Before that, one invitation.`,
         `Picture the park or square in your city where people already gather. Picture worship going up from it. Picture the Gospel preached clearly and kindly to people who have never once heard it. Picture believers from churches that don't normally talk to each other standing together. Picture someone going home forgiven.`,
-        `<strong>That is not a fantasy. That is a Saturday, a permit, a team, and a lot of prayer.</strong> We know, because it's exactly how ours started — and we've written down every step so you don't have to guess.`,
-        `It is a lot of work. We'd never pretend otherwise. But when lives are changed, a city is stirred, and Jesus is glorified — <strong>it is SO worth it.</strong>`,
+        `<strong>That is not a fantasy. That is a Saturday, a permit, a team, and a lot of prayer.</strong> We know, because it's exactly how ours started, and we've written down every step so you don't have to guess.`,
+        `It is a lot of work. We'd never pretend otherwise. But when lives are changed, a city is stirred, and Jesus is glorified, <strong>it is SO worth it.</strong>`,
       ],
       scripture: {
         text: "How beautiful are the feet of those who bring good news!",

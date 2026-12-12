@@ -92,6 +92,19 @@ for (const [p, h] of html) {
   if (total > 50 && visible < total * 0.9)
     fail("no-js", p, `only ${visible} of ${total} words visible without JavaScript`);
 
+  // 1b. No em dashes in published copy (they read as machine-written to the
+  // owner). Scripture blocks (<figure>) keep the Bible text as translated.
+  {
+    const meta = [...h.matchAll(/<(?:title|meta)\b[^>]*?(?:content="([^"]*)"|>([^<]*)<\/title>)/g)].map((m) => m[1] ?? m[2] ?? "").join(" ");
+    const text = (h.split(/<body\b[^>]*>/)[1] ?? "")
+      .replace(/<script\b[\s\S]*?<\/script>/g, " ")
+      .replace(/<style\b[\s\S]*?<\/style>/g, " ")
+      .replace(/<figure\b[\s\S]*?<\/figure>/g, " ")
+      .replace(/<[^>]+>/g, " ");
+    for (const m of `${meta} ${text}`.matchAll(/.{0,40}(?:\u2014|&mdash;|&#8212;).{0,40}/g))
+      fail("em-dash", p, m[0].replace(/\s+/g, " ").trim());
+  }
+
   // 2. Exactly one main landmark.
   const mains = (h.match(/<main\b/g) || []).length;
   if (mains !== 1) fail("landmark", p, `${mains} <main> elements`);
@@ -158,7 +171,7 @@ else {
 // ── Report ───────────────────────────────────────────────────────────────
 console.log(`\nAudited ${html.size} pages at ${BASE} (${posts.length} posts)\n`);
 if (!problems.length) {
-  console.log("✓ All checks passed: visible without JS, one <main>, JSON-LD resolves, no orphan posts, no dead classes.\n");
+  console.log("✓ All checks passed: visible without JS, no em dashes, one <main>, JSON-LD resolves, no orphan posts, no dead classes.\n");
   process.exit(0);
 }
 const byCheck = problems.reduce((acc, x) => ((acc[x.check] ??= []).push(x), acc), {});

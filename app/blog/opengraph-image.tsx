@@ -1,6 +1,6 @@
 import { socialCard, socialCardSize } from "@/lib/social-card";
 
-export const alt = "The Journal — evangelism, unity and reaching your city";
+export const alt = "The Journal: evangelism, unity and reaching your city";
 export const size = socialCardSize;
 export const contentType = "image/png";
 

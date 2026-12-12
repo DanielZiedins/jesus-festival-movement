@@ -11,7 +11,7 @@ import { SITE } from "@/lib/content";
 const PAGE = `${SITE.url}/start-a-jesus-festival/playbook`;
 
 export const metadata: Metadata = {
-  title: "The Full 13-Step Playbook — Start a Jesus Festival",
+  title: "The Full 13-Step Playbook: Start a Jesus Festival",
   description:
     "Every step of running a Jesus Festival, free: four phases, realistic timelines, practical checklists, and the specific mistake most teams make at each stage. Printable.",
   keywords: [
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "article",
     url: PAGE,
-    title: "The Full 13-Step Playbook — Start a Jesus Festival",
+    title: "The Full 13-Step Playbook: Start a Jesus Festival",
     description:
       "Four phases, timelines, checklists and the mistakes to avoid. Free and printable.",
   },
@@ -129,7 +129,7 @@ export default function PlaybookPage() {
             </p>
             <p className="mt-5 text-lg leading-relaxed text-white/66">
               And then someone will give their life to Jesus, and get baptized,
-              and go home a different person — and you will know exactly why you
+              and go home a different person, and you will know exactly why you
               started.{" "}
               <span className="font-bold text-gold">It is SO worth it.</span>
             </p>

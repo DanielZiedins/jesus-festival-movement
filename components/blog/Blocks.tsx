@@ -74,7 +74,7 @@ export default function Blocks({ blocks }: { blocks: Block[] }) {
                 </blockquote>
                 {b.cite && (
                   <figcaption className="mt-3 text-sm text-white/50">
-                    — {b.cite}
+                    {b.cite}
                   </figcaption>
                 )}
               </figure>

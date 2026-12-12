@@ -10,7 +10,7 @@ import { CATEGORIES, NETWORK, sitesIn } from "@/lib/network";
 import { SITE } from "@/lib/content";
 
 export const metadata: Metadata = {
-  title: "The Network — Ministries, Tools & Initiatives For Reaching Your City",
+  title: "The Network: Ministries, Tools & Initiatives For Reaching Your City",
   description:
     "The Thy Kingdom Network: Gospel festivals, free evangelism tools, local and global outreach, and Kingdom-minded business. Everything we build, in one place.",
   keywords: [
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: `${SITE.url}/network`,
-    title: "The Network — Thy Kingdom Network",
+    title: "The Network | Thy Kingdom Network",
     description:
       "Gospel festivals, free evangelism tools, local and global outreach, and Kingdom-minded business.",
   },
@@ -74,7 +74,7 @@ export default function NetworkPage() {
               <Reveal immediate delay={0.1}>
                 <p className="mx-auto mt-7 max-w-2xl text-lg leading-relaxed text-white/75">
                   Jesus Festivals are one part of something wider. These are the
-                  ministries, free tools and initiatives built alongside it —
+                  ministries, free tools and initiatives built alongside it:
                   all pointed at the same thing: <strong className="text-white">Jesus
                   known, and cities reached.</strong>
                 </p>
@@ -155,7 +155,7 @@ export default function NetworkPage() {
                     </p>
                     <p className="mt-3 max-w-md leading-relaxed text-white/65">
                       Nine letters on the story, the fruit, the mission, and
-                      the ways you can step in — including what&apos;s happening
+                      the ways you can step in, including what&apos;s happening
                       across the network.
                     </p>
                   </div>

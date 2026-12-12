@@ -81,7 +81,7 @@ const GUARD = `
   d.addEventListener('visibilitychange', schedule);
 })();
 /* Spotlight cards: a soft glow that follows the pointer across any .spot
-   card. One delegated listener, rAF-batched, mouse/pen only — the glow is a
+   card. One delegated listener, rAF-batched, mouse/pen only; the glow is a
    CSS radial gradient positioned by --mx/--my (see globals.css). */
 (function () {
   var w = window;

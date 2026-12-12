@@ -8,7 +8,7 @@ import { SITE } from "@/lib/content";
 
 const steps = [
   ["Go quietly", "Choose one familiar street, park, or gathering place. Put your phone away, slow down, and ask God to help you see people with His compassion."],
-  ["Notice with love", "Pay attention to people, families, businesses, needs, and signs of hope. Do not assume you know the whole story—simply listen and pray."],
+  ["Notice with love", "Pay attention to people, families, businesses, needs, and signs of hope. Do not assume you know the whole story. Simply listen and pray."],
   ["Pray what you see", "Offer simple, specific prayers for peace, healing, wisdom, provision, unity, and an open door for the Gospel. Keep it relational, not performative."],
   ["Write one next step", "When you finish, write one thing you sensed and one small act of love you can take this week. Then share it with a trusted believer."],
 ] as const;

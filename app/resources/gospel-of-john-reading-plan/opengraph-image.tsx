@@ -1,6 +1,6 @@
 import { socialCard, socialCardSize } from "@/lib/social-card";
 
-export const alt = "21 Days in the Gospel of John — Jesus Festival Movement";
+export const alt = "21 Days in the Gospel of John | Jesus Festival Movement";
 export const size = socialCardSize;
 export const contentType = "image/png";
 

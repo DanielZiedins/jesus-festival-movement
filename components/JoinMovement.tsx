@@ -31,7 +31,7 @@ export default function JoinMovement() {
           <Reveal delay={0.1}>
             <p className="mx-auto mt-7 max-w-2xl text-lg leading-relaxed text-white/75 sm:text-xl">
               The Great Commission was never handed to a few professionals. It
-              was given to the Church — to ordinary people who say yes. Join us
+              was given to the Church: to ordinary people who say yes. Join us
               and we&apos;ll send you{" "}
               <span className="font-semibold text-white">
                 nine letters
@@ -96,7 +96,7 @@ export default function JoinMovement() {
                   <span className="text-gradient-gold">own city.</span>
                 </h3>
                 <p className="mt-3.5 leading-relaxed text-white/70">
-                  Free, always. Written by people who are actually doing this —
+                  Free, always. Written by people who are actually doing this,
                   not a marketing team.
                 </p>
 

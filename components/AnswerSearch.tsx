@@ -98,7 +98,7 @@ export default function AnswerSearch({ total }: { total: number }) {
           type="search"
           value={query}
           onChange={(e) => setQuery(e.target.value)}
-          placeholder={`Search ${total} answers — try permits, volunteers, baptism…`}
+          placeholder={`Search ${total} answers, try permits, volunteers, baptism…`}
           autoComplete="off"
           className="w-full rounded-2xl border border-white/12 bg-white/[.04] py-4 pl-14 pr-28 text-base text-white placeholder:text-white/40 transition focus:border-gold/45 focus:bg-white/[.06] focus:outline-none focus:ring-2 focus:ring-gold/25"
         />
@@ -136,7 +136,7 @@ export default function AnswerSearch({ total }: { total: number }) {
               >
                 Ask us directly
               </a>{" "}
-              — we&apos;ll answer you, and add it here.
+              and we&apos;ll answer you, and add it here.
             </>
           )
         ) : (

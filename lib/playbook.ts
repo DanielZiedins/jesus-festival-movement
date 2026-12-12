@@ -115,12 +115,12 @@ export const PLAYBOOK_DETAIL: Record<
       { label: "What is revival?", href: "/blog/what-is-revival" },
       { label: "How to pray for someone in person", href: "/blog/how-to-pray-for-someone-in-person" },
     ],
-    timing: "Start 9–12 months out — and never stop",
+    timing: "Start 9–12 months out, and never stop",
     checklist: [
       "Set aside dedicated time to pray and fast over your city",
       "Ask God specifically: is this His idea, or ours?",
       "Invite a few intercessors to pray with you before you tell anyone else",
-      "Write down what you sense God saying — you'll return to it often",
+      "Write down what you sense God saying. You'll return to it often",
     ],
     watch:
       "Don't skip this to get to logistics. Everything downstream is built on whether God actually called you to it.",
@@ -134,7 +134,7 @@ export const PLAYBOOK_DETAIL: Record<
     timing: "6–9 months out",
     checklist: [
       "Look for humility, unity, and evangelistic hearts before looking for skills",
-      "Keep the core team small at first — 3 to 6 committed people",
+      "Keep the core team small at first: 3 to 6 committed people",
       "Assign clear ownership: prayer, logistics, evangelism, worship, communications, follow-up",
       "Meet regularly and pray together every single time",
     ],
@@ -150,7 +150,7 @@ export const PLAYBOOK_DETAIL: Record<
     checklist: [
       "Write one sentence that says exactly what this festival is for",
       "Decide the city, target date, and who you are specifically trying to reach",
-      "Choose your evangelistic focus — street outreach, families, youth, a neighbourhood",
+      "Choose your evangelistic focus: street outreach, families, youth, a neighbourhood",
       "Define what 'success' looks like beyond attendance numbers",
     ],
     watch:
@@ -163,7 +163,7 @@ export const PLAYBOOK_DETAIL: Record<
     ],
     timing: "5–8 months out",
     checklist: [
-      "Meet local pastors in person — not by mass email",
+      "Meet local pastors in person, not by mass email",
       "Come to serve their church, not to recruit from it",
       "Invite worship leaders, evangelists, ministries, and existing outreach groups",
       "Be clear on the essentials you unite around, and generous on everything else",
@@ -181,7 +181,7 @@ export const PLAYBOOK_DETAIL: Record<
     checklist: [
       "Consider parks, outdoor spaces, church properties, and city-approved venues",
       "Check capacity, power, sound restrictions, accessibility, and washrooms",
-      "Confirm what's allowed — amplified sound, preaching, baptisms, signage",
+      "Confirm what's allowed: amplified sound, preaching, baptisms, signage",
       "Have a rain plan before you sign anything",
       "Get the booking in writing",
     ],
@@ -197,10 +197,10 @@ export const PLAYBOOK_DETAIL: Record<
     timing: "3–5 months out",
     checklist: [
       "Build the run sheet: worship, testimonies, Gospel message, response, prayer ministry",
-      "Plan baptisms in advance if possible — water, towels, changes of clothes, counsellors",
+      "Plan baptisms in advance if possible: water, towels, changes of clothes, counsellors",
       "Include family-friendly elements so parents can actually stay",
       "Decide exactly how people will respond and who will meet them",
-      "Keep the Gospel message clear and unhurried — protect that time slot",
+      "Keep the Gospel message clear and unhurried, and protect that time slot",
     ],
     watch:
       "Don't over-program. Leave room for the Holy Spirit and for people to respond without being rushed.",
@@ -213,7 +213,7 @@ export const PLAYBOOK_DETAIL: Record<
     ],
     timing: "2–4 months out",
     checklist: [
-      "Apply for city permits early — they take longer than you expect",
+      "Apply for city permits early. They take longer than you expect",
       "Secure event liability insurance",
       "Book sound, stage, and power; confirm a tech contact for the day",
       "Arrange first aid, security or safety volunteers, and an emergency plan",
@@ -221,7 +221,7 @@ export const PLAYBOOK_DETAIL: Record<
       "Collect volunteer contact info and build a day-of schedule",
     ],
     watch:
-      "Call your municipality and ask what they require — don't guess. One missing permit can cancel the day.",
+      "Call your municipality and ask what they require. Don't guess. One missing permit can cancel the day.",
   },
   8: {
     guides: [
@@ -238,7 +238,7 @@ export const PLAYBOOK_DETAIL: Record<
     checklist: [
       "Train volunteers to share the Gospel simply and kindly",
       "Practise real conversations, not scripts",
-      "Go out before the festival — invite the city face to face",
+      "Go out before the festival: invite the city face to face",
       "Prepare follow-up materials and a way to capture contact details with consent",
       "Assign trained people to pray with anyone who responds",
     ],
@@ -267,11 +267,11 @@ export const PLAYBOOK_DETAIL: Record<
     ],
     timing: "The day itself",
     checklist: [
-      "Brief every volunteer before doors open — roles, tone, and the plan",
+      "Brief every volunteer before doors open: roles, tone, and the plan",
       "Welcome people warmly; make first-time guests feel expected",
       "Preach the Gospel clearly and give a real opportunity to respond",
       "Have prayer teams ready and visible",
-      "Serve the venue and the neighbourhood — leave it cleaner than you found it",
+      "Serve the venue and the neighbourhood. Leave it cleaner than you found it",
     ],
     watch:
       "Excellence matters, but love matters more. People will remember how they were treated.",
@@ -283,7 +283,7 @@ export const PLAYBOOK_DETAIL: Record<
     ],
     timing: "Within 72 hours",
     checklist: [
-      "Contact everyone who responded — quickly and personally",
+      "Contact everyone who responded, quickly and personally",
       "Record testimonies, salvations, baptisms, and stories while they're fresh",
       "Collect photos and video from your team",
       "Debrief with your core team: what God did, what you'd change",
@@ -304,7 +304,7 @@ export const PLAYBOOK_DETAIL: Record<
     checklist: [
       "Launch or strengthen a regular outreach group in the city",
       "Connect new believers into local churches for real discipleship",
-      "Set a recurring rhythm — weekly or monthly, something sustainable",
+      "Set a recurring rhythm: weekly or monthly, something sustainable",
       "Keep the volunteers who caught fire actively involved",
     ],
     watch:

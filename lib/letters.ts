@@ -44,7 +44,7 @@ export const LETTERS = [
     n: 7,
     when: "Day 21",
     title: "We all play a role",
-    blurb: "Five real ways to step in — pray, go, host, give, share.",
+    blurb: "Five real ways to step in: pray, go, host, give, share.",
   },
   {
     n: 8,

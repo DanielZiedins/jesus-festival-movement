@@ -22,7 +22,7 @@ export default async function ShopSpotlight() {
               <span className="block text-gradient-gold">Carry the mission.</span>
             </h2>
             <p className="mt-7 max-w-xl text-lg leading-relaxed text-white/65">
-              The Jesus Festival collection is now live through Kingdom Shop—simple, faith-forward apparel for the street, the gathering, and the everyday yes.
+              The Jesus Festival collection is now live through Kingdom Shop: simple, faith-forward apparel for the street, the gathering, and the everyday yes.
             </p>
             <div className="mt-8 flex flex-wrap gap-3 text-xs font-bold uppercase tracking-[.16em] text-white/50">
               {["Faith-forward", "Made to be worn", "Secure Shopify checkout"].map((item) => (
@@ -58,7 +58,7 @@ export default async function ShopSpotlight() {
                 <div className="rounded-[1.7rem] border border-white/10 bg-white/[.045] p-6 backdrop-blur-xl sm:p-7">
                   <Icon name="spark" className="h-7 w-7 text-gold" />
                   <p className="mt-7 font-display text-2xl font-bold leading-tight text-white">More than merch.</p>
-                  <p className="mt-3 text-sm leading-relaxed text-white/56">A visible reminder that Jesus is worth lifting up—in every city, every day.</p>
+                  <p className="mt-3 text-sm leading-relaxed text-white/56">A visible reminder that Jesus is worth lifting up, in every city, every day.</p>
                 </div>
                 <Link href="/shop" className="group rounded-[1.7rem] border border-ember/25 bg-gradient-to-br from-ember/[.16] to-gold/[.08] p-6 transition spot hover:-translate-y-1 hover:border-gold/45 sm:p-7">
                   <p className="text-xs font-bold uppercase tracking-[.22em] text-gold">The collection</p>

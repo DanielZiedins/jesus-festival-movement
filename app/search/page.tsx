@@ -7,13 +7,13 @@ import { searchIndex } from "@/lib/search-index";
 import { SITE } from "@/lib/content";
 
 export const metadata: Metadata = {
-  title: "Search — Guides, Answers & Definitions",
+  title: "Search: Guides, Answers & Definitions",
   description:
-    "Search every guide, answer, definition and resource on Jesus Festival Movement — evangelism, festivals, baptism, prayer, discipleship and more.",
+    "Search every guide, answer, definition and resource on Jesus Festival Movement: evangelism, festivals, baptism, prayer, discipleship and more.",
   alternates: { canonical: "/search" },
   // Search pages are thin by nature; let crawlers follow the links, not index the page.
   robots: { index: false, follow: true },
-  openGraph: { type: "website", url: `${SITE.url}/search`, title: "Search — Jesus Festival Movement" },
+  openGraph: { type: "website", url: `${SITE.url}/search`, title: "Search | Jesus Festival Movement" },
 };
 
 const KIND_STYLE: Record<string, string> = {

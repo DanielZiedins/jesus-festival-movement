@@ -1,6 +1,6 @@
 import { socialCard, socialCardSize } from "@/lib/social-card";
 
-export const alt = "The Thy Kingdom Network — ministries, tools and initiatives";
+export const alt = "The Thy Kingdom Network: ministries, tools and initiatives";
 export const size = socialCardSize;
 export const contentType = "image/png";
 

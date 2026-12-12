@@ -22,16 +22,16 @@ const EVENT_START_ISO = `${EV.startDate}T09:00:00Z`;
 const EVENT_END_ISO = `${EV.endDate}T20:00:00Z`;
 
 const GOOGLE_CAL_URL = `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${encodeURIComponent(
-  "Jesus Festival Akuse — Jesus Christ Is Lord",
+  "Jesus Festival Akuse: Jesus Christ Is Lord",
 )}&dates=${EV.startDate.replace(/-/g, "")}T090000Z/${EV.endDate.replace(/-/g, "")}T200000Z&details=${encodeURIComponent(
-  `"${EV.theme}" (${EV.scripture.ref}) with ${EV.speaker.name}. Morning 9:00 AM & evening 6:00 PM each day. Free — all are welcome. ${PAGE_URL}`,
+  `"${EV.theme}" (${EV.scripture.ref}) with ${EV.speaker.name}. Morning 9:00 AM & evening 6:00 PM each day. Free, all are welcome. ${PAGE_URL}`,
 )}&location=${encodeURIComponent(`${EV.venue}, ${EV.city}, ${EV.country}`)}`;
 
 export const metadata: Metadata = {
-  title: "Jesus Festival Akuse — 3–4 September 2026 | Jesus Christ Is Lord",
+  title: "Jesus Festival Akuse: 3–4 September 2026 | Jesus Christ Is Lord",
   // Tense-neutral on purpose: this description is right before, during and after the festival.
   description:
-    "The Jesus Festival in Akuse, Ghana — 3–4 September 2026 with Rev. Ezekiel Ashiley at Akuse Taxi Station, 9AM and 6PM each day. Free, open to all, streamed live as Jesus Festival Live TV.",
+    "The Jesus Festival in Akuse, Ghana, 3–4 September 2026 with Rev. Ezekiel Ashiley at Akuse Taxi Station, 9AM and 6PM each day. Free, open to all, streamed live as Jesus Festival Live TV.",
   keywords: [
     "Jesus Festival Akuse",
     "Jesus Festival Ghana",
@@ -46,13 +46,13 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: PAGE_URL,
-    title: "Jesus Festival Akuse — 3–4 September 2026",
+    title: "Jesus Festival Akuse: 3–4 September 2026",
     description:
       "Two days of worship, the Word and prayer at Akuse Taxi Station with Rev. Ezekiel Ashiley. All are welcome.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Jesus Festival Akuse — 3–4 September 2026",
+    title: "Jesus Festival Akuse: 3–4 September 2026",
     description:
       "Akuse Taxi Station, Ghana. 9AM & 6PM each day. Jesus Christ is Lord!",
   },
@@ -65,7 +65,7 @@ const jsonLd = {
     ...EV.days.map((d) => ({
       "@type": "Event",
       "@id": `${PAGE_URL}#${d.date}`,
-      name: `${EV.name} — ${d.label}`,
+      name: `${EV.name}: ${d.label}`,
       description: `${EV.theme}. Worship, the Word, prayer and fellowship with ${EV.speaker.name} at ${EV.venue}, ${EV.city}, ${EV.country}. Morning 9:00 AM and evening 6:00 PM.`,
       startDate: `${d.date}T09:00:00+00:00`,
       endDate: `${d.date}T20:00:00+00:00`,
@@ -319,7 +319,7 @@ export default function AkusePage() {
 
               <Reveal delay={0.2}>
                 <p className="mt-7 text-center text-white/60">
-                  Come for one session or stay for all four — you&apos;re
+                  Come for one session or stay for all four: you&apos;re
                   welcome at any point.
                 </p>
               </Reveal>
@@ -356,7 +356,7 @@ export default function AkusePage() {
                   {
                     icon: "pray",
                     t: "Prayer",
-                    d: "Time to be prayed for personally — for healing, for family, for whatever you're carrying.",
+                    d: "Time to be prayed for personally: for healing, for family, for whatever you're carrying.",
                   },
                   {
                     icon: "hands",
@@ -420,7 +420,7 @@ export default function AkusePage() {
                       </div>
                     </div>
                     <p className="mt-5 leading-relaxed text-white/65">
-                      An open-air gathering right at the taxi station — easy to
+                      An open-air gathering right at the taxi station, easy to
                       reach by trotro or taxi, and impossible to miss once
                       you&apos;re in town.
                     </p>
@@ -450,7 +450,7 @@ export default function AkusePage() {
                       <Share
                         title="Share this festival"
                         url={PAGE_URL}
-                        text={`Jesus Festival Akuse — ${EV.dateLabel} at ${EV.venue}. Jesus Christ is Lord!`}
+                        text={`Jesus Festival Akuse: ${EV.dateLabel} at ${EV.venue}. Jesus Christ is Lord!`}
                       />
                     </div>
                   </div>
@@ -487,7 +487,7 @@ export default function AkusePage() {
                     <>
                       Every session streams on{" "}
                       <span className="font-semibold text-white">{EV.streaming.label}</span>{" "}
-                      — search for it on {EV.streaming.platforms.join(" or ")} when the
+                      so search for it on {EV.streaming.platforms.join(" or ")} when the
                       festival begins.
                     </>
                   )}
@@ -520,7 +520,7 @@ export default function AkusePage() {
                   </div>
                   <p className="mt-5 text-sm text-white/55">
                     Evening sessions begin at 6:00 PM Ghana time (GMT). Times
-                    shown as published — please double-check your own local
+                    shown as published, so please double-check your own local
                     conversion.
                   </p>
                 </div>

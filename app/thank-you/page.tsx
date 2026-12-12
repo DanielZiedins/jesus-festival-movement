@@ -59,7 +59,7 @@ const guideTracks = [
       "Map stage, sound, prayer, baptisms, kids, food, first aid, washrooms, exits, parking, and accessible routes.",
       "Confirm security, overnight equipment protection, first aid, sanitation, food safety, insurance, and emergency plans.",
       "Build a clear program flow: welcome, worship, Gospel, response, and connection.",
-      "Use free food, kids activities, and practical service as genuine community blessing—not as pressure or manipulation.",
+      "Use free food, kids activities, and practical service as genuine community blessing, not as pressure or manipulation.",
     ],
   },
   {

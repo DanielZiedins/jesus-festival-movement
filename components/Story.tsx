@@ -57,7 +57,7 @@ export default function Story() {
 
                 <div className="absolute inset-x-0 bottom-0 p-6 sm:p-9">
                   <blockquote className="max-w-xl text-balance font-display text-2xl font-semibold leading-tight text-white sm:text-4xl">
-                    “Every gathering is a seed — planted in worship, watered through outreach, multiplied through discipleship.”
+                    “Every gathering is a seed: planted in worship, watered through outreach, multiplied through discipleship.”
                   </blockquote>
                   <div className="mt-7 grid gap-3 sm:grid-cols-3">
                     {OUTCOMES.map(([verb, object]) => (
@@ -76,7 +76,7 @@ export default function Story() {
         <Reveal delay={0.12}>
           <div className="mt-20 grid overflow-hidden rounded-[2rem] border border-white/10 bg-white/[0.025] md:grid-cols-3">
             {[
-              ["01", "Jesus at the center", "Not a brand, personality, or performance — Jesus."],
+              ["01", "Jesus at the center", "Not a brand, personality, or performance. Jesus."],
               ["02", "The Gospel made clear", "A loving, public invitation to repent, believe, and follow."],
               ["03", "Local fruit that lasts", "Unity and outreach that belong to the city, not to a touring event."],
             ].map(([number, title, text]) => (
