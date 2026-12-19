@@ -278,7 +278,7 @@ export const PAGE_UPDATED: Record<string, string> = {
   "/resources/christmas-story-reading-plan": "2026-12-08",
   "/shop": "2026-09-23",
   "/stories/kingdom-shop": "2026-09-24",
-  "/answers": "2026-12-12",
+  "/answers": "2026-12-19",
   "/glossary": "2026-11-17",
   "/know-jesus": "2026-11-16",
   "/network": "2026-10-07",

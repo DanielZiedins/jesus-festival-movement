@@ -866,6 +866,34 @@ export const ANSWERS: Answer[] = [
       { label: "21 days in the Gospel of John", href: "/resources/gospel-of-john-reading-plan" },
     ],
   },
+  {
+    id: "follow-up-christmas-visitors",
+    q: "How should a church follow up with Christmas visitors?",
+    topic: "practical",
+    short:
+      "Decide the next step before Christmas. On the night, mention one specific invitation with a date and offer an optional connection card. Within a week, send each guest a short, personal thank-you with that one invitation. In January, give people something easy to come back to, such as a new series, a newcomers' lunch or a course exploring faith, and pray for every guest by name.",
+    detail: [
+      "Keep it warm and never pushy: one message, one invitation, and no chasing if someone doesn't reply.",
+    ],
+    links: [
+      { label: "How to follow up with Christmas visitors", href: "/blog/how-to-follow-up-with-christmas-visitors" },
+      { label: "How to follow up with a new believer", href: "/blog/how-to-follow-up-with-a-new-believer" },
+    ],
+  },
+  {
+    id: "felt-something-at-church",
+    q: "I felt something at church at Christmas. What should I do next?",
+    topic: "faith",
+    short:
+      "Don't brush it off. Many people sense God's nearness at a Christmas service. Gentle next steps: read the Gospel of John one chapter a day, pray honestly (\"God, if You're real, show me\"), talk to the person who invited you, and go back to that church in January, when many start something new for people exploring faith.",
+    detail: [
+      "You don't need to have everything figured out to take a next step, and questions and doubts are welcome.",
+    ],
+    links: [
+      { label: "Felt something at church this Christmas?", href: "/blog/felt-something-at-church-this-christmas" },
+      { label: "21 days in the Gospel of John", href: "/resources/gospel-of-john-reading-plan" },
+    ],
+  },
 ];
 
 export const ANSWER_BY_ID = new Map(ANSWERS.map((a) => [a.id, a]));

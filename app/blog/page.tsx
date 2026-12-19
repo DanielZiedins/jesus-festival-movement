@@ -8,8 +8,8 @@ import Icon from "@/components/ui/Icon";
 import JoinForm from "@/components/JoinForm";
 import { SORTED_POSTS, readingMinutes } from "@/lib/blog/posts";
 import { SITE } from "@/lib/content";
-import { CHRISTMAS_SEASON, inChristmasSeason } from "@/lib/season";
-import AdventNow from "@/components/AdventNow";
+import { currentSeason } from "@/lib/season";
+import SeasonPanel from "@/components/SeasonPanel";
 
 // Re-render daily so the seasonal panel appears and retires on its own.
 export const revalidate = 3600;
@@ -56,6 +56,7 @@ const TOPICS = Object.entries(
 
 export default function BlogIndex() {
   const [lead, ...rest] = SORTED_POSTS;
+  const season = currentSeason();
 
   const blogLd = {
     "@context": "https://schema.org",
@@ -122,30 +123,9 @@ export default function BlogIndex() {
 
         <section className="section-pad !pt-4">
           <div className="container-x">
-            {inChristmasSeason() && (
+            {season && (
               <aside aria-labelledby="season-heading" className="mb-8 rounded-3xl border border-gold/25 bg-gradient-to-br from-gold/[.08] via-white/[.02] to-ember/[.06] p-6 sm:p-8">
-                <h2 id="season-heading" className="font-display text-2xl font-bold text-white sm:text-3xl">
-                  This season: <span className="text-gradient-gold">Advent &amp; Christmas</span>
-                </h2>
-                <div className="mt-5">
-                  <AdventNow />
-                </div>
-                <ul className="mt-5 grid gap-3 sm:grid-cols-2">
-                  {CHRISTMAS_SEASON.map((item) => (
-                    <li key={item.href}>
-                      <a
-                        href={item.href}
-                        className="group flex h-full items-center justify-between gap-4 rounded-2xl border border-white/10 bg-black/20 p-4 transition hover:border-gold/40"
-                      >
-                        <span>
-                          <span className="block text-xs font-bold uppercase tracking-[0.18em] text-gold-400">{item.label}</span>
-                          <span className="mt-1 block font-semibold leading-snug text-white">{item.title}</span>
-                        </span>
-                        <Icon name="arrow" className="h-4 w-4 shrink-0 text-gold transition-transform group-hover:translate-x-1" />
-                      </a>
-                    </li>
-                  ))}
-                </ul>
+                <SeasonPanel season={season} headingId="season-heading" />
               </aside>
             )}
             {/* Lead article */}

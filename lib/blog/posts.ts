@@ -2887,6 +2887,10 @@ export const POSTS: Post[] = [
       },
       {
         t: "p",
+        text: "For a step-by-step plan from Christmas Eve through January, see <a href=\"/blog/how-to-follow-up-with-christmas-visitors\">how to follow up with Christmas visitors</a>.",
+      },
+      {
+        t: "p",
         text: "And recruit your Christmas helpers well: our guide to <a href=\"/blog/how-to-recruit-and-train-volunteers-for-an-outreach-event\">recruiting and training volunteers</a> applies to a carol night as much as a festival.",
       },
 
@@ -6824,7 +6828,7 @@ export const POSTS: Post[] = [
       { t: "h2", text: "If something stirs in you" },
       {
         t: "p",
-        text: "Sometimes people find something moving in them during a carol or a reading. If that happens, don't brush it off. Talk to the friend who invited you, or to someone at the church, or explore it in your own time. <a href=\"/know-jesus\">Know Jesus</a> explains the good news simply, and our <a href=\"/resources/gospel-of-john-reading-plan\">21-day Gospel of John plan</a> is a great next step.",
+        text: "Sometimes people find something moving in them during a carol or a reading. If that happens, don't brush it off. Talk to the friend who invited you, or to someone at the church, or explore it in your own time. <a href=\"/know-jesus\">Know Jesus</a> explains the good news simply, and our <a href=\"/resources/gospel-of-john-reading-plan\">21-day Gospel of John plan</a> is a great next step. If it's a few days later and you're still wondering, read <a href=\"/blog/felt-something-at-church-this-christmas\">felt something at church this Christmas?</a>",
       },
       {
         t: "callout",
@@ -7301,6 +7305,235 @@ export const POSTS: Post[] = [
         text: "Read the Gospel of John in 21 days: one chapter, one key verse and one question a day. Tick it off as you go, or print it.",
         href: "/resources/gospel-of-john-reading-plan",
         cta: "Start the John plan",
+      },
+    ],
+  },
+  {
+    slug: "how-to-follow-up-with-christmas-visitors",
+    title: "How to Follow Up with Christmas Visitors: A Simple January Plan for Churches",
+    description:
+      "Christmas brings more visitors to church than almost any other week of the year, and most of them never come back. A simple, warm follow-up plan: what to do on the night, in the first week, and through January, so guests find a real next step.",
+    tldr: "Plan follow-up before Christmas, not after. On the night, offer one simple next step and an optional connection card. Within a week, send a short personal thank-you. In January, invite guests to something easy and specific: a new series, a meal, an Alpha-style course or a small group. Keep it warm and personal, never pushy, and pray for every guest by name.",
+    date: "2026-12-19",
+    category: "Outreach",
+    eyebrow: "For churches",
+    keywords: [
+      "how to follow up with christmas visitors",
+      "church follow up after christmas",
+      "christmas guest follow up",
+      "how to get christmas visitors to come back",
+      "first time guest follow up church",
+      "january church outreach",
+    ],
+    related: ["kingdom-base", "lotw", "jf-ca"],
+    faq: [
+      {
+        q: "How soon should a church follow up with Christmas visitors?",
+        a: "Within a week, ideally in the first three or four days. A short, personal message while the visit is fresh feels warm; one that arrives in mid-January feels like a database. Prepare the message and who will send it before Christmas so it actually happens.",
+      },
+      {
+        q: "What's the best next step to offer Christmas guests?",
+        a: "One easy, specific invitation with a date: the first Sunday of a new series in January, a newcomers' lunch, or the first night of a course exploring faith. A single clear step works far better than a list of every ministry the church runs.",
+      },
+      {
+        q: "How do we follow up without being pushy?",
+        a: "Ask permission, keep it short, and make it about them rather than the church's numbers. Thank them for coming, offer one invitation, and say clearly that there's no pressure. If they don't reply, don't keep chasing. Keep praying, and let the door stay open.",
+      },
+    ],
+    body: [
+      {
+        t: "p",
+        text: "Every Christmas, people walk into church who haven't been in years, or ever. Many come because someone invited them. They sing the carols, hear the story and feel something. Then January arrives, life gets busy, and most of them never come back. Not because they weren't open, but because nobody gave them an easy next step.",
+      },
+      {
+        t: "p",
+        text: "Here's a simple plan any church can use, whatever its size.",
+      },
+
+      { t: "h2", text: "Before Christmas: decide the next step now" },
+      {
+        t: "p",
+        text: "Follow-up works best when it's planned before the first carol. Sit down with your team this week and answer three questions:",
+      },
+      {
+        t: "list",
+        ordered: true,
+        items: [
+          "<strong>What is the one next step we'll invite guests to?</strong> A new January series, a newcomers' meal, a course exploring faith, or a small group starting on a set date",
+          "<strong>How will guests tell us they'd like to hear from us?</strong> A simple card, a QR code to a short form, or a text number, always optional",
+          "<strong>Who will send the thank-you messages, and when?</strong> Name the people and put a date in the calendar",
+        ],
+      },
+
+      { t: "h2", text: "On the night: warm, simple, optional" },
+      {
+        t: "steps",
+        items: [
+          { title: "Welcome people well", text: "Greeters at the door, someone to show families where to sit, and clear signs for washrooms and children's areas. First impressions are mostly about people, not programmes." },
+          { title: "Mention the next step once", text: "From the front, briefly and warmly: \"If tonight stirred something in you, we'd love you to come back on January 10 for the first week of a new series.\" One step, one date." },
+          { title: "Offer an optional card", text: "Say clearly that guests don't have to fill anything in. Ask for a name, an email or phone number, and a box to tick: \"I'd like to know more about following Jesus.\"" },
+          { title: "Give something to take home", text: "A card with the January date, the church's details, and a link to something helpful, like a short guide to who Jesus is. People often explore later, privately." },
+        ],
+      },
+      {
+        t: "p",
+        text: "For ideas on the services themselves, see <a href=\"/blog/christmas-outreach-ideas-for-churches\">Christmas outreach ideas for churches</a>.",
+      },
+
+      { t: "h2", text: "The first week: a personal thank-you" },
+      {
+        t: "p",
+        text: "Within three or four days, send every guest who left details a short message. Personal beats polished. A real name, a sentence or two, and one invitation. For example:",
+      },
+      {
+        t: "quote",
+        text: "Hi Sarah, it was so good to have you with us on Christmas Eve. Thanks for coming! We're starting a new series on Sunday, January 10, called \"Fresh Start\", and you'd be very welcome. No pressure at all. Have a happy new year. Mark (from Grace Church)",
+      },
+      {
+        t: "p",
+        text: "If someone ticked \"I'd like to know more about following Jesus,\" don't send them a form letter. Have a mature, warm believer contact them personally and offer to meet for a coffee. Our guide to <a href=\"/blog/how-to-follow-up-with-a-new-believer\">following up with a new believer</a> walks through what to do next.",
+      },
+
+      { t: "h2", text: "January: give people something to come back to" },
+      {
+        t: "p",
+        text: "January is one of the best months of the year for fresh starts. People are already thinking about change. Plan something specific and easy to say yes to:",
+      },
+      {
+        t: "list",
+        items: [
+          "<strong>A new sermon series</strong> starting on a set date, with a title that makes sense to outsiders",
+          "<strong>A newcomers' lunch</strong> after a service, where guests can meet people and ask questions",
+          "<strong>A course exploring faith</strong> over several weeks, with food and open discussion",
+          "<strong>A Bible reading plan together</strong>, such as our <a href=\"/resources/gospel-of-john-reading-plan\">21 days in the Gospel of John</a>, starting January 1",
+          "<strong>New small groups</strong> launching mid-January, so newcomers aren't joining an established circle. See <a href=\"/blog/how-to-start-a-small-group-bible-study\">how to start a small group Bible study</a>",
+        ],
+      },
+
+      { t: "h2", text: "Pray for every guest by name" },
+      {
+        t: "p",
+        text: "The most important follow-up happens on your knees. Give each name to a few people in your prayer team, and pray through January that God would keep drawing them to Himself. Follow-up is our part; changing hearts is His.",
+      },
+      {
+        t: "scripture",
+        text: "I planted the seed, Apollos watered it, but God has been making it grow.",
+        ref: "1 Corinthians 3:6",
+      },
+
+      { t: "h2", text: "What not to do" },
+      {
+        t: "list",
+        items: [
+          "Don't add guests to a weekly newsletter without asking",
+          "Don't send several messages if someone doesn't reply",
+          "Don't make the first invitation about volunteering or giving",
+          "Don't wait until February to think about it",
+        ],
+      },
+
+      { t: "h2", text: "Track it simply, so no one is forgotten" },
+      {
+        t: "p",
+        text: "A spreadsheet works fine: name, contact, date of visit, who followed up, and what happened. If your church is ready for more, a tool like <a href=\"https://kingdombase.app\" rel=\"noopener\">Kingdom Base</a> is built for exactly this kind of evangelism follow-up. What matters is that every person who walked in at Christmas gets a warm, personal next step.",
+      },
+      {
+        t: "callout",
+        title: "Help guests explore",
+        text: "Share our Know Jesus page with guests who want to understand the Christmas message more. It explains the good news simply and honestly.",
+        href: "/know-jesus",
+        cta: "Know Jesus",
+      },
+    ],
+  },
+  {
+    slug: "felt-something-at-church-this-christmas",
+    title: "Felt Something at Church This Christmas? Here's What to Do Next",
+    description:
+      "Maybe it was a carol, a Bible reading or the candles at the end. Something stirred, and you're not sure what to do with it. An honest, simple guide to what that feeling might be, and gentle next steps if you want to explore it.",
+    tldr: "Many people feel something unexpected at a Christmas service: peace, longing, tears, or a sense that God is real and near. Don't brush it off. Christians believe God draws people to Himself. Gentle next steps: read about Jesus in the Gospel of John, talk to the person who invited you, go back to that church in January, and pray honestly, even if it's just \"God, if You're there, show me.\"",
+    date: "2026-12-19",
+    category: "Discipleship",
+    eyebrow: "After Christmas",
+    keywords: [
+      "felt something at church",
+      "felt god at christmas service",
+      "what to do after visiting church",
+      "how to start believing in god",
+      "exploring christianity",
+      "how to know if god is real",
+    ],
+    related: ["reborn", "lotw", "kd"],
+    faq: [
+      {
+        q: "Why did I cry at a Christmas church service?",
+        a: "Lots of people do. Familiar carols bring back memories, the season can stir grief or longing, and many people sense something bigger than themselves in the Christmas story. Christians believe God is near and draws people to Himself. Whatever it was, it's worth paying attention to rather than brushing off.",
+      },
+      {
+        q: "What should I do if I want to know more about Jesus?",
+        a: "Read about Him directly: the Gospel of John is a great place to start, one chapter a day. Talk to the friend who invited you or someone at the church, go back in January, and pray honestly. You don't need to have it all figured out to take a next step.",
+      },
+      {
+        q: "Do I have to go to church to explore faith?",
+        a: "You can start exploring anywhere: reading the Bible, praying, asking questions. But faith grows best with other people, and a local church is where you'll find people who can answer questions, pray with you and walk with you. Many churches run relaxed courses for exactly this.",
+      },
+    ],
+    body: [
+      {
+        t: "p",
+        text: "Maybe you went because someone invited you, or because it's what your family does at Christmas, or because you just wanted to. You didn't expect much. But during a carol, a reading or the moment the candles were lit, something happened. A lump in your throat. Tears you didn't plan on. A strange sense of peace, or of longing. Now it's a few days later and you're wondering what that was.",
+      },
+
+      { t: "h2", text: "You're not the only one" },
+      {
+        t: "p",
+        text: "This happens to far more people than you might think, and it often happens at Christmas. The story of God coming close, the familiar words sung by a room full of people, the quiet of a candlelit service: it reaches places in us that everyday life doesn't touch. You're not being silly, and you're not alone.",
+      },
+
+      { t: "h2", text: "What might it have been?" },
+      {
+        t: "p",
+        text: "Some of it may be memory and emotion, and that's real too. But Christians believe something more is often going on: that God is real, that He loves you, and that He draws people toward Himself. Jesus said, \"No one can come to me unless the Father who sent me draws them\" (John 6:44). That pull you felt might be an invitation.",
+      },
+      {
+        t: "p",
+        text: "You don't have to decide right now what you believe. But it's worth exploring honestly rather than letting it fade.",
+      },
+
+      { t: "h2", text: "Five gentle next steps" },
+      {
+        t: "steps",
+        items: [
+          { title: "Read about Jesus for yourself", text: "Start with the Gospel of John, one chapter a day. It was written \"so that you may believe that Jesus is the Messiah, the Son of God\" (John 20:31). Our <a href=\"/resources/gospel-of-john-reading-plan\">21-day John plan</a> gives you a key verse and one question for each day." },
+          { title: "Pray honestly", text: "You don't need special words. Try something as simple as: \"God, if You're real, show me. I want to know You.\" He hears honest prayers. See <a href=\"/blog/how-to-pray-a-simple-guide-for-beginners\">how to pray: a simple guide</a>." },
+          { title: "Talk to someone", text: "If a friend invited you, tell them what you felt. They'll almost certainly be glad, and they won't pressure you. Or speak to someone at the church." },
+          { title: "Go back in January", text: "Many churches start something new in January: a series, a course exploring faith, or a newcomers' lunch. Going back a second time is often when things start to make sense." },
+          { title: "Bring your questions", text: "Doubts and questions are welcome. Christianity has thoughtful answers to hard questions, and good churches are happy to talk them through. Start with <a href=\"/blog/is-god-real\">is God real?</a> and <a href=\"/blog/who-is-jesus\">who is Jesus?</a>" },
+        ],
+      },
+
+      { t: "h2", text: "The message at the heart of Christmas" },
+      {
+        t: "p",
+        text: "The Christmas story isn't just a nice tradition. It's the claim that God became a human being in Jesus, to rescue us and bring us back to Himself. Jesus lived the life we couldn't, died on the cross for our sins, and rose again. Anyone who turns to Him and trusts Him can be forgiven and know God personally. Read <a href=\"/blog/what-is-the-gospel\">what is the gospel?</a> for the whole story, simply told.",
+      },
+      {
+        t: "scripture",
+        text: "For God so loved the world that he gave his one and only Son, that whoever believes in him shall not perish but have eternal life.",
+        ref: "John 3:16",
+      },
+
+      { t: "h2", text: "If you're ready" },
+      {
+        t: "p",
+        text: "If you sense God calling you, you can respond today, right where you are. Our <a href=\"/know-jesus\">Know Jesus</a> page explains what it means to follow Him and how to take that first step. And if you've already said yes, read <a href=\"/blog/i-just-became-a-christian-what-now\">I just became a Christian: what now?</a>",
+      },
+      {
+        t: "callout",
+        title: "Know Jesus",
+        text: "What you felt at Christmas might be the start of something. Find out who Jesus is and what it means to follow Him.",
+        href: "/know-jesus",
+        cta: "Know Jesus",
       },
     ],
   },

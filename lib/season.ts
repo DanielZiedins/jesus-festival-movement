@@ -17,10 +17,46 @@ export const CHRISTMAS_SEASON = [
   { label: "Hard season", title: "Lonely at Christmas? You're not alone", href: "/blog/lonely-at-christmas" },
 ] as const;
 
-/** November 1 to December 25. */
+/** After Christmas and through January: fresh starts and follow-up. */
+export const NEW_YEAR_SEASON = [
+  { label: "New year", title: "How to start the new year with God", href: "/blog/how-to-start-the-new-year-with-god" },
+  { label: "Reading plan", title: "21 days in the Gospel of John", href: "/resources/gospel-of-john-reading-plan" },
+  { label: "After Christmas", title: "Felt something at church this Christmas?", href: "/blog/felt-something-at-church-this-christmas" },
+  { label: "For churches", title: "How to follow up with Christmas visitors", href: "/blog/how-to-follow-up-with-christmas-visitors" },
+  { label: "New believer", title: "I just became a Christian: what now?", href: "/blog/i-just-became-a-christian-what-now" },
+  { label: "Prayer", title: "How to pray: a simple guide", href: "/blog/how-to-pray-a-simple-guide-for-beginners" },
+  { label: "The Bible", title: "How to read the Bible for the first time", href: "/blog/how-to-read-the-bible-for-the-first-time" },
+  { label: "Together", title: "How to start a small group Bible study", href: "/blog/how-to-start-a-small-group-bible-study" },
+] as const;
+
+export type SeasonKey = "christmas" | "newyear";
+
+/** Which seasonal panel to show today (Toronto date), if any. */
+export function currentSeason(now = new Date()): SeasonKey | null {
+  const t = torontoToday(now);
+  const m = t.getUTCMonth();
+  const d = t.getUTCDate();
+  if (m === 10 || (m === 11 && d <= 25)) return "christmas";
+  if ((m === 11 && d >= 26) || m === 0) return "newyear";
+  return null;
+}
+
+export const SEASONS = {
+  christmas: {
+    accent: "Advent & Christmas",
+    blurb: "One of the few seasons when people who never think about church are open to it. Pray, then invite.",
+    items: CHRISTMAS_SEASON,
+  },
+  newyear: {
+    accent: "A fresh start",
+    blurb: "January is when people decide to change. Start the year with Jesus, and help the people who visited at Christmas take a next step.",
+    items: NEW_YEAR_SEASON,
+  },
+} as const;
+
+/** November 1 to December 25 (Toronto date). */
 export function inChristmasSeason(now = new Date()): boolean {
-  const m = now.getUTCMonth();
-  return m === 10 || (m === 11 && now.getUTCDate() <= 25);
+  return currentSeason(now) === "christmas";
 }
 
 /** Advent Sunday: the fourth Sunday before Christmas Day (as a UTC date). */
@@ -69,4 +105,24 @@ export function adventStatus(now = new Date()): AdventStatus {
     theme: ADVENT_THEMES[week - 1],
     daysToChristmas: Math.round((christmas.getTime() - today.getTime()) / day),
   };
+}
+
+export type NewYearStatus =
+  | { phase: "before"; days: number }
+  | { phase: "john"; day: number }
+  | { phase: "after" }
+  | { phase: "off" };
+
+/**
+ * The new-year season's live panel: a countdown to January 1, then today's
+ * chapter of the 21-day John plan (Jan 1 to 21), then "what next".
+ */
+export function newYearStatus(now = new Date()): NewYearStatus {
+  const t = torontoToday(now);
+  const m = t.getUTCMonth();
+  const d = t.getUTCDate();
+  if (m === 11 && d >= 26) return { phase: "before", days: 32 - d };
+  if (m === 0 && d <= 21) return { phase: "john", day: d };
+  if (m === 0) return { phase: "after" };
+  return { phase: "off" };
 }
