@@ -894,6 +894,48 @@ export const ANSWERS: Answer[] = [
       { label: "21 days in the Gospel of John", href: "/resources/gospel-of-john-reading-plan" },
     ],
   },
+  {
+    id: "when-is-easter",
+    q: "When is Easter, and when does Lent start?",
+    topic: "faith",
+    short:
+      "Easter Sunday moves each year: it falls on the first Sunday after the first full moon on or after the spring equinox (by the church's calculation), between March 22 and April 25. In 2027, Ash Wednesday is February 10, Palm Sunday is March 21, Good Friday is March 26 and Easter Sunday is March 28. Lent begins on Ash Wednesday, 46 days before Easter.",
+    detail: [
+      "The 40 days of Lent don't count Sundays, which are treated as small celebrations of the resurrection.",
+    ],
+    links: [
+      { label: "What is Lent?", href: "/blog/what-is-lent" },
+      { label: "Holy Week in 8 days", href: "/resources/holy-week-reading-plan" },
+    ],
+  },
+  {
+    id: "meaning-of-easter",
+    q: "What is Easter really about?",
+    topic: "faith",
+    short:
+      "Easter celebrates Jesus rising from the dead. Christians believe He died on the cross on Good Friday to take the punishment for our sins, and rose again on the third day, defeating death. Because He lives, anyone who turns to Him and trusts Him can be forgiven, know God now and have hope beyond death.",
+    detail: [
+      "The story is told in all four Gospels: Matthew 26 to 28, Mark 14 to 16, Luke 22 to 24 and John 18 to 21.",
+    ],
+    links: [
+      { label: "What is Easter really about?", href: "/blog/what-is-easter-really-about" },
+      { label: "Why did Jesus die?", href: "/blog/why-did-jesus-die" },
+    ],
+  },
+  {
+    id: "easter-outreach",
+    q: "How can a church reach its city at Easter?",
+    topic: "practical",
+    short:
+      "Pray through Lent for people by name, then equip every member to invite three people personally. Add a family Easter activity, a Good Friday walk or service, practical service to neighbours, a Gospel-clear Easter Sunday service with one simple next step, and follow-up planned before Easter. Doing it together with other churches multiplies the impact.",
+    detail: [
+      "Start planning by Ash Wednesday, about six weeks before Easter.",
+    ],
+    links: [
+      { label: "Easter outreach ideas for churches", href: "/blog/easter-outreach-ideas-for-churches" },
+      { label: "How to follow up with visitors", href: "/blog/how-to-follow-up-with-christmas-visitors" },
+    ],
+  },
 ];
 
 export const ANSWER_BY_ID = new Map(ANSWERS.map((a) => [a.id, a]));

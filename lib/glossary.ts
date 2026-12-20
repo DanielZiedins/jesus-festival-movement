@@ -70,6 +70,15 @@ export const GLOSSARY: Term[] = [
     linkLabel: "What is discipleship?",
   },
   {
+    id: "easter",
+    term: "Easter",
+    definition:
+      "The celebration of Jesus rising from the dead, the oldest and most important festival of the Christian year. It falls on a Sunday in March or April and follows Good Friday, when Christians remember His death on the cross.",
+    ref: "Matthew 28:6",
+    href: "/blog/what-is-easter-really-about",
+    linkLabel: "What is Easter really about?",
+  },
+  {
     id: "evangelism",
     term: "Evangelism",
     definition:
@@ -131,6 +140,15 @@ export const GLOSSARY: Term[] = [
     linkLabel: "Who is the Holy Spirit?",
   },
   {
+    id: "holy-week",
+    term: "Holy Week",
+    definition:
+      "The week before Easter, when Christians remember the last days of Jesus' life: His entry into Jerusalem on Palm Sunday, the Last Supper on Maundy Thursday, His crucifixion on Good Friday and His resurrection on Easter Sunday.",
+    ref: "Mark 11–16",
+    href: "/resources/holy-week-reading-plan",
+    linkLabel: "Holy Week reading plan",
+  },
+  {
     id: "incarnation",
     term: "Incarnation",
     definition:
@@ -155,6 +173,15 @@ export const GLOSSARY: Term[] = [
     ref: "Mark 1:15",
     href: "/blog/what-is-the-kingdom-of-god",
     linkLabel: "What is the Kingdom of God?",
+  },
+  {
+    id: "lent",
+    term: "Lent",
+    definition:
+      "The season of about 40 days before Easter, from Ash Wednesday to Holy Saturday (Sundays aren't counted). Many Christians use it to pray, fast from something, give generously and prepare their hearts for Easter. It echoes Jesus' 40 days in the wilderness.",
+    ref: "Matthew 4:1–2",
+    href: "/blog/what-is-lent",
+    linkLabel: "What is Lent?",
   },
   {
     id: "oikos",

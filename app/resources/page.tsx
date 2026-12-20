@@ -39,6 +39,7 @@ const RESOURCES: { group: string; items: Resource[] }[] = [
   {
     group: "For someone exploring faith",
     items: [
+      { title: "Holy Week in 8 days", text: "An Easter reading plan through Mark, one day at a time from Palm Sunday to Easter morning. Tick it off or print it.", href: "/resources/holy-week-reading-plan" },
       { title: "The Christmas story in 12 days", text: "An Advent reading plan from Isaiah to the manger, finishing on Christmas Eve. Tick it off or print it.", href: "/resources/christmas-story-reading-plan" },
       { title: "21 days in the Gospel of John", text: "One chapter a day, a key verse and one question. Tick off your progress or print it.", href: "/resources/gospel-of-john-reading-plan" },
       { title: "Know Jesus", text: "The good news explained simply, honest answers to common doubts, and a prayer anyone can pray.", href: "/know-jesus" },

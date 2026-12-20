@@ -29,7 +29,48 @@ export const NEW_YEAR_SEASON = [
   { label: "Together", title: "How to start a small group Bible study", href: "/blog/how-to-start-a-small-group-bible-study" },
 ] as const;
 
-export type SeasonKey = "christmas" | "newyear";
+/** Lent, Holy Week and Easter: the other great season for inviting people. */
+export const EASTER_SEASON = [
+  { label: "The season", title: "What is Lent?", href: "/blog/what-is-lent" },
+  { label: "Reading plan", title: "Holy Week in 8 days", href: "/resources/holy-week-reading-plan" },
+  { label: "The story", title: "What is Easter really about?", href: "/blog/what-is-easter-really-about" },
+  { label: "Outreach", title: "Easter outreach ideas for churches", href: "/blog/easter-outreach-ideas-for-churches" },
+  { label: "The cross", title: "Why did Jesus die?", href: "/blog/why-did-jesus-die" },
+  { label: "The good news", title: "What is the gospel?", href: "/blog/what-is-the-gospel" },
+  { label: "Prayer", title: "How to pray for your city", href: "/blog/how-to-pray-for-your-city" },
+  { label: "Respond", title: "Know Jesus", href: "/know-jesus" },
+] as const;
+
+export type SeasonKey = "christmas" | "newyear" | "easter";
+
+const DAY = 86_400_000;
+
+/**
+ * Easter Sunday (Western churches) as a UTC date: the anonymous Gregorian
+ * computus. 2027 → Mar 28, 2028 → Apr 16, 2029 → Apr 1.
+ */
+export function easterSunday(year: number): Date {
+  const a = year % 19;
+  const b = Math.floor(year / 100);
+  const c = year % 100;
+  const d = Math.floor(b / 4);
+  const e = b % 4;
+  const f = Math.floor((b + 8) / 25);
+  const g = Math.floor((b - f + 1) / 3);
+  const h = (19 * a + b - d - g + 15) % 30;
+  const i = Math.floor(c / 4);
+  const k = c % 4;
+  const l = (32 + 2 * e + 2 * i - h - k) % 7;
+  const m = Math.floor((a + 11 * h + 22 * l) / 451);
+  const month = Math.floor((h + l - 7 * m + 114) / 31);
+  const day = ((h + l - 7 * m + 114) % 31) + 1;
+  return new Date(Date.UTC(year, month - 1, day));
+}
+
+/** Ash Wednesday: 46 days before Easter Sunday. */
+export function ashWednesday(year: number): Date {
+  return new Date(easterSunday(year).getTime() - 46 * DAY);
+}
 
 /** Which seasonal panel to show today (Toronto date), if any. */
 export function currentSeason(now = new Date()): SeasonKey | null {
@@ -38,6 +79,11 @@ export function currentSeason(now = new Date()): SeasonKey | null {
   const d = t.getUTCDate();
   if (m === 10 || (m === 11 && d <= 25)) return "christmas";
   if ((m === 11 && d >= 26) || m === 0) return "newyear";
+  // Two weeks before Ash Wednesday through the Sunday after Easter.
+  const y = t.getUTCFullYear();
+  const from = ashWednesday(y).getTime() - 14 * DAY;
+  const to = easterSunday(y).getTime() + 7 * DAY;
+  if (t.getTime() >= from && t.getTime() <= to) return "easter";
   return null;
 }
 
@@ -51,6 +97,11 @@ export const SEASONS = {
     accent: "A fresh start",
     blurb: "January is when people decide to change. Start the year with Jesus, and help the people who visited at Christmas take a next step.",
     items: NEW_YEAR_SEASON,
+  },
+  easter: {
+    accent: "Lent & Easter",
+    blurb: "The cross and the empty tomb are the heart of the gospel, and Easter is when many people are open to hearing it. Pray, read, then invite.",
+    items: EASTER_SEASON,
   },
 } as const;
 
@@ -125,4 +176,33 @@ export function newYearStatus(now = new Date()): NewYearStatus {
   if (m === 0 && d <= 21) return { phase: "john", day: d };
   if (m === 0) return { phase: "after" };
   return { phase: "off" };
+}
+
+export type EasterStatus =
+  | { phase: "before"; days: number }
+  | { phase: "lent"; week: number; daysToEaster: number }
+  | { phase: "holyweek"; day: number; name: string }
+  | { phase: "easter" }
+  | { phase: "after" }
+  | { phase: "off" };
+
+const HOLY_WEEK = ["Palm Sunday", "Monday of Holy Week", "Tuesday of Holy Week", "Wednesday of Holy Week", "Maundy Thursday", "Good Friday", "Holy Saturday"];
+
+/** Where we are between Ash Wednesday and the week after Easter (Toronto date). */
+export function easterStatus(now = new Date()): EasterStatus {
+  const t = torontoToday(now);
+  const y = t.getUTCFullYear();
+  const easter = easterSunday(y).getTime();
+  const ash = ashWednesday(y).getTime();
+  const x = t.getTime();
+  if (x < ash - 14 * DAY || x > easter + 7 * DAY) return { phase: "off" };
+  if (x < ash) return { phase: "before", days: Math.round((ash - x) / DAY) };
+  if (x === easter) return { phase: "easter" };
+  if (x > easter) return { phase: "after" };
+  const palm = easter - 7 * DAY;
+  if (x >= palm) {
+    const day = Math.round((x - palm) / DAY) + 1;
+    return { phase: "holyweek", day, name: HOLY_WEEK[day - 1] };
+  }
+  return { phase: "lent", week: Math.floor((x - ash) / (7 * DAY)) + 1, daysToEaster: Math.round((easter - x) / DAY) };
 }

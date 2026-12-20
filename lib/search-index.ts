@@ -24,6 +24,7 @@ const PAGES: Omit<SearchItem, "hay" | "kind">[] = [
   { title: "Free resources", text: "Every free printable, guide and tool in one place.", href: "/resources" },
   { title: "Advent prayer guide", text: "A printable four-week Advent prayer guide for your city: Hope, Peace, Joy and Love.", href: "/resources/advent-prayer-guide" },
   { title: "Christmas invitation card maker", text: "Make a free printable Christmas invitation for your church or carol service, four cards per page.", href: "/resources/christmas-invitation" },
+  { title: "Holy Week in 8 days", text: "A free Easter reading plan: eight readings from Mark, one for each day from Palm Sunday to Easter Sunday.", href: "/resources/holy-week-reading-plan" },
   { title: "The Christmas story in 12 days", text: "A free Advent reading plan: twelve short readings from Isaiah, Luke, Matthew and John, December 13 to Christmas Eve.", href: "/resources/christmas-story-reading-plan" },
   { title: "21 days in the Gospel of John", text: "A free reading plan: one chapter of John a day, with a key verse and one question. Tick it off or print it.", href: "/resources/gospel-of-john-reading-plan" },
   { title: "Response team training card", text: "A printable card for altar call and prayer teams: steps, a simple prayer, safeguarding.", href: "/resources/response-team" },

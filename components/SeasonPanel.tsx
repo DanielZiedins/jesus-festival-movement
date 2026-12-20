@@ -1,6 +1,7 @@
 import Icon from "./ui/Icon";
 import AdventNow from "./AdventNow";
 import NewYearNow from "./NewYearNow";
+import EasterNow from "./EasterNow";
 import { SEASONS, type SeasonKey } from "@/lib/season";
 
 /**
@@ -16,7 +17,7 @@ export default function SeasonPanel({ season, headingId, wide = false }: { seaso
         This season: <span className="text-gradient-gold">{s.accent}</span>
       </h2>
       <p className="mt-2 max-w-2xl text-white/70">{s.blurb}</p>
-      <div className="mt-5">{season === "christmas" ? <AdventNow /> : <NewYearNow />}</div>
+      <div className="mt-5">{season === "christmas" ? <AdventNow /> : season === "easter" ? <EasterNow /> : <NewYearNow />}</div>
       <ul className={`mt-5 grid gap-3 sm:grid-cols-2 ${wide ? "lg:grid-cols-4" : ""}`}>
         {s.items.map((item) => (
           <li key={item.href}>

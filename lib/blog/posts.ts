@@ -6336,7 +6336,7 @@ export const POSTS: Post[] = [
       },
       {
         t: "p",
-        text: "Want to go deeper on who Jesus is? Read <a href=\"/blog/who-is-jesus\">who is Jesus?</a>, or if you're ready to respond, you can do it today.",
+        text: "Want to go deeper on who Jesus is? Read <a href=\"/blog/who-is-jesus\">who is Jesus?</a> and <a href=\"/blog/what-is-easter-really-about\">what Easter is really about</a>, or if you're ready to respond, you can do it today.",
       },
       {
         t: "callout",
@@ -7534,6 +7534,351 @@ export const POSTS: Post[] = [
         text: "What you felt at Christmas might be the start of something. Find out who Jesus is and what it means to follow Him.",
         href: "/know-jesus",
         cta: "Know Jesus",
+      },
+    ],
+  },
+  {
+    slug: "what-is-lent",
+    title: "What Is Lent? A Simple Guide to the 40 Days Before Easter",
+    description:
+      "What Lent is, when it starts, why it lasts 40 days, what Ash Wednesday and Holy Week mean, and simple, practical ways to observe Lent this year, whatever your church tradition.",
+    tldr: "Lent is the season of about 40 days before Easter, beginning on Ash Wednesday. It echoes Jesus' 40 days in the wilderness and is a time to slow down, pray, turn away from sin and prepare to celebrate His death and resurrection. Many Christians give something up, take something on, or give to others. It isn't required by the Bible, but it can be a helpful rhythm.",
+    date: "2026-12-20",
+    category: "Discipleship",
+    eyebrow: "The Christian year",
+    keywords: [
+      "what is lent",
+      "when does lent start",
+      "why is lent 40 days",
+      "what is ash wednesday",
+      "what to give up for lent",
+      "lent for beginners",
+    ],
+    related: ["reborn", "lotw", "kd"],
+    faq: [
+      {
+        q: "When does Lent start?",
+        a: "Lent begins on Ash Wednesday, 46 days before Easter Sunday. The date moves each year because Easter does. In 2027, Ash Wednesday is February 10 and Easter Sunday is March 28.",
+      },
+      {
+        q: "Why is Lent 40 days if it starts 46 days before Easter?",
+        a: "Sundays aren't counted. Each Sunday is treated as a small celebration of the resurrection, so the 40 days of Lent are the weekdays and Saturdays from Ash Wednesday to Holy Saturday. The number echoes Jesus' 40 days of fasting in the wilderness (Matthew 4:1–2).",
+      },
+      {
+        q: "Do Christians have to observe Lent?",
+        a: "No. The Bible doesn't command Lent, and churches differ: some observe it carefully, others don't mark it at all. Many Christians find it a helpful season to pray and prepare for Easter. What matters is the heart: turning to God, not earning His favour.",
+      },
+      {
+        q: "What should I give up for Lent?",
+        a: "Choose something that will make room for God, not just a diet. Many people give up a habit that crowds Him out, like social media, a show or a snack, and use that time or money to pray, read the Bible or give to others.",
+      },
+    ],
+    body: [
+      {
+        t: "p",
+        text: "Every spring, some of your friends might mention \"giving something up for Lent,\" or you might see people with a smudge of ash on their foreheads. What is Lent, where did it come from, and is it worth observing? Here's a simple guide.",
+      },
+
+      { t: "h2", text: "Lent in one sentence" },
+      {
+        t: "p",
+        text: "Lent is the season of about 40 days before Easter when many Christians slow down, pray, turn away from sin and prepare their hearts to celebrate Jesus' death and resurrection.",
+      },
+
+      { t: "h2", text: "When is Lent?" },
+      {
+        t: "p",
+        text: "Lent begins on <strong>Ash Wednesday</strong> and ends at Easter. Because Easter moves each year, so does Lent. In 2027, Ash Wednesday is <strong>February 10</strong>, Palm Sunday is March 21, Good Friday is March 26 and Easter Sunday is <strong>March 28</strong>.",
+      },
+      {
+        t: "p",
+        text: "Why 40 days? Sundays aren't counted, so there are 40 days from Ash Wednesday to Easter Eve. The number recalls Jesus' 40 days of fasting and temptation in the wilderness before His ministry began (Matthew 4:1–11), as well as Moses' 40 days on the mountain and Israel's 40 years in the desert.",
+      },
+
+      { t: "h2", text: "What is Ash Wednesday?" },
+      {
+        t: "p",
+        text: "On the first day of Lent, many churches hold a service where ash is marked on people's foreheads, often in the shape of a cross, with words like \"Remember that you are dust, and to dust you will return\" (see Genesis 3:19). It's a humble, honest reminder: life is short, we are sinners who need God, and we can't save ourselves. That's exactly why Easter is such good news.",
+      },
+
+      { t: "h2", text: "Holy Week: the last week of Lent" },
+      {
+        t: "p",
+        text: "Lent builds to <strong>Holy Week</strong>, the week before Easter, when Christians remember the last days of Jesus' life:",
+      },
+      {
+        t: "list",
+        items: [
+          "<strong>Palm Sunday</strong>: Jesus rides into Jerusalem and crowds wave palm branches",
+          "<strong>Maundy Thursday</strong>: the Last Supper, when Jesus washes His disciples' feet and shares bread and wine",
+          "<strong>Good Friday</strong>: Jesus is crucified",
+          "<strong>Holy Saturday</strong>: the quiet day when His body lies in the tomb",
+          "<strong>Easter Sunday</strong>: He is risen!",
+        ],
+      },
+      {
+        t: "p",
+        text: "You can follow the whole week day by day with our free <a href=\"/resources/holy-week-reading-plan\">Holy Week reading plan</a>.",
+      },
+
+      { t: "h2", text: "Simple ways to observe Lent" },
+      {
+        t: "steps",
+        items: [
+          { title: "Give something up", text: "Fast from something that crowds God out: social media, a streaming habit, a treat. When you feel the gap, use it as a reminder to pray." },
+          { title: "Take something on", text: "Add a daily habit: read a Gospel through Lent (Mark takes about three weeks at a chapter a day), pray for ten minutes each morning, or keep a short gratitude list." },
+          { title: "Give to others", text: "Put the money you save toward someone in need. Lent has always been a season of generosity." },
+          { title: "Pray for three people", text: "Write down three people who don't yet know Jesus and pray for them every day. Then invite them to church at Easter." },
+        ],
+      },
+
+      { t: "h2", text: "What Lent is not" },
+      {
+        t: "p",
+        text: "Lent isn't a way to earn God's love or make up for our sins. Only Jesus could do that, and He did it on the cross. Jesus warned against fasting to impress people (Matthew 6:16–18). The point of Lent isn't the chocolate you skip; it's making room for God. If a practice helps you draw near to Him, it's worth doing. If it becomes a box to tick, let it go.",
+      },
+      {
+        t: "scripture",
+        text: "Rend your heart and not your garments. Return to the Lord your God, for he is gracious and compassionate, slow to anger and abounding in love.",
+        ref: "Joel 2:13",
+      },
+
+      { t: "h2", text: "Lent points to Easter" },
+      {
+        t: "p",
+        text: "Lent is honest about our need, so that Easter can be what it really is: the best news in the world. Jesus died for our sins and rose again, and everyone who trusts Him is forgiven and given new life. Read <a href=\"/blog/what-is-easter-really-about\">what Easter is really about</a>, or if you've never responded to Jesus yourself, start at <a href=\"/know-jesus\">Know Jesus</a>.",
+      },
+      {
+        t: "callout",
+        title: "Walk through Holy Week",
+        text: "Eight short readings from Mark's Gospel, one for each day from Palm Sunday to Easter morning. Tick it off or print it.",
+        href: "/resources/holy-week-reading-plan",
+        cta: "Get the plan",
+      },
+    ],
+  },
+  {
+    slug: "what-is-easter-really-about",
+    title: "What Is Easter Really About? The Meaning of Easter, Simply Explained",
+    description:
+      "Beneath the chocolate eggs and the long weekend, Easter is about the most important event in history: Jesus' death and resurrection. What happened, why it matters, the evidence, and what it means for you.",
+    tldr: "Easter celebrates the resurrection of Jesus. Christians believe Jesus, the Son of God, died on the cross on Good Friday to take the punishment for our sins, and rose from the dead three days later, on Easter Sunday. His resurrection shows He is who He said He was, defeats death, and offers forgiveness and new life to everyone who trusts Him.",
+    date: "2026-12-20",
+    category: "Evangelism",
+    eyebrow: "Easter",
+    keywords: [
+      "what is easter really about",
+      "meaning of easter",
+      "why do christians celebrate easter",
+      "what happened on easter",
+      "easter story bible",
+      "what is good friday",
+    ],
+    related: ["reborn", "lotw", "kd"],
+    faq: [
+      {
+        q: "What is the true meaning of Easter?",
+        a: "Easter celebrates Jesus rising from the dead. Christians believe He died on the cross to pay for our sins and rose three days later, defeating death. It's the heart of the Christian faith: because Jesus lives, anyone who trusts Him can be forgiven, know God now and have hope beyond death.",
+      },
+      {
+        q: "Why is it called Good Friday if Jesus died?",
+        a: "Because of what His death achieved. On Good Friday, Jesus took the punishment for our sins in our place, so that we could be forgiven and brought back to God. It was a terrible day, but the result was the best news imaginable, and three days later He rose again.",
+      },
+      {
+        q: "Where is the Easter story in the Bible?",
+        a: "All four Gospels tell it: Matthew 26–28, Mark 14–16, Luke 22–24 and John 18–21. They describe the Last Supper, Jesus' arrest, trial and crucifixion, His burial, and the discovery of the empty tomb, followed by His appearances to His followers.",
+      },
+      {
+        q: "What do Easter eggs and bunnies have to do with Jesus?",
+        a: "Very little directly. Eggs became an Easter symbol of new life, and some Christians link them to the empty tomb. Bunnies come from later folk traditions. They're fine to enjoy, but they're not the point: the point is that Jesus is alive.",
+      },
+    ],
+    body: [
+      {
+        t: "p",
+        text: "For many people, Easter means a long weekend, chocolate eggs and maybe a family dinner. But it's the oldest and most important celebration in the Christian year, older than Christmas. At its centre is a claim so big it either changes everything or means nothing at all: Jesus of Nazareth died, and then He rose from the dead.",
+      },
+
+      { t: "h2", text: "What happened at Easter?" },
+      {
+        t: "steps",
+        items: [
+          { title: "Palm Sunday", text: "Jesus rides into Jerusalem on a donkey, and crowds welcome Him as a king (Mark 11:1–11)." },
+          { title: "The Last Supper", text: "On Thursday evening He shares a final meal with His disciples, giving them bread and wine as signs of His body and blood, given for them (Mark 14:22–25)." },
+          { title: "Arrest and trial", text: "That night He's betrayed, arrested and put on trial, first by the religious leaders and then by the Roman governor, Pontius Pilate." },
+          { title: "Good Friday", text: "Jesus is crucified outside the city and dies. His body is laid in a tomb sealed with a large stone (Mark 15)." },
+          { title: "Easter Sunday", text: "Early on Sunday morning, women go to the tomb and find it empty. An angel tells them, \"He has risen!\" Over the following weeks, Jesus appears alive to many of His followers (Mark 16; 1 Corinthians 15:3–8)." },
+        ],
+      },
+      {
+        t: "p",
+        text: "You can read it day by day with our <a href=\"/resources/holy-week-reading-plan\">Holy Week reading plan</a>.",
+      },
+
+      { t: "h2", text: "Why did Jesus have to die?" },
+      {
+        t: "p",
+        text: "The Bible says every one of us has turned away from God and done wrong, and that sin separates us from Him. We can't fix that ourselves. But God loves us too much to leave us there. On the cross, Jesus took the punishment our sins deserved, in our place. That's why Christians call it <em>Good</em> Friday.",
+      },
+      {
+        t: "scripture",
+        text: "God demonstrates his own love for us in this: While we were still sinners, Christ died for us.",
+        ref: "Romans 5:8",
+      },
+      {
+        t: "p",
+        text: "For more, read <a href=\"/blog/why-did-jesus-die\">why did Jesus die?</a>",
+      },
+
+      { t: "h2", text: "Why the resurrection changes everything" },
+      {
+        t: "list",
+        items: [
+          "<strong>It shows who Jesus is.</strong> Many people claim to speak for God. Only one came back from the dead, just as He said He would",
+          "<strong>It proves the cross worked.</strong> The payment for sin was accepted; death couldn't hold Him",
+          "<strong>It defeats death.</strong> Because Jesus lives, those who trust Him have a real hope beyond the grave",
+          "<strong>It means He's alive today.</strong> Jesus isn't just a figure from history. You can know Him now",
+        ],
+      },
+
+      { t: "h2", text: "Did it really happen?" },
+      {
+        t: "p",
+        text: "It's a fair question, and Christianity invites it. The apostle Paul wrote that if Christ has not been raised, faith is useless (1 Corinthians 15:14). Historians across the spectrum agree on several facts: Jesus was crucified and buried; His followers were convinced they saw Him alive again; and the movement exploded in the very city where He'd been executed, among people who were willing to die rather than deny it. The empty tomb and the changed lives of His frightened disciples are hard to explain any other way. Explore more in <a href=\"/blog/how-to-answer-hard-questions-about-faith\">answering hard questions about faith</a>.",
+      },
+
+      { t: "h2", text: "What Easter means for you" },
+      {
+        t: "p",
+        text: "Easter isn't only something to remember; it's an invitation. Because Jesus died and rose again, anyone who turns from their sin and trusts Him can be forgiven, made new and brought into a relationship with God that lasts forever.",
+      },
+      {
+        t: "scripture",
+        text: "I am the resurrection and the life. The one who believes in me will live, even though they die.",
+        ref: "John 11:25",
+      },
+      {
+        t: "p",
+        text: "If you'd like to know what it means to follow Jesus, read <a href=\"/know-jesus\">Know Jesus</a> or <a href=\"/blog/what-is-the-gospel\">what is the gospel?</a> And this Easter, go to church. It's one of the best weekends of the year to visit, and you'll be very welcome.",
+      },
+      {
+        t: "callout",
+        title: "Know Jesus",
+        text: "The tomb is empty. Find out what that means for you and how to respond.",
+        href: "/know-jesus",
+        cta: "Know Jesus",
+      },
+    ],
+  },
+  {
+    slug: "easter-outreach-ideas-for-churches",
+    title: "Easter Outreach Ideas for Churches: How to Reach Your City This Easter",
+    description:
+      "Easter is the second great season of the year for inviting people to church. Practical, low-cost Easter outreach ideas for churches: personal invitations, Good Friday events, family Easter activities, serving your neighbourhood, and following up well.",
+    tldr: "Start with prayer during Lent, then make Easter easy to say yes to: equip every member to invite three people personally, run a family-friendly event, hold a Gospel-clear Good Friday or Easter service, serve your neighbourhood, and plan follow-up before Easter Sunday. The most effective outreach is still a personal invitation from a friend.",
+    date: "2026-12-20",
+    category: "Outreach",
+    eyebrow: "For churches",
+    keywords: [
+      "easter outreach ideas for churches",
+      "easter evangelism ideas",
+      "how to invite people to church at easter",
+      "good friday outreach",
+      "easter community events church",
+      "easter church follow up",
+    ],
+    related: ["kingdom-base", "lotw", "jf-ca"],
+    faq: [
+      {
+        q: "What are good Easter outreach ideas for churches?",
+        a: "Personal invitations from members, a family Easter activity morning, a simple Good Friday walk or service, serving neighbours with gifts or practical help, a clear Gospel message on Easter Sunday, and a planned next step for guests. Personal invitations matter most.",
+      },
+      {
+        q: "When should a church start planning Easter outreach?",
+        a: "By the start of Lent, about six weeks before Easter. That gives time to pray, train members to invite, prepare invitation cards, organise volunteers and plan follow-up for after Easter Sunday.",
+      },
+      {
+        q: "How do I invite someone to church at Easter?",
+        a: "Personally and simply. Mention a specific service, offer to pick them up or sit with them, and tell them honestly what to expect. Something like: \"We're going to the Easter service on Sunday at 10. Would you like to come with us? We could grab lunch after.\" Then leave the decision with them.",
+      },
+    ],
+    body: [
+      {
+        t: "p",
+        text: "Easter is the heart of the Christian faith, and alongside Christmas, it's one of the two times a year when people who rarely go to church are most open to coming. The message of Easter, that Jesus died for us and rose again, is the gospel itself. Here's how to make the most of the season.",
+      },
+
+      { t: "h2", text: "Start with prayer in Lent" },
+      {
+        t: "p",
+        text: "Easter outreach begins on your knees. During Lent, ask every member of your church to write down three people who don't yet know Jesus and pray for them by name every day until Easter. Pray together as a church for your neighbourhood and city. Our guide to <a href=\"/blog/how-to-pray-for-your-city\">praying for your city</a> can help.",
+      },
+
+      { t: "h2", text: "Equip everyone to invite" },
+      {
+        t: "p",
+        text: "Most people who visit a church at Easter come because someone invited them. Make it easy:",
+      },
+      {
+        t: "list",
+        items: [
+          "Print simple invitation cards with service times, a map and a line about what to expect",
+          "Encourage members to invite personally, and to offer a ride or to sit together",
+          "Share a short video or post members can send to friends",
+          "Model it from the front: tell a story of someone who came because they were invited",
+        ],
+      },
+      {
+        t: "p",
+        text: "For more on how to invite well, see <a href=\"/blog/share-the-gospel-with-someone-you-already-know\">sharing the gospel with someone you already know</a>.",
+      },
+
+      { t: "h2", text: "Ideas that work" },
+      {
+        t: "steps",
+        items: [
+          { title: "Family Easter morning", text: "An egg hunt, crafts and a short, fun telling of the Easter story for children, with coffee for parents. Invite families from local schools and parks." },
+          { title: "Good Friday walk or service", text: "A simple, reflective walk through the city with stops to read the story of the cross and pray, or a short evening service. Many people are curious about what Good Friday means." },
+          { title: "Serve your neighbourhood", text: "Deliver Easter treats and a card to every home on your church's street, or offer practical help to older neighbours. Love opens doors." },
+          { title: "Holy Week reading together", text: "Invite people to read the last week of Jesus' life with you, one day at a time. Our free <a href=\"/resources/holy-week-reading-plan\">Holy Week reading plan</a> works for families, small groups and seekers." },
+          { title: "An Easter meal", text: "Host an open lunch after the Easter service for anyone without plans, especially people who live alone." },
+        ],
+      },
+
+      { t: "h2", text: "Make the service guest-ready" },
+      {
+        t: "list",
+        items: [
+          "Train a warm welcome team and put up clear signs",
+          "Keep it to about an hour, with songs people can follow",
+          "Explain things that might be unfamiliar, like communion, briefly and kindly",
+          "Preach the cross and resurrection clearly and simply, and invite people to respond",
+          "Offer one clear next step with a date, such as a new series or a course exploring faith",
+        ],
+      },
+
+      { t: "h2", text: "Plan follow-up before Easter Sunday" },
+      {
+        t: "p",
+        text: "The weeks after Easter are when guests decide whether to come back. Decide the next step, who will follow up and how, before the service. Within a week, send every guest who left details a short, personal thank-you with one invitation. Our step-by-step guide to <a href=\"/blog/how-to-follow-up-with-christmas-visitors\">following up with visitors</a> works just as well at Easter.",
+      },
+
+      { t: "h2", text: "Do it together as a city" },
+      {
+        t: "p",
+        text: "Easter is a beautiful time for churches to act as one: a shared Good Friday walk, a joint sunrise service in a park, or combined outreach across a neighbourhood. When churches stand together, a city notices. That's the heart of a <a href=\"/start-a-jesus-festival\">Jesus Festival</a>: the Church united, lifting up Jesus in public.",
+      },
+      {
+        t: "scripture",
+        text: "He is not here; he has risen, just as he said.",
+        ref: "Matthew 28:6",
+      },
+      {
+        t: "callout",
+        title: "Bring your city together",
+        text: "Want to see churches across your city unite to share Jesus? Learn how to start a Jesus Festival.",
+        href: "/start-a-jesus-festival",
+        cta: "Start a Jesus Festival",
       },
     ],
   },
